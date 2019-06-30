@@ -1,12 +1,17 @@
 # ICursor 系コマンドの使い方
+
+コードの内容
+
 ```
 Sub ICursor_Sample()
 
+    'ICursor インターフェースを使用する
     Dim IC As ICursor
-    Set IC = Constructor(New SheetCursor, Sheet1, 3, "B")
+    Set IC = Constructor(New SheetCursor, Sheet1, 3, "B") '３行目から↓に向かって読む。B列が空文字列("")になったら終了。
 
     Do Until IC.Eof
-    
+
+        'IC.Item("C").Value でも IC.Item(3).Value でも良い。Rangeを返却。     
         Debug.Print IC("C")
         Debug.Print IC("D")
         Debug.Print IC("E")
