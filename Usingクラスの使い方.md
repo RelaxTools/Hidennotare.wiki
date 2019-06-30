@@ -1,5 +1,15 @@
 ### サンプルコードの内容(Using)
 
+IUsingインターフェースに対応したクラスはUsingクラスを使用することにより  
+開始及び終了をマネージメントし、終了漏れを防ぐとともに記述をシンプルにすることができます。  
+Usingクラス(IUSingインターフェース)に対応しているクラスは以下の通りです。
+
+* NewExcel
+* NewWord
+* NewPowerPoint
+* FormManager
+* OneTimeSpeedBooster
+
 ```
 Sub Using_Sample()
 
