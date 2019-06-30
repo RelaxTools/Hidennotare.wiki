@@ -1,6 +1,4 @@
-# ICursor 系コマンドの使い方
-
-コードの内容
+#コードの内容
 
 ```
 Sub ICursor_Sample()
@@ -25,11 +23,11 @@ Sub ICursor_Sample()
 
 End Sub
 ```
-Sheet1の内容
+# Sheet1の内容
 
 ![Sheet1の内容](./ICursor.png)
 
-実行結果
+# 実行結果
 ```
 A1
 B1
