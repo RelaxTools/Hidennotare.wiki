@@ -16,7 +16,7 @@ Sub StringBuilder_Sample()
     '文字列の連結
     Debug.Print SB.ToString
 
-    
+    'Join と同じようにも使用可能。
     Dim S2 As StringBuilder
     
     Set S2 = New StringBuilder
