@@ -1,3 +1,11 @@
+### ICursor 系のクラス
+CharCursor
+CollectionCursor
+LineCursor
+RangeCursor
+SheetCursor
+TableCursor
+
 ### コードの内容
 
 ```
