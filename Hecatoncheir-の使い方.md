@@ -7,7 +7,10 @@ Sub ICursor_Sample()
 
     'ICursor インターフェースを使用する
     Dim IC As ICursor
-    Set IC = Constructor(New SheetCursor, Sheet1, 3, "B") '３行目から↓に向かって読む。B列が空文字列("")になったら終了。
+
+    '３行目から↓に向かって読む。
+    'B列が空文字列("")になったら終了。
+    Set IC = Constructor(New SheetCursor, Sheet1, 3, "B") 
 
     Do Until IC.Eof
 
