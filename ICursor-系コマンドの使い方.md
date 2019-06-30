@@ -33,7 +33,7 @@ End Sub
 ```
 ### Sheet1の内容
 
-![Sheet1の内容](./ICursor.png)
+![Sheet1の内容](./image/ICursor.png)
 
 ### 実行結果
 ```
