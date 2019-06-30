@@ -1,12 +1,12 @@
 ### ICursor 系のクラス
-CharCursor
-CollectionCursor
-LineCursor
-RangeCursor
-SheetCursor
-TableCursor
+* CharCursor
+* CollectionCursor
+* LineCursor
+* RangeCursor
+* SheetCursor
+* TableCursor
 
-### コードの内容
+### サンプルコードの内容(SheetCursor)
 
 ```
 Sub ICursor_Sample()
