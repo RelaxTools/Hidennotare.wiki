@@ -17,7 +17,8 @@ Sub ICursor_Sample()
 End Sub
 ```
 
-```実行結果
+実行結果
+```
 A1
 B1
 C1
