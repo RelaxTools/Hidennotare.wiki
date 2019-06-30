@@ -14,6 +14,7 @@ Sub ICursor_Sample()
 
     Do Until IC.Eof
 
+        '引数は列を表す文字か列番号を指定する。
         'IC.Item("C").Value でも IC.Item(3).Value でも良い。Rangeを返却。     
         Debug.Print IC("C")
         Debug.Print IC("D")
