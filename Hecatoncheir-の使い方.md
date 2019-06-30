@@ -16,6 +16,7 @@ Sub ICursor_Sample()
 
 End Sub
 ```
+![Sheet1の内容](./ICursor.png)
 
 実行結果
 ```
