@@ -1,4 +1,4 @@
-### サンプルコードの内容(ArrayList/Dictionaryのデシリアライズ化)
+### サンプルコードの内容(ArrayListとDictionaryのデシリアライズ化)
 JSON文字列からArrayList/Dictionary にデシリアライズ化が可能です。  
 （UTF8ではないので厳密なJSON形式ではありませんが）
 ```
