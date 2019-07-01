@@ -1,4 +1,4 @@
-### サンプルコードの内容(ArrayList/Dictionaryのシリアライズ化)
+### サンプルコードの内容(ArrayListとDictionaryのシリアライズ化)
 ArrayList/Dictionary でシリアライズ化（JSON形式）に変換が可能です。  
 （UTF8に変換しないので厳密なJSON形式ではありませんが）
 ```
