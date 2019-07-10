@@ -1,1 +1,1 @@
-Welcome to the hidennotare wiki!
+Welcome to the Hidennotare wiki!
