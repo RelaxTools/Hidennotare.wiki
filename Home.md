@@ -1,3 +1,3 @@
-# Welcome to the Hidennotare wiki!
+## Welcome to the Hidennotare wiki!
 
 ![Hidennotare](./image/Hidennotare.png)
