@@ -9,3 +9,5 @@
 [1.7. ArrayListとDictionaryのデシリアライズ化](https://github.com/RelaxTools/Hidennotare/wiki/1.7.-ArrayList%E3%81%A8Dictionary%E3%81%AE%E3%83%87%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E5%8C%96)  
 
 #### 2. リファレンス
+[2.1. IList インターフェース](https://github.com/RelaxTools/Hidennotare/wiki/2.1.-IList-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9)  
+[2.2. ArrayList クラス](https://github.com/RelaxTools/Hidennotare/wiki/2.2.-ArrayList-%E3%82%AF%E3%83%A9%E3%82%B9)  
