@@ -1,1 +1,1 @@
-「Hidennotare」は RelaxToolsの中の人がじっくりことこと煮込んだソースです。
+「Hidennotare」は RelaxToolsの中の人がじっくりコトコト煮込んだソースです。
