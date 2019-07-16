@@ -1,4 +1,4 @@
-### Wiki への参照
+### 目次
 
 * [01. ICursor 系コマンドの使い方](https://github.com/RelaxTools/Hidennotare/wiki/01.-ICursor-%E7%B3%BB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 * [02. StringBuilderの使い方](https://github.com/RelaxTools/Hidennotare/wiki/02.-StringBuilder-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
