@@ -35,8 +35,7 @@ Set object = JSON.ParseJSON(strJSON, [obj = Nothing])
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
 |strJSON|必須|String|JSON文字列を指定|
-|obj|省略可|object/Collection|オブジェクト（省略可）省略した場合、Object = Dictionary, Array = ArrayList でパースされます。<br>
-JSON文字列がネストされており、復元するオブジェクトを指定したい場合、Collection にインスタンスを設定したものを指定する。|
+|obj|省略可|object/Collection|オブジェクト（省略可）省略した場合、Object = Dictionary, Array = ArrayList でパースされます。<br>JSON文字列がネストされており、復元するオブジェクトを指定したい場合、Collection にインスタンスを設定したものを指定する。|
 
 **Return Value**
 
