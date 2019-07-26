@@ -1,4 +1,4 @@
-### 2.2.1 ArrayList
+### 2.2.1 ArrayList ƒNƒ‰ƒX
 
 **Remarks**
 

@@ -9,7 +9,7 @@ CreateObject しなくても使える FileSystemObject<br>
 
 
 ---
-#### 2.2.7.1 ファイル存在チェック
+#### 2.2.7.1 FileExists(FileIO)
 
 **Syntax**
 
@@ -17,14 +17,18 @@ CreateObject しなくても使える FileSystemObject<br>
 boolean = FileIO.FileExists(strFile)
 ```
 
-|Part|Description|
+|Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|FileIO|必須。FileIOを指定してください。|
-|strFile|必須。 存在チェックを行うファイルをフルパスで指定してください。|
+|strFile|必須|String|存在チェックを行うファイルをフルパスで指定してください。|
+
+**Return Value**
+
+存在する場合:True / 存在しない場合:False
 
 **Remarks**
 
-指定されたファイルの存在チェックを行い、存在する場合には True を存在しない場合には Falseを戻します。
+ファイル存在チェック<br>
+指定されたファイルの存在チェックを行う
 
 **Example**
 
@@ -35,7 +39,7 @@ boolean = FileIO.FileExists(strFile)
 * FileIO.FolderExists
 
 ---
-#### 2.2.7.2 フォルダ存在チェック
+#### 2.2.7.2 FolderExists(FileIO)
 
 **Syntax**
 
@@ -43,14 +47,18 @@ boolean = FileIO.FileExists(strFile)
 boolean = FileIO.FolderExists(strFolder)
 ```
 
-|Part|Description|
+|Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|FileIO   |必須。FileIOを指定してください。|
-|strFolder|必須。 存在チェックを行うフォルダを指定してください。|
+|strFolder|必須|String|存在チェックを行うフォルダを指定してください。|
+
+**Return Value**
+
+存在する場合:True / 存在しない場合:False
 
 **Remarks**
 
-指定されたフォルダの存在チェックを行い、存在する場合には True を存在しない場合には Falseを戻します。
+フォルダ存在チェック<br>
+指定されたフォルダルの存在チェックを行う
 
 **Example**
 
@@ -61,7 +69,7 @@ boolean = FileIO.FolderExists(strFolder)
 * FileIO.FileExists
 
 ---
-#### 2.2.7.3 ファイルオブジェクト取得
+#### 2.2.7.3 GetFile(FileIO)
 
 **Syntax**
 
@@ -69,14 +77,17 @@ boolean = FileIO.FolderExists(strFolder)
 Set Object = FileIO.GetFile(strFile)
 ```
 
-|Part|Description|
+|Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|FileIO|必須。FileIOを指定してください。|
-|strFile|必須。ファイルを指定してください。|
+|strFile|必須|String|ファイルを指定してください。|
+
+**Return Value**
+
+Scripting.FileSystemObject の FileObject 。
 
 **Remarks**
 
-Scripting.FileSystemObject の FileObject を返却します。
+ファイルオブジェクト取得
 
 **Example**
 
@@ -87,7 +98,7 @@ Scripting.FileSystemObject の FileObject を返却します。
 * FileIO.GetFolder
 
 ---
-#### 2.2.7.4 フォルダーオブジェクト取得
+#### 2.2.7.4 GetFile(FileIO)
 
 **Syntax**
 
@@ -95,14 +106,18 @@ Scripting.FileSystemObject の FileObject を返却します。
 Set Object = FileIO.GetFile(strFolder)
 ```
 
-|Part|Description|
+|Name|Required/Optional|Data type|Description|
 ---|---|---|---
 |FileIO|必須。FileIOを指定してください。|
-|strFile|必須。 フォルダを指定してください。|
+|strFile|必須|String|ファイルを指定してください。|
+
+**Return Value**
+
+Scripting.FileSystemObject の FolderObject
 
 **Remarks**
 
-Scripting.FileSystemObject の FolderObject を返却します。
+フォルダーオブジェクト取得
 
 **Example**
 
