@@ -7,7 +7,15 @@ Clipboard に関するクラス<br>
 
 **Dependent**
 
-* なし
+* Registry クラス
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2018-12-16|Ver.1.0.0|新規作成|
+|2018-12-18|Ver.1.0.1|GetClipText 上限の 4096バイトを撤廃|
+|2018-12-19|Ver.1.0.2|GetClipText CF_UNICODETEXT に変更<br>SetClipText CF_UNICODETEXT に変更<br>GetFileNameFromCliをUnicode対応<br>SetCopyClipTextをUnicode対応|
 
 ---
 #### 2.2.6.1 getObjectLink(Clipboard)
@@ -195,15 +203,7 @@ strBuf = Clipboard.GetClipText()
 
 **Example**
 
-```
-Dim strBuf As String
-Dim v As Variant
-
-strBuf = Clipboard.GetCopyClipText()
-
-v = Split(strBuf, vbCrLf)
-
-```
+* None
 
 **See also**
 
