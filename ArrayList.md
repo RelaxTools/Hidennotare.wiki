@@ -1,23 +1,23 @@
-### 2.2.1 ArrayList ƒNƒ‰ƒX
+### 2.2.1 ArrayList ã‚¯ãƒ©ã‚¹
 
 **Remarks**
 
-* ‚±‚ÌƒNƒ‰ƒX‚Í StaticƒNƒ‰ƒX(Attribute VB_PredeclaredId = True) ‚Å‚·B
-* Collection ‚ğƒx[ƒX‚ÉÀ‘•‚µ‚Ä‚¢‚é‚ªA“Yš‚Í0‚©‚ç‚È‚Ì‚Å’ˆÓ
-* ’Êíg—p‚·‚éƒƒ\ƒbƒh‚Í‚Ù‚Æ‚ñ‚Ç IList ƒCƒ“ƒ^[ƒtƒFƒCƒX‘¤‚É‚ ‚é‚Ì‚Å IList ‚Ì•Ï”‚É‘ã“ü‚µ‚Äg‚¤‚±‚Æ‚É‚È‚è‚Ü‚·B
+* ã“ã®ã‚¯ãƒ©ã‚¹ã¯ Staticã‚¯ãƒ©ã‚¹(Attribute VB_PredeclaredId = True) ã§ã™ã€‚
+* Collection ã‚’ãƒ™ãƒ¼ã‚¹ã«å®Ÿè£…ã—ã¦ã„ã‚‹ãŒã€æ·»å­—ã¯0ã‹ã‚‰ãªã®ã§æ³¨æ„
+* é€šå¸¸ä½¿ç”¨ã™ã‚‹ãƒ¡ã‚½ãƒƒãƒ‰ã¯ã»ã¨ã‚“ã© IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ã‚¤ã‚¹å´ã«ã‚ã‚‹ã®ã§ IList ã®å¤‰æ•°ã«ä»£å…¥ã—ã¦ä½¿ã†ã“ã¨ã«ãªã‚Šã¾ã™ã€‚
 
-**Collection ‚Æ ArrayList ‚Æ‚Ì”äŠr**
+**Collection ã¨ ArrayList ã¨ã®æ¯”è¼ƒ**
 
-|No.|Property/Method|Collection|ArrayList(–{ƒNƒ‰ƒX)|
+|No.|Property/Method|Collection|ArrayList(æœ¬ã‚¯ãƒ©ã‚¹)|
 |---|---|---|---|
-|1|Add|Z|Add‚ÆInsert‚É•ªŠ„|
-|2|Item|Z|Z|
-|3|Remove|Z|RemoveAt|
-|4|Count|Z|Z|
-|5|Sort|~|Z|
-|6|ToArray|~|Z|
-|7|ToCollection|~|Z|
-|8|ToString|~|Z|
+|1|Add|ã€‡|Addã¨Insertã«åˆ†å‰²|
+|2|Item|ã€‡|ã€‡|
+|3|Remove|ã€‡|RemoveAt|
+|4|Count|ã€‡|ã€‡|
+|5|Sort|Ã—|ã€‡|
+|6|ToArray|Ã—|ã€‡|
+|7|ToCollection|Ã—|ã€‡|
+|8|ToString|Ã—|ã€‡|
 
 **Implements**
 * IList
@@ -33,34 +33,34 @@
  Set list = New ArrayList
 
  Dim list As IList
- Set list = Constructor(New ArrayList, ƒRƒŒƒNƒVƒ‡ƒ“)
+ Set list = Constructor(New ArrayList, ã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³)
 
  Dim list As IList
- Set list = Constructor(New ArrayList, ‚PŸŒ³”z—ñ)
+ Set list = Constructor(New ArrayList, ï¼‘æ¬¡å…ƒé…åˆ—)
 ```
 
 ---
-#### 2.2.1.1 ƒRƒ“ƒXƒgƒ‰ƒNƒ^(1) Collection
+#### 2.2.1.1 ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿(1) Collection
 
 **Syntax**
 
 ```
-Set list = Constructor(New ArrayList, ƒRƒŒƒNƒVƒ‡ƒ“)
+Set list = Constructor(New ArrayList, ã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³)
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|ƒRƒŒƒNƒVƒ‡ƒ“|•K{|Collection|¶¬‚µ‚½ƒRƒŒƒNƒVƒ‡ƒ“‚ğArrayList‚Ì‰Šú’l‚Æ‚µ‚Äİ’è|
+|ã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³|å¿…é ˆ|Collection|ç”Ÿæˆã—ãŸã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³ã‚’ArrayListã®åˆæœŸå€¤ã¨ã—ã¦è¨­å®š|
 
 **Return Value**
 
-V‚µ‚¢ƒCƒ“ƒXƒ^ƒ“ƒX(ArrayList)
+æ–°ã—ã„ã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹(ArrayList)
 
 **Remarks**
 
-ƒRƒŒƒNƒVƒ‡ƒ“‚©‚ç ArrayList ‚ğ¶¬‚·‚éê‡
+ã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³ã‹ã‚‰ ArrayList ã‚’ç”Ÿæˆã™ã‚‹å ´åˆ
 
 **Example**
 
@@ -71,7 +71,7 @@ Set list = Constructor(New ArrayList, ƒRƒŒƒNƒVƒ‡ƒ“)
 * None
 
 ---
-#### 2.2.1.2 ƒRƒ“ƒXƒgƒ‰ƒNƒ^(2) Array
+#### 2.2.1.2 ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿(2) Array
 
 **Syntax**
 
@@ -83,15 +83,15 @@ Set list = Constructor(New ArrayList, Array)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|Array|•K{|”z—ñ|”z—ñ‚ğŒ³‚ÉArrayList‚Ì‰Šú’l‚Æ‚µ‚Äİ’è|
+|Array|å¿…é ˆ|é…åˆ—|é…åˆ—ã‚’å…ƒã«ArrayListã®åˆæœŸå€¤ã¨ã—ã¦è¨­å®š|
 
 **Return Value**
 
-V‚µ‚¢ƒCƒ“ƒXƒ^ƒ“ƒX(ArrayList)
+æ–°ã—ã„ã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹(ArrayList)
 
 **Remarks**
 
-”z—ñ‚©‚ç ArrayList ‚ğ¶¬‚·‚éê‡
+é…åˆ—ã‹ã‚‰ ArrayList ã‚’ç”Ÿæˆã™ã‚‹å ´åˆ
 
 **Example**
 
@@ -114,17 +114,17 @@ boolean = ArrayList.IsArray(v)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|v|•K{|Variant|”z—ñ‚©‚Ç‚¤‚©ƒ`ƒFƒbƒN‚µ‚½‚¢•Ï”‚ğw’è|
+|v|å¿…é ˆ|Variant|é…åˆ—ã‹ã©ã†ã‹ãƒã‚§ãƒƒã‚¯ã—ãŸã„å¤‰æ•°ã‚’æŒ‡å®š|
 
 **Return Value**
 
-”z—ñ‚Å‚ ‚é:True / ”z—ñ‚Å‚Í‚È‚¢‚Ü‚½‚ÍƒGƒ‰[:False
+é…åˆ—ã§ã‚ã‚‹:True / é…åˆ—ã§ã¯ãªã„ã¾ãŸã¯ã‚¨ãƒ©ãƒ¼:False
 
 **Remarks**
 
-‹ó”z—ñ‘Î‰ IsArray<br>
-”z—ñ‚Ìê‡ True ‚ğ”z—ñ‚¶‚á‚È‚¢ê‡‚Ü‚½‚ÍƒGƒ‰[‚ª”­¶‚µ‚½ê‡‚Í False‚ğ–ß‚µ‚Ü‚·B<br>
-‚»‚à‚»‚à‚Ì˜b‚Å‚·‚ªADim v As Variant ‚Å v = Array() ‚Å‰Šú’l‚ğw’è‚·‚ê‚Î’Êí‚ÌIsArray‚Å–‘«‚è‚Ü‚·B
+ç©ºé…åˆ—å¯¾å¿œ IsArray<br>
+é…åˆ—ã®å ´åˆ True ã‚’é…åˆ—ã˜ã‚ƒãªã„å ´åˆã¾ãŸã¯ã‚¨ãƒ©ãƒ¼ãŒç™ºç”Ÿã—ãŸå ´åˆã¯ Falseã‚’æˆ»ã—ã¾ã™ã€‚<br>
+ãã‚‚ãã‚‚ã®è©±ã§ã™ãŒã€Dim v As Variant ã§ v = Array() ã§åˆæœŸå€¤ã‚’æŒ‡å®šã™ã‚Œã°é€šå¸¸ã®IsArrayã§äº‹è¶³ã‚Šã¾ã™ã€‚
 
 **Example**
 
@@ -147,19 +147,19 @@ boolean = ArrayList.TryUBound(ary, idx, [dimension = 1])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|ary|•K{|Variant|ƒ`ƒFƒbƒN‚ğ‚·‚é”z—ñ‚ğw’è|
-|idx|•K{|Long|”z—ñ‚ÌãŒÀ‚ğ•Ô‹p‚·‚é•Ï”‚ğw’è|
-|dimension|È—ª‰Â|Long|È—ª‚PiŸŒ³jBƒeƒXƒg‚·‚éŸŒ³”‚ğw’è|
+|ary|å¿…é ˆ|Variant|ãƒã‚§ãƒƒã‚¯ã‚’ã™ã‚‹é…åˆ—ã‚’æŒ‡å®š|
+|idx|å¿…é ˆ|Long|é…åˆ—ã®ä¸Šé™ã‚’è¿”å´ã™ã‚‹å¤‰æ•°ã‚’æŒ‡å®š|
+|dimension|çœç•¥å¯|Long|çœç•¥æ™‚ï¼‘ï¼ˆæ¬¡å…ƒï¼‰ã€‚ãƒ†ã‚¹ãƒˆã™ã‚‹æ¬¡å…ƒæ•°ã‚’æŒ‡å®š|
 
 **Return Value**
 
-³í:True / ƒGƒ‰[:False
+æ­£å¸¸:True / ã‚¨ãƒ©ãƒ¼:False
 
 **Remarks**
 
-ƒGƒ‰[ŒŸ’m•t‚«UBound<br>
-ƒeƒXƒg‚·‚é”z—ñ‚ª‚PŸŒ³‚Ìê‡‚É‚QŸŒ³‚ÌãŒÀ‚ğ‹‚ß‚æ‚¤‚Æ‚·‚é‚ÆÀsƒGƒ‰[‚É‚È‚éB<br>
-‚»‚Ì‚½‚ßƒGƒ‰[ŒŸ’m‰Â”\‚ÈUbound‚Æ‚µ‚Äì¬BƒGƒ‰[‚Ìê‡‚É‚Í False ‚ª•Ô‹p‚³‚ê‚éB
+ã‚¨ãƒ©ãƒ¼æ¤œçŸ¥ä»˜ãUBound<br>
+ãƒ†ã‚¹ãƒˆã™ã‚‹é…åˆ—ãŒï¼‘æ¬¡å…ƒã®å ´åˆã«ï¼’æ¬¡å…ƒã®ä¸Šé™ã‚’æ±‚ã‚ã‚ˆã†ã¨ã™ã‚‹ã¨å®Ÿè¡Œæ™‚ã‚¨ãƒ©ãƒ¼ã«ãªã‚‹ã€‚<br>
+ãã®ãŸã‚ã‚¨ãƒ©ãƒ¼æ¤œçŸ¥å¯èƒ½ãªUboundã¨ã—ã¦ä½œæˆã€‚ã‚¨ãƒ©ãƒ¼ã®å ´åˆã«ã¯ False ãŒè¿”å´ã•ã‚Œã‚‹ã€‚
 
 **Example**
 
@@ -180,19 +180,19 @@ boolean = ArrayList.TryLBound(ary, idx, [dimension = 1])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|ary|•K{|Variant|ƒ`ƒFƒbƒN‚ğ‚·‚é”z—ñ‚ğw’è|
-|idx|•K{|Long|”z—ñ‚Ì‰ºŒÀ‚ğ•Ô‹p‚·‚é•Ï”‚ğw’è|
-|dimension|È—ª‰Â|Long|È—ª‚PiŸŒ³jBƒeƒXƒg‚·‚éŸŒ³”‚ğw’è|
+|ary|å¿…é ˆ|Variant|ãƒã‚§ãƒƒã‚¯ã‚’ã™ã‚‹é…åˆ—ã‚’æŒ‡å®š|
+|idx|å¿…é ˆ|Long|é…åˆ—ã®ä¸‹é™ã‚’è¿”å´ã™ã‚‹å¤‰æ•°ã‚’æŒ‡å®š|
+|dimension|çœç•¥å¯|Long|çœç•¥æ™‚ï¼‘ï¼ˆæ¬¡å…ƒï¼‰ã€‚ãƒ†ã‚¹ãƒˆã™ã‚‹æ¬¡å…ƒæ•°ã‚’æŒ‡å®š|
 
 **Return Value**
 
-³í:True / ƒGƒ‰[:False
+æ­£å¸¸:True / ã‚¨ãƒ©ãƒ¼:False
 
 **Remarks**
 
-ƒGƒ‰[ŒŸ’m•t‚«UBound<br>
-ƒeƒXƒg‚·‚é”z—ñ‚ª‚PŸŒ³‚Ìê‡‚É‚QŸŒ³‚Ì‰ºŒÀ‚ğ‹‚ß‚æ‚¤‚Æ‚·‚é‚ÆÀsƒGƒ‰[‚É‚È‚éB<br>
-‚»‚Ì‚½‚ßƒGƒ‰[ŒŸ’m‰Â”\‚ÈUbound‚Æ‚µ‚Äì¬BƒGƒ‰[‚Ìê‡‚É‚Í False ‚ª•Ô‹p‚³‚ê‚éB
+ã‚¨ãƒ©ãƒ¼æ¤œçŸ¥ä»˜ãUBound<br>
+ãƒ†ã‚¹ãƒˆã™ã‚‹é…åˆ—ãŒï¼‘æ¬¡å…ƒã®å ´åˆã«ï¼’æ¬¡å…ƒã®ä¸‹é™ã‚’æ±‚ã‚ã‚ˆã†ã¨ã™ã‚‹ã¨å®Ÿè¡Œæ™‚ã‚¨ãƒ©ãƒ¼ã«ãªã‚‹ã€‚<br>
+ãã®ãŸã‚ã‚¨ãƒ©ãƒ¼æ¤œçŸ¥å¯èƒ½ãªUboundã¨ã—ã¦ä½œæˆã€‚ã‚¨ãƒ©ãƒ¼ã®å ´åˆã«ã¯ False ãŒè¿”å´ã•ã‚Œã‚‹ã€‚
 
 **Example**
 
@@ -213,8 +213,8 @@ Set IList = ArrayList.ParseFromListbox(objList,[obj = Nothing])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|objList|•K{|Object|Parse‚·‚é ListBox or ComboBox ‚ğw’è|
-|obj|È—ª‰Â|Object|ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚ğw’èBÈ—ª‚Í Dictionary |
+|objList|å¿…é ˆ|Object|Parseã™ã‚‹ ListBox or ComboBox ã‚’æŒ‡å®š|
+|obj|çœç•¥å¯|Object|ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’æŒ‡å®šã€‚çœç•¥æ™‚ã¯ Dictionary |
 
 **Return Value**
 
@@ -222,15 +222,15 @@ ArrayList
 
 **Remarks**
 
-ListBox/ComboBox ƒp[ƒX<br>
-ListBox/ComboBox‚©‚çArrayList(ƒŒƒR[ƒh‚ÍDictionary)‚ğ¶¬‚·‚éB<br>
-Tag‚ÉƒŒƒR[ƒh‚ğ¶¬‚·‚é‚½‚ß‚ÌƒtƒB[ƒ‹ƒh–¼ƒŠƒXƒgiƒJƒ“ƒ}‹æØ‚èj‚ª•K{B<br>
-ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚Í INewInstance ‚Æ IDictionaryAccessor ‚ğ Implements ‚µ‚½ƒNƒ‰ƒX‚Å‚ ‚é‚±‚ÆB
+ListBox/ComboBox ãƒ‘ãƒ¼ã‚¹<br>
+ListBox/ComboBoxã‹ã‚‰ArrayList(ãƒ¬ã‚³ãƒ¼ãƒ‰ã¯Dictionary)ã‚’ç”Ÿæˆã™ã‚‹ã€‚<br>
+Tagã«ãƒ¬ã‚³ãƒ¼ãƒ‰ã‚’ç”Ÿæˆã™ã‚‹ãŸã‚ã®ãƒ•ã‚£ãƒ¼ãƒ«ãƒ‰åãƒªã‚¹ãƒˆï¼ˆã‚«ãƒ³ãƒåŒºåˆ‡ã‚Šï¼‰ãŒå¿…é ˆã€‚<br>
+ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯ INewInstance ã¨ IDictionaryAccessor ã‚’ Implements ã—ãŸã‚¯ãƒ©ã‚¹ã§ã‚ã‚‹ã“ã¨ã€‚
 
 **Example**
 
 ```
-    lstFavorite.Tag = "No,Name,Address" '‚±‚ê‚ÍƒR[ƒh‚Å‚Í‚È‚­ƒvƒƒpƒeƒBƒEƒBƒ“ƒhƒE‚Åİ’è‚µ‚Ä‚à—Ç‚¢
+    lstFavorite.Tag = "No,Name,Address" 'ã“ã‚Œã¯ã‚³ãƒ¼ãƒ‰ã§ã¯ãªããƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã§è¨­å®šã—ã¦ã‚‚è‰¯ã„
 
     Dim lst As IList
     Set lst = ArrayList.ParseFromListbox(lstFavorite, New FavoriteBean)
@@ -240,9 +240,9 @@ Tag‚ÉƒŒƒR[ƒh‚ğ¶¬‚·‚é‚½‚ß‚ÌƒtƒB[ƒ‹ƒh–¼ƒŠƒXƒgiƒJƒ“ƒ}‹æØ‚èj‚ª•K{B<br>
 **See also**
 
 * ArrayList.CopyToListbox
-* Dictionary ƒNƒ‰ƒX
-* INewInstance ƒCƒ“ƒ^[ƒtƒF[ƒX
-* IDictionaryAccessor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* Dictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* IDictionaryAccessor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.7 CopyToListbox(ArrayList)
@@ -257,23 +257,23 @@ ArrayList.CopyToListbox objList
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|objList|•K{|Object|copy‚·‚é ListBox or ComboBox ‚ğw’è|
+|objList|å¿…é ˆ|Object|copyã™ã‚‹ ListBox or ComboBox ã‚’æŒ‡å®š|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-ListBox/ComboBox ‚ÖƒRƒs[<br>
-ArrayList‚Ì“à—e‚ğListBox/ComboBox‚ÉƒRƒs[‚·‚éB<br>
-ListBox/ComboBox‚ÌTag‚ÉArrayList‚ÌƒŒƒR[ƒh‚ğ‘Î‰‚Ã‚¯‚éƒtƒB[ƒ‹ƒh–¼ƒŠƒXƒgiƒJƒ“ƒ}‹æØ‚èj‚ª•K{B<br>
-ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚Í INewInstance ‚Æ IDictionaryAccessor ‚ğ Implements ‚µ‚½ƒNƒ‰ƒX‚Å‚ ‚é‚±‚ÆB
+ListBox/ComboBox ã¸ã‚³ãƒ”ãƒ¼<br>
+ArrayListã®å†…å®¹ã‚’ListBox/ComboBoxã«ã‚³ãƒ”ãƒ¼ã™ã‚‹ã€‚<br>
+ListBox/ComboBoxã®Tagã«ArrayListã®ãƒ¬ã‚³ãƒ¼ãƒ‰ã‚’å¯¾å¿œã¥ã‘ã‚‹ãƒ•ã‚£ãƒ¼ãƒ«ãƒ‰åãƒªã‚¹ãƒˆï¼ˆã‚«ãƒ³ãƒåŒºåˆ‡ã‚Šï¼‰ãŒå¿…é ˆã€‚<br>
+ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯ INewInstance ã¨ IDictionaryAccessor ã‚’ Implements ã—ãŸã‚¯ãƒ©ã‚¹ã§ã‚ã‚‹ã“ã¨ã€‚
 
 **Example**
 
 ```
-    lstFavorite.Tag = "No,Name,Address" '‚±‚ê‚ÍƒR[ƒh‚Å‚Í‚È‚­ƒvƒƒpƒeƒBƒEƒBƒ“ƒhƒE‚Åİ’è‚µ‚Ä‚à—Ç‚¢
+    lstFavorite.Tag = "No,Name,Address" 'ã“ã‚Œã¯ã‚³ãƒ¼ãƒ‰ã§ã¯ãªããƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã§è¨­å®šã—ã¦ã‚‚è‰¯ã„
 
     ArrayList.CopyToListbox lstFavorite
 
@@ -282,9 +282,9 @@ ListBox/ComboBox‚ÌTag‚ÉArrayList‚ÌƒŒƒR[ƒh‚ğ‘Î‰‚Ã‚¯‚éƒtƒB[ƒ‹ƒh–¼ƒŠƒXƒgiƒJƒ“ƒ}
 **See also**
 
 * ArrayList.ParseFromListbox
-* Dictionary ƒNƒ‰ƒX
-* INewInstance ƒCƒ“ƒ^[ƒtƒF[ƒX
-* IDictionaryAccessor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* Dictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* IDictionaryAccessor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.8 ParseFromListObject(ArrayList)
@@ -299,8 +299,8 @@ Set IList = ArrayList.ParseFromListObject(objList,[obj = Nothing])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|objList|•K{|Listobject|Parse‚·‚é Listobject ‚ğw’è|
-|obj|È—ª‰Â|Object|ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚ğw’èBÈ—ª‚Í Dictionary |
+|objList|å¿…é ˆ|Listobject|Parseã™ã‚‹ Listobject ã‚’æŒ‡å®š|
+|obj|çœç•¥å¯|Object|ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’æŒ‡å®šã€‚çœç•¥æ™‚ã¯ Dictionary |
 
 **Return Value**
 
@@ -308,10 +308,10 @@ ArrayList
 
 **Remarks**
 
-ListObject ƒp[ƒX<br>
-Listobject‚©‚çArrayList(ƒŒƒR[ƒh‚ÍDictionary)‚ğ¶¬‚·‚éB<br>
-ListObject(ƒe[ƒuƒ‹)‚Ì—ñƒwƒbƒ_‚Ìî•ñ‚ª•K{<br>
-ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚Í INewInstance ‚Æ IDictionaryAccessor ‚ğ Implements ‚µ‚½ƒNƒ‰ƒX‚Å‚ ‚é‚±‚ÆB
+ListObject ãƒ‘ãƒ¼ã‚¹<br>
+Listobjectã‹ã‚‰ArrayList(ãƒ¬ã‚³ãƒ¼ãƒ‰ã¯Dictionary)ã‚’ç”Ÿæˆã™ã‚‹ã€‚<br>
+ListObject(ãƒ†ãƒ¼ãƒ–ãƒ«)ã®åˆ—ãƒ˜ãƒƒãƒ€ã®æƒ…å ±ãŒå¿…é ˆ<br>
+ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯ INewInstance ã¨ IDictionaryAccessor ã‚’ Implements ã—ãŸã‚¯ãƒ©ã‚¹ã§ã‚ã‚‹ã“ã¨ã€‚
 
 **Example**
 
@@ -347,9 +347,9 @@ End Sub
 **See also**
 
 * ArrayList.CopyToListObject
-* Dictionary ƒNƒ‰ƒX
-* INewInstance ƒCƒ“ƒ^[ƒtƒF[ƒX
-* IDictionaryAccessor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* Dictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* IDictionaryAccessor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.9 CopyToListObject(ArrayList)
@@ -364,18 +364,18 @@ ArrayList.CopyToListObject objList
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|objList|•K{|Object|copy‚·‚é ListBox or ComboBox ‚ğw’è|
+|objList|å¿…é ˆ|Object|copyã™ã‚‹ ListBox or ComboBox ã‚’æŒ‡å®š|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-ListObject(ƒe[ƒuƒ‹‹@”\)‚ÖƒRƒs[<br>
-ArrayList‚Ì“à—e‚ğListobject‚ÉƒRƒs[‚·‚éB<br>
-Listobject‚ÉArrayList‚ÌƒŒƒR[ƒh‚ğ‘Î‰‚Ã‚¯‚é—ñ–¼‚ª•K{B<br>
-ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚Í INewInstance ‚Æ IDictionaryAccessor ‚ğ Implements ‚µ‚½ƒNƒ‰ƒX‚Å‚ ‚é‚±‚ÆB
+ListObject(ãƒ†ãƒ¼ãƒ–ãƒ«æ©Ÿèƒ½)ã¸ã‚³ãƒ”ãƒ¼<br>
+ArrayListã®å†…å®¹ã‚’Listobjectã«ã‚³ãƒ”ãƒ¼ã™ã‚‹ã€‚<br>
+Listobjectã«ArrayListã®ãƒ¬ã‚³ãƒ¼ãƒ‰ã‚’å¯¾å¿œã¥ã‘ã‚‹åˆ—åãŒå¿…é ˆã€‚<br>
+ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯ INewInstance ã¨ IDictionaryAccessor ã‚’ Implements ã—ãŸã‚¯ãƒ©ã‚¹ã§ã‚ã‚‹ã“ã¨ã€‚
 
 **Example**
 
@@ -410,9 +410,9 @@ End Sub
 **See also**
 
 * ArrayList.ParseFromListbox
-* Dictionary ƒNƒ‰ƒX
-* INewInstance ƒCƒ“ƒ^[ƒtƒF[ƒX
-* IDictionaryAccessor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* Dictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* IDictionaryAccessor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.10 CopyToRange(ArrayList)
@@ -427,29 +427,29 @@ ArrayList.CopyToRange objct
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|object|•K{|Range|copy‚·‚éƒV[ƒg‚Ì”ÍˆÍ(Range)‚Ì¶ã‚ğw’è|
+|object|å¿…é ˆ|Range|copyã™ã‚‹ã‚·ãƒ¼ãƒˆã®ç¯„å›²(Range)ã®å·¦ä¸Šã‚’æŒ‡å®š|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-ArrayList‚ğƒV[ƒg‚Ö“\‚è•t‚¯‚é<br>
-w’è‚³‚ê‚½Range‚ğ‹N“_‚ÉArrayList‚Ì“à—e‚ğ“\‚è•t‚¯‚é<br>
-Listobject‚ÉArrayList‚ÌƒŒƒR[ƒh‚ğ‘Î‰‚Ã‚¯‚é—ñ–¼‚ª•K{B<br>
-ƒŒƒR[ƒh‚Ég—p‚·‚éƒIƒuƒWƒFƒNƒg‚Í INewInstance ‚Æ IDictionaryAccessor ‚ğ Implements ‚µ‚½ƒNƒ‰ƒX‚Å‚ ‚é‚±‚ÆB
+ArrayListã‚’ã‚·ãƒ¼ãƒˆã¸è²¼ã‚Šä»˜ã‘ã‚‹<br>
+æŒ‡å®šã•ã‚ŒãŸRangeã‚’èµ·ç‚¹ã«ArrayListã®å†…å®¹ã‚’è²¼ã‚Šä»˜ã‘ã‚‹<br>
+Listobjectã«ArrayListã®ãƒ¬ã‚³ãƒ¼ãƒ‰ã‚’å¯¾å¿œã¥ã‘ã‚‹åˆ—åãŒå¿…é ˆã€‚<br>
+ãƒ¬ã‚³ãƒ¼ãƒ‰ã«ä½¿ç”¨ã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯ INewInstance ã¨ IDictionaryAccessor ã‚’ Implements ã—ãŸã‚¯ãƒ©ã‚¹ã§ã‚ã‚‹ã“ã¨ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
 * ArrayList.ParseFromListbox
-* Dictionary ƒNƒ‰ƒX
-* INewInstance ƒCƒ“ƒ^[ƒtƒF[ƒX
-* IDictionaryAccessor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* Dictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* IDictionaryAccessor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.11 GetIList(ArrayList)
@@ -464,7 +464,7 @@ Listobject‚ÉArrayList‚ÌƒŒƒR[ƒh‚ğ‘Î‰‚Ã‚¯‚é—ñ–¼‚ª•K{B<br>
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|object|•K{|Object|ToIDictionaryAccessor I/F ‚É‘Î‰‚·‚éƒNƒ‰ƒX|
+|object|å¿…é ˆ|Object|ToIDictionaryAccessor I/F ã«å¯¾å¿œã™ã‚‹ã‚¯ãƒ©ã‚¹|
 
 **Return Value**
 
@@ -472,7 +472,7 @@ IList I/F
 
 **Remarks**
 
-IList I/F ‚ğæ“¾‚·‚éB
+IList I/F ã‚’å–å¾—ã™ã‚‹ã€‚
 
 **Example**
 
@@ -480,7 +480,7 @@ IList I/F ‚ğæ“¾‚·‚éB
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.12 Clear(IList I/F)
@@ -495,24 +495,24 @@ expression.Clear
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|Range|IList I/F|
+|expression|å¿…é ˆ|Range|IList I/F|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList‚Ì‘S€–Ú‚ğƒNƒŠƒA‚µ‚Ü‚·B
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayListã®å…¨é …ç›®ã‚’ã‚¯ãƒªã‚¢ã—ã¾ã™ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.13 Add(IList I/F)
@@ -527,25 +527,25 @@ expression.Add(var)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
-|var|•K{|Variant|’Ç‰Á‚·‚é•Ï”‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
+|var|å¿…é ˆ|Variant|è¿½åŠ ã™ã‚‹å¤‰æ•°ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚É€–Ú‚ğ’Ç‰Á‚·‚éB
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã«é …ç›®ã‚’è¿½åŠ ã™ã‚‹ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.14 Insert(IList I/F)
@@ -560,26 +560,26 @@ expression.Insert(index, var)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
-|index|•K{|long|’Ç‰Á‚·‚éˆÊ’u‚ğw’è‚µ‚Ü‚·B|
-|var|•K{|Variant|’Ç‰Á‚·‚é•Ï”‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
+|index|å¿…é ˆ|long|è¿½åŠ ã™ã‚‹ä½ç½®ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
+|var|å¿…é ˆ|Variant|è¿½åŠ ã™ã‚‹å¤‰æ•°ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚Ìw’èˆÊ’u‚É€–Ú‚ğ’Ç‰Á‚·‚éB
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã®æŒ‡å®šä½ç½®ã«é …ç›®ã‚’è¿½åŠ ã™ã‚‹ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.15 Count(IList I/F)
@@ -594,24 +594,24 @@ var = expression.Count
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-ArrayList‚Ì—v‘f”‚ğ•Ô‹p
+ArrayListã®è¦ç´ æ•°ã‚’è¿”å´
 
 **Remarks**
 
-IList I/F ‚ÌƒvƒƒpƒeƒB‚Å‚·B<br>
-ArrayList —v‘f”‚ğ•Ô‹p
+IList I/F ã®ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã§ã™ã€‚<br>
+ArrayList è¦ç´ æ•°ã‚’è¿”å´
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.16 Item(IList I/F)
@@ -626,25 +626,25 @@ var = expression.Item(idx)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
-|idx|•K{|IList|Long|æ“¾‚·‚é€–Ú‚ÌˆÊ’u‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
+|idx|å¿…é ˆ|IList|Long|å–å¾—ã™ã‚‹é …ç›®ã®ä½ç½®ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-ArrayList ‚Ìw’èˆÊ’u‚Ì€–Ú
+ArrayList ã®æŒ‡å®šä½ç½®ã®é …ç›®
 
 **Remarks**
 
-IList I/F ‚ÌƒvƒƒpƒeƒB‚Å‚·B<br>
-ArrayList ‚Ìw’èˆÊ’u‚Ì€–Ú‚ğæ“¾
+IList I/F ã®ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã§ã™ã€‚<br>
+ArrayList ã®æŒ‡å®šä½ç½®ã®é …ç›®ã‚’å–å¾—
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.17 RemoveAt(IList I/F)
@@ -659,25 +659,25 @@ var = expression.RemoveAt(idx)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
-|idx|•K{|IList|Long|íœ‚·‚é€–Ú‚ÌˆÊ’u‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
+|idx|å¿…é ˆ|IList|Long|å‰Šé™¤ã™ã‚‹é …ç›®ã®ä½ç½®ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-ArrayList ‚Ìw’èˆÊ’u‚Ì€–Ú
+ArrayList ã®æŒ‡å®šä½ç½®ã®é …ç›®
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚Ìw’èˆÊ’u‚Ì€–Ú‚ğíœ
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã®æŒ‡å®šä½ç½®ã®é …ç›®ã‚’å‰Šé™¤
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.18 Sort(IList I/F)
@@ -692,25 +692,25 @@ var = expression.Sort([cp = Nothing])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
-|CP|È—ª‰Â|IComparer|ƒ\[ƒgğŒ‚ğw’è‚µ‚Ü‚·BÈ—ª‚ÍBinaryCompare‚Å‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
+|CP|çœç•¥å¯|IComparer|ã‚½ãƒ¼ãƒˆæ¡ä»¶ã‚’æŒ‡å®šã—ã¾ã™ã€‚çœç•¥æ™‚ã¯BinaryCompareã§ã™ã€‚|
 
 **Return Value**
 
-ArrayList ‚Ìw’èˆÊ’u‚Ì€–Ú
+ArrayList ã®æŒ‡å®šä½ç½®ã®é …ç›®
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚Ìw’èˆÊ’u‚Ì€–Ú‚ğíœ
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã®æŒ‡å®šä½ç½®ã®é …ç›®ã‚’å‰Šé™¤
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.19 ToArray(IList I/F)
@@ -725,24 +725,24 @@ var = expression.ToArray()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-”z—ñ‚ğ•Ô‹p
+é…åˆ—ã‚’è¿”å´
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚ğ‚P`‚QŸŒ³”z—ñ‚É•ÏŠ·
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã‚’ï¼‘ï½ï¼’æ¬¡å…ƒé…åˆ—ã«å¤‰æ›
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.20 ToCollection(IList I/F)
@@ -757,24 +757,24 @@ var = expression.ToCollection()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-Collection‚ğ•Ô‹p
+Collectionã‚’è¿”å´
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚ğCollection‚É•ÏŠ·
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã‚’Collectionã«å¤‰æ›
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.21 ToString(IList I/F)
@@ -789,24 +789,24 @@ var = expression.ToString()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-JSON•¶š—ñ‚ğ•Ô‹p
+JSONæ–‡å­—åˆ—ã‚’è¿”å´
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚ğJSON‚É•ÏŠ·
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã‚’JSONã«å¤‰æ›
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.22 GetCursor(IList I/F)
@@ -821,25 +821,25 @@ Set var = expression.GetCursor()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|IList|IList I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|IList|IList I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-ICursor I/F ‚ğ•Ô‹p
+ICursor I/F ã‚’è¿”å´
 
 **Remarks**
 
-IList I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ArrayList ‚Ì ICursor ƒCƒ“ƒ^[ƒtƒF[ƒX‚ğæ“¾
+IList I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ArrayList ã® ICursor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹ã‚’å–å¾—
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
-* ICursor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* ICursor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.23 Eof(ICursor I/F)
@@ -854,24 +854,24 @@ Set var = expression.Eof()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|ICursor|ICursor I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|ICursor|ICursor I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-ƒJ[ƒ\ƒ‹‚ªI—¹:True / ƒJ[ƒ\ƒ‹‚ªI—¹‚µ‚Ä‚¢‚È‚¢:False
+ã‚«ãƒ¼ã‚½ãƒ«ãŒçµ‚äº†:True / ã‚«ãƒ¼ã‚½ãƒ«ãŒçµ‚äº†ã—ã¦ã„ãªã„:False
 
 **Remarks**
 
-ICursor I/F ‚ÌƒvƒƒpƒeƒB‚Å‚·B<br>
-ICursor ‚Ì Eof ƒvƒƒpƒeƒB‚ğæ“¾BƒJ[ƒ\ƒ‹‚ÌI—¹‚ğŒŸo‚µ‚Ü‚·B
+ICursor I/F ã®ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã§ã™ã€‚<br>
+ICursor ã® Eof ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã‚’å–å¾—ã€‚ã‚«ãƒ¼ã‚½ãƒ«ã®çµ‚äº†ã‚’æ¤œå‡ºã—ã¾ã™ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* ICursor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* ICursor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.24 Item(ICursor I/F)
@@ -886,24 +886,24 @@ Set var = expression.Item()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|ICursor|ICursor I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|ICursor|ICursor I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-ƒJ[ƒ\ƒ‹ˆÊ’u‚Ì“à—e‚ğæ“¾‚µ‚Ü‚·B
+ã‚«ãƒ¼ã‚½ãƒ«ä½ç½®ã®å†…å®¹ã‚’å–å¾—ã—ã¾ã™ã€‚
 
 **Remarks**
 
-ICursor I/F ‚ÌƒvƒƒpƒeƒB‚Å‚·B<br>
-ICursor ‚Ì Item ƒvƒƒpƒeƒB‚ğæ“¾BArrayList‚Ì“à—e‚ğæ“¾‚µ‚Ü‚·B
+ICursor I/F ã®ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã§ã™ã€‚<br>
+ICursor ã® Item ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã‚’å–å¾—ã€‚ArrayListã®å†…å®¹ã‚’å–å¾—ã—ã¾ã™ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* ICursor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* ICursor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.25 MoveFirst(ICursor I/F)
@@ -918,24 +918,24 @@ expression.MoveFirst()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|ICursor|ICursor I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|ICursor|ICursor I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-ICursor I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ƒJ[ƒ\ƒ‹ˆÊ’u‚Ì‰Šú‰»‚ğs‚¢‚Ü‚·B
+ICursor I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ã‚«ãƒ¼ã‚½ãƒ«ä½ç½®ã®åˆæœŸåŒ–ã‚’è¡Œã„ã¾ã™ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* ICursor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* ICursor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.26 MoveNext(ICursor I/F)
@@ -950,24 +950,24 @@ expression.MoveNext()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|ICursor|ICursor I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|ICursor|ICursor I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-‚È‚µ
+ãªã—
 
 **Remarks**
 
-ICursor I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-ƒJ[ƒ\ƒ‹ˆÊ’u‚ğŸ‚ÉˆÚ“®‚µ‚Ü‚·B
+ICursor I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+ã‚«ãƒ¼ã‚½ãƒ«ä½ç½®ã‚’æ¬¡ã«ç§»å‹•ã—ã¾ã™ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* ICursor ƒCƒ“ƒ^[ƒtƒF[ƒX
+* ICursor ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
 
 ---
 #### 2.2.1.27 NewInstance(INewInstance I/F)
@@ -982,23 +982,22 @@ expression.NewInstance()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|•K{|ICursor|INewInstance I/F ‚ğw’è‚µ‚Ü‚·B|
+|expression|å¿…é ˆ|ICursor|INewInstance I/F ã‚’æŒ‡å®šã—ã¾ã™ã€‚|
 
 **Return Value**
 
-V‚µ‚¢ArrayList‚ÌƒCƒ“ƒXƒ^ƒ“ƒX(IList I/F)
+æ–°ã—ã„ArrayListã®ã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹(IList I/F)
 
 **Remarks**
 
-INewInstance I/F ‚Ìƒƒ\ƒbƒh‚Å‚·B<br>
-V‚µ‚¢ƒCƒ“ƒXƒ^ƒ“ƒX(IList I/F)‚ğ¶¬‚µ‚Ä•Ô‹p‚µ‚Ü‚·B
+INewInstance I/F ã®ãƒ¡ã‚½ãƒƒãƒ‰ã§ã™ã€‚<br>
+æ–°ã—ã„ã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹(IList I/F)ã‚’ç”Ÿæˆã—ã¦è¿”å´ã—ã¾ã™ã€‚
 
 **Example**
 
-‚È‚µ
+ãªã—
 
 **See also**
 
-* IList ƒCƒ“ƒ^[ƒtƒF[ƒX
-* INewInstance ƒCƒ“ƒ^[ƒtƒF[ƒX
-
+* IList ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹
+* INewInstance ã‚¤ãƒ³ã‚¿ãƒ¼ãƒ•ã‚§ãƒ¼ã‚¹

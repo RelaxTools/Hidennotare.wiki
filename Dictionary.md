@@ -1,27 +1,27 @@
-### 2.2.2 Dictionary ƒNƒ‰ƒX
+### 2.2.2 Dictionary ã‚¯ãƒ©ã‚¹
 
 **Remarks**
 
-Scripting.Dictionary ‚ÌƒRƒ“ƒ|ƒWƒbƒgiˆÚ÷jƒNƒ‰ƒXB
+Scripting.Dictionary ã®ã‚³ãƒ³ãƒã‚¸ãƒƒãƒˆï¼ˆç§»è­²ï¼‰ã‚¯ãƒ©ã‚¹ã€‚
 
-* IDictionary I/F ‚ğg—p‚·‚é•K—v‚ª‚ ‚éB
-* –{‰Æ‚ÆˆÙ‚È‚é“_BFor Each ‚ğg‚¤ê‡‚É‚Í XX.Keys ‚ğÈ—ª‚Å‚«‚Ü‚¹‚ñB
+* IDictionary I/F ã‚’ä½¿ç”¨ã™ã‚‹å¿…è¦ãŒã‚ã‚‹ã€‚
+* æœ¬å®¶ã¨ç•°ãªã‚‹ç‚¹ã€‚For Each ã‚’ä½¿ã†å ´åˆã«ã¯ XX.Keys ã‚’çœç•¥ã§ãã¾ã›ã‚“ã€‚
 
-**Scripting.Dictionary‚Æ‚Ì”äŠr**
+**Scripting.Dictionaryã¨ã®æ¯”è¼ƒ**
 
-|No.|Property/Method|Scripting.Dictionary|Dictionary(–{ƒNƒ‰ƒX)|
+|No.|Property/Method|Scripting.Dictionary|Dictionary(æœ¬ã‚¯ãƒ©ã‚¹)|
 |---|---|---|---|
-|1|Add|Z|Z|
-|2|Exists|Z|ContainsKey|
-|3|Items|Z|‚È‚µ|
-|4|Keys|Z|Z|
-|5|Remove|Z|Z|
-|6|RemoveAll|Z|Clear|
-|7|CompareMode|Z|‚È‚µ(BinaryCompareŒÅ’è)|
-|8|Count|Z|Z|
-|9|Item|Z|Z|
-|10|Key|Z|Z|
-|11|ToString|~|Z|
+|1|Add|ã€‡|ã€‡|
+|2|Exists|ã€‡|ContainsKey|
+|3|Items|ã€‡|ãªã—|
+|4|Keys|ã€‡|ã€‡|
+|5|Remove|ã€‡|ã€‡|
+|6|RemoveAll|ã€‡|Clear|
+|7|CompareMode|ã€‡|ãªã—(BinaryCompareå›ºå®š)|
+|8|Count|ã€‡|ã€‡|
+|9|Item|ã€‡|ã€‡|
+|10|Key|ã€‡|ã€‡|
+|11|ToString|Ã—|ã€‡|
 
 **Sample**
 
@@ -34,12 +34,11 @@ dic.Add Key, Value
 
 **Dependent**
 
-* Message ƒNƒ‰ƒX
-* StringBuilder ƒNƒ‰ƒX
-* ArrayList ƒNƒ‰ƒX
-* IDictionary ƒNƒ‰ƒX
-* INewInstance ƒNƒ‰ƒX
-* IDictionaryAccessor ƒNƒ‰ƒX
-* Convert ƒNƒ‰ƒX
-* ICursor ƒNƒ‰ƒX
-
+* Message ã‚¯ãƒ©ã‚¹
+* StringBuilder ã‚¯ãƒ©ã‚¹
+* ArrayList ã‚¯ãƒ©ã‚¹
+* IDictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¯ãƒ©ã‚¹
+* IDictionaryAccessor ã‚¯ãƒ©ã‚¹
+* Convert ã‚¯ãƒ©ã‚¹
+* ICursor ã‚¯ãƒ©ã‚¹

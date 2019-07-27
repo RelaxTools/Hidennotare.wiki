@@ -1,13 +1,13 @@
-### 2.2.3 OrderedDictionary �N���X
+### 2.2.3 OrderedDictionary クラス
 
 **Remarks**
 
-Dictionary �N���X���R���|�W�b�g�i�ڏ��j�����N���X�B<br>
-Key�̒l���ǉ�����ۏ؂��܂��B
+Dictionary クラスをコンポジット（移譲）したクラス。<br>
+Keyの値が追加順を保証します。
 
-* IDictionary I/F ���g�p����K�v������B
-* �{�ƂƈقȂ�_�BFor Each ���g���ꍇ�ɂ� XX.Keys ���ȗ��ł��Ȃ��B
-* Orderd �Ȃ̂Œǉ������ێ����邽�ߍ폜�̃p�t�H�[�}���X�͈����̂Œ��ӁB
+* IDictionary I/F を使用する必要がある。
+* 本家と異なる点。For Each を使う場合には XX.Keys を省略できない。
+* Orderd なので追加順を維持するため削除のパフォーマンスは悪いので注意。
 
 **Implements**
 * ICursor
@@ -23,4 +23,3 @@ Set dic = New OrderedDictionary
 
 dic.Add Key, Value
 ```
-

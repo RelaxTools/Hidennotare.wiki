@@ -1,25 +1,25 @@
-### 2.2.5 JSON ƒNƒ‰ƒX
+### 2.2.5 JSON ã‚¯ãƒ©ã‚¹
 
 **Remarks**
 
-JSON•¶š—ñ‚©‚çƒIƒuƒWƒFƒNƒg‚ğƒp[ƒX‚·‚éƒNƒ‰ƒX‚Å‚·B<br>
-**‚±‚ÌƒNƒ‰ƒX‚Í StaticƒNƒ‰ƒX(Attribute VB_PredeclaredId = True) ‚Å‚·B**
+JSONæ–‡å­—åˆ—ã‹ã‚‰ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ãƒ‘ãƒ¼ã‚¹ã™ã‚‹ã‚¯ãƒ©ã‚¹ã§ã™ã€‚<br>
+**ã“ã®ã‚¯ãƒ©ã‚¹ã¯ Staticã‚¯ãƒ©ã‚¹(Attribute VB_PredeclaredId = True) ã§ã™ã€‚**
 
 **Dependent**
 
-* Message ƒNƒ‰ƒX
-* StringBuilder ƒNƒ‰ƒX
-* ArrayList ƒNƒ‰ƒX
-* Dictionary ƒNƒ‰ƒX
-* IList ƒNƒ‰ƒX
-* IDictionary ƒNƒ‰ƒX
-* INewInstance ƒNƒ‰ƒX
-* IDictionaryAccessor ƒNƒ‰ƒX
-* StringHelper ƒNƒ‰ƒX
-* Convert ƒNƒ‰ƒX
-* ICursor ƒNƒ‰ƒX
-* CharCursor ƒNƒ‰ƒX
-* IConstructor ƒNƒ‰ƒX
+* Message ã‚¯ãƒ©ã‚¹
+* StringBuilder ã‚¯ãƒ©ã‚¹
+* ArrayList ã‚¯ãƒ©ã‚¹
+* Dictionary ã‚¯ãƒ©ã‚¹
+* IList ã‚¯ãƒ©ã‚¹
+* IDictionary ã‚¯ãƒ©ã‚¹
+* INewInstance ã‚¯ãƒ©ã‚¹
+* IDictionaryAccessor ã‚¯ãƒ©ã‚¹
+* StringHelper ã‚¯ãƒ©ã‚¹
+* Convert ã‚¯ãƒ©ã‚¹
+* ICursor ã‚¯ãƒ©ã‚¹
+* CharCursor ã‚¯ãƒ©ã‚¹
+* IConstructor ã‚¯ãƒ©ã‚¹
 
 ---
 #### 2.2.5.1 ParseJSON(JSON)
@@ -34,34 +34,34 @@ Set object = JSON.ParseJSON(strJSON, [obj = Nothing])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strJSON|•K{|String|JSON•¶š—ñ‚ğw’è|
-|obj|È—ª‰Â|object/Collection|ƒIƒuƒWƒFƒNƒgiÈ—ª‰ÂjÈ—ª‚µ‚½ê‡AObject = Dictionary, Array = ArrayList ‚Åƒp[ƒX‚³‚ê‚Ü‚·B<br>JSON•¶š—ñ‚ªƒlƒXƒg‚³‚ê‚Ä‚¨‚èA•œŒ³‚·‚éƒIƒuƒWƒFƒNƒg‚ğw’è‚µ‚½‚¢ê‡ACollection ‚ÉƒCƒ“ƒXƒ^ƒ“ƒX‚ğİ’è‚µ‚½‚à‚Ì‚ğw’è‚·‚éB|
+|strJSON|å¿…é ˆ|String|JSONæ–‡å­—åˆ—ã‚’æŒ‡å®š|
+|obj|çœç•¥å¯|object/Collection|ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆï¼ˆçœç•¥å¯ï¼‰çœç•¥ã—ãŸå ´åˆã€Object = Dictionary, Array = ArrayList ã§ãƒ‘ãƒ¼ã‚¹ã•ã‚Œã¾ã™ã€‚<br>JSONæ–‡å­—åˆ—ãŒãƒã‚¹ãƒˆã•ã‚Œã¦ãŠã‚Šã€å¾©å…ƒã™ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’æŒ‡å®šã—ãŸã„å ´åˆã€Collection ã«ã‚¤ãƒ³ã‚¹ã‚¿ãƒ³ã‚¹ã‚’è¨­å®šã—ãŸã‚‚ã®ã‚’æŒ‡å®šã™ã‚‹ã€‚|
 
 **Return Value**
 
-•ÏŠ·Œã‚ÌƒIƒuƒWƒFƒNƒg
+å¤‰æ›å¾Œã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆ
 
 **Remarks**
 
-JSON•¶š—ñ‚©‚çDictionary(OrderedDictionary/SortedDictionary) ‚Ü‚½‚Í ArrayList ‚ğ•œŒ³‚·‚é‹@”\B<br>
-IDictionaryAccessor(I/F)‚ÆINewInstance(I/F)‚É‘Î‰‚·‚ê‚ÎA’Êí‚ÌƒNƒ‰ƒX‚É‚à•œŒ³‰Â”\B
+JSONæ–‡å­—åˆ—ã‹ã‚‰Dictionary(OrderedDictionary/SortedDictionary) ã¾ãŸã¯ ArrayList ã‚’å¾©å…ƒã™ã‚‹æ©Ÿèƒ½ã€‚<br>
+IDictionaryAccessor(I/F)ã¨INewInstance(I/F)ã«å¯¾å¿œã™ã‚Œã°ã€é€šå¸¸ã®ã‚¯ãƒ©ã‚¹ã«ã‚‚å¾©å…ƒå¯èƒ½ã€‚
 
 **Example**
 
-•¡”w’è‚·‚éê‡ACollection‚É‹l‚ß‚Äw’è‚·‚é
+è¤‡æ•°æŒ‡å®šã™ã‚‹å ´åˆã€Collectionã«è©°ã‚ã¦æŒ‡å®šã™ã‚‹
 
 ```
     Dim col As Collection
     Set col = new Collection
 
-    col.Add New OrderdDictionary  'ƒlƒXƒg‚Ì1ƒŒƒxƒ‹–Ú‚Ég—p‚³‚ê‚éƒIƒuƒWƒFƒNƒg
-    col.Add New ArrayList         'ƒlƒXƒg‚Ì2ƒŒƒxƒ‹–Ú‚Ég—p‚³‚ê‚éƒIƒuƒWƒFƒNƒg
-    col.Add New CustomPerson      'ƒlƒXƒg‚Ì3ƒŒƒxƒ‹–Ú‚Ég—p‚³‚ê‚éƒIƒuƒWƒFƒNƒg
+    col.Add New OrderdDictionary  'ãƒã‚¹ãƒˆã®1ãƒ¬ãƒ™ãƒ«ç›®ã«ä½¿ç”¨ã•ã‚Œã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆ
+    col.Add New ArrayList         'ãƒã‚¹ãƒˆã®2ãƒ¬ãƒ™ãƒ«ç›®ã«ä½¿ç”¨ã•ã‚Œã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆ
+    col.Add New CustomPerson      'ãƒã‚¹ãƒˆã®3ãƒ¬ãƒ™ãƒ«ç›®ã«ä½¿ç”¨ã•ã‚Œã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆ
 
     Set dic = JSON.ParseJSON(strJSON, col)
 ```
 
-’P”w’è‚·‚éê‡ACollection ‚ğ—p‚¢‚¸’¼Úw’è‚·‚é
+å˜æ•°æŒ‡å®šã™ã‚‹å ´åˆã€Collection ã‚’ç”¨ã„ãšç›´æ¥æŒ‡å®šã™ã‚‹
 
 ```
     Set dic = JSON.ParseJSON(strJSON, New CustomPerson)
@@ -69,8 +69,7 @@ IDictionaryAccessor(I/F)‚ÆINewInstance(I/F)‚É‘Î‰‚·‚ê‚ÎA’Êí‚ÌƒNƒ‰ƒX‚É‚à•œŒ³‰Â”
 
 **See also**
 
-* ArrayList ƒNƒ‰ƒX
-* Dictionary ƒNƒ‰ƒX
-* OrderdDictionary ƒNƒ‰ƒX
-* SortedDictionary ƒNƒ‰ƒX
-
+* ArrayList ã‚¯ãƒ©ã‚¹
+* Dictionary ã‚¯ãƒ©ã‚¹
+* OrderdDictionary ã‚¯ãƒ©ã‚¹
+* SortedDictionary ã‚¯ãƒ©ã‚¹

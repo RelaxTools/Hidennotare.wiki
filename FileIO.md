@@ -1,9 +1,9 @@
-### 2.2.7 FileIO ƒNƒ‰ƒX
+### 2.2.7 FileIO ã‚¯ãƒ©ã‚¹
 
 **Remarks**
 
-CreateObject ‚µ‚È‚­‚Ä‚àg‚¦‚é FileSystemObject<br>
-**‚±‚ÌƒNƒ‰ƒX‚Í StaticƒNƒ‰ƒX(Attribute VB_PredeclaredId = True) ‚Å‚·B**
+CreateObject ã—ãªãã¦ã‚‚ä½¿ãˆã‚‹ FileSystemObject<br>
+**ã“ã®ã‚¯ãƒ©ã‚¹ã¯ Staticã‚¯ãƒ©ã‚¹(Attribute VB_PredeclaredId = True) ã§ã™ã€‚**
 
 **Dependent**
 
@@ -19,16 +19,16 @@ boolean = FileIO.FileExists(strFile)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strFile|•K{|String|‘¶İƒ`ƒFƒbƒN‚ğs‚¤ƒtƒ@ƒCƒ‹‚ğƒtƒ‹ƒpƒX‚Åw’è‚µ‚Ä‚­‚¾‚³‚¢B|
+|strFile|å¿…é ˆ|String|å­˜åœ¨ãƒã‚§ãƒƒã‚¯ã‚’è¡Œã†ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ãƒ•ãƒ«ãƒ‘ã‚¹ã§æŒ‡å®šã—ã¦ãã ã•ã„ã€‚|
 
 **Return Value**
 
-‘¶İ‚·‚éê‡:True / ‘¶İ‚µ‚È‚¢ê‡:False
+å­˜åœ¨ã™ã‚‹å ´åˆ:True / å­˜åœ¨ã—ãªã„å ´åˆ:False
 
 **Remarks**
 
-ƒtƒ@ƒCƒ‹‘¶İƒ`ƒFƒbƒN<br>
-w’è‚³‚ê‚½ƒtƒ@ƒCƒ‹‚Ì‘¶İƒ`ƒFƒbƒN‚ğs‚¤
+ãƒ•ã‚¡ã‚¤ãƒ«å­˜åœ¨ãƒã‚§ãƒƒã‚¯<br>
+æŒ‡å®šã•ã‚ŒãŸãƒ•ã‚¡ã‚¤ãƒ«ã®å­˜åœ¨ãƒã‚§ãƒƒã‚¯ã‚’è¡Œã†
 
 **Example**
 
@@ -49,16 +49,16 @@ boolean = FileIO.FolderExists(strFolder)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strFolder|•K{|String|‘¶İƒ`ƒFƒbƒN‚ğs‚¤ƒtƒHƒ‹ƒ_‚ğw’è‚µ‚Ä‚­‚¾‚³‚¢B|
+|strFolder|å¿…é ˆ|String|å­˜åœ¨ãƒã‚§ãƒƒã‚¯ã‚’è¡Œã†ãƒ•ã‚©ãƒ«ãƒ€ã‚’æŒ‡å®šã—ã¦ãã ã•ã„ã€‚|
 
 **Return Value**
 
-‘¶İ‚·‚éê‡:True / ‘¶İ‚µ‚È‚¢ê‡:False
+å­˜åœ¨ã™ã‚‹å ´åˆ:True / å­˜åœ¨ã—ãªã„å ´åˆ:False
 
 **Remarks**
 
-ƒtƒHƒ‹ƒ_‘¶İƒ`ƒFƒbƒN<br>
-w’è‚³‚ê‚½ƒtƒHƒ‹ƒ_ƒ‹‚Ì‘¶İƒ`ƒFƒbƒN‚ğs‚¤
+ãƒ•ã‚©ãƒ«ãƒ€å­˜åœ¨ãƒã‚§ãƒƒã‚¯<br>
+æŒ‡å®šã•ã‚ŒãŸãƒ•ã‚©ãƒ«ãƒ€ãƒ«ã®å­˜åœ¨ãƒã‚§ãƒƒã‚¯ã‚’è¡Œã†
 
 **Example**
 
@@ -79,15 +79,15 @@ Set Object = FileIO.GetFile(strFile)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strFile|•K{|String|ƒtƒ@ƒCƒ‹‚ğw’è‚µ‚Ä‚­‚¾‚³‚¢B|
+|strFile|å¿…é ˆ|String|ãƒ•ã‚¡ã‚¤ãƒ«ã‚’æŒ‡å®šã—ã¦ãã ã•ã„ã€‚|
 
 **Return Value**
 
-Scripting.FileSystemObject ‚Ì FileObject B
+Scripting.FileSystemObject ã® FileObject ã€‚
 
 **Remarks**
 
-ƒtƒ@ƒCƒ‹ƒIƒuƒWƒFƒNƒgæ“¾
+ãƒ•ã‚¡ã‚¤ãƒ«ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆå–å¾—
 
 **Example**
 
@@ -108,16 +108,16 @@ Set Object = FileIO.GetFile(strFolder)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|FileIO|•K{BFileIO‚ğw’è‚µ‚Ä‚­‚¾‚³‚¢B|
-|strFile|•K{|String|ƒtƒ@ƒCƒ‹‚ğw’è‚µ‚Ä‚­‚¾‚³‚¢B|
+|FileIO|å¿…é ˆã€‚FileIOã‚’æŒ‡å®šã—ã¦ãã ã•ã„ã€‚|
+|strFile|å¿…é ˆ|String|ãƒ•ã‚¡ã‚¤ãƒ«ã‚’æŒ‡å®šã—ã¦ãã ã•ã„ã€‚|
 
 **Return Value**
 
-Scripting.FileSystemObject ‚Ì FolderObject
+Scripting.FileSystemObject ã® FolderObject
 
 **Remarks**
 
-ƒtƒHƒ‹ƒ_[ƒIƒuƒWƒFƒNƒgæ“¾
+ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆå–å¾—
 
 **Example**
 
@@ -126,4 +126,3 @@ Scripting.FileSystemObject ‚Ì FolderObject
 **See also**
 
 * FileIO.GetFolder
-
