@@ -1,0 +1,243 @@
+### 2.2.6 Clipboard クラス
+
+**Remarks**
+
+Clipboard に関するクラス<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
+
+**Dependent**
+
+* なし
+
+---
+#### 2.2.6.1 getObjectLink(Clipboard)
+
+**Syntax**
+
+```
+String = Clipboard.getObjectLink()
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+Excelのコピー元アドレス
+
+**Remarks**
+
+コピー元アドレスの取得<br>
+Excelでコピーした時のちかちかする範囲を取得できる。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.2.6.2 ClearClipboard(Clipboard)
+
+**Syntax**
+
+```
+String = Clipboard.ClearClipboard()
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+クリップボードのクリア<br>
+クリップボードをクリアします。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.2.6.3 CreatePictureFromClipboard(Clipboard)
+
+**Syntax**
+
+```
+Set StdPicture = Clipboard.CreatePictureFromClipboard(Object)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|Object|必須|Object|ピクチャ化したいシェイプを指定|
+
+**Return Value**
+
+StdPicture オブジェクト
+
+**Remarks**
+
+Picture オブジェクト生成<br>
+クリップボードのビットマップデータから Picture オブジェクトを作成する。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.2.6.4 GetCopyClipText(Clipboard)
+
+**Syntax**
+
+```
+String = Clipboard.GetCopyClipText()
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+クリップボードの改行(vbCrLf)で区切られたファイル情報を返却
+
+**Remarks**
+
+エクスプローラコピー情報取得<br>
+エクスプローラからのコピー情報を<br>
+
+**Example**
+
+```
+Dim strBuf As String
+Dim v As Variant
+
+strBuf = Clipboard.GetCopyClipText()
+
+v = Split(strBuf, vbCrLf)
+
+```
+
+**See also**
+
+* None
+
+---
+#### 2.2.6.5 SetClipText(Clipboard)
+
+**Syntax**
+
+```
+Clipboard.SetClipText strData
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strData|必須|String|改行で区切られたファイル情報|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+テキスト書き込み<br>
+クリップボードにテキストデータを書き込むプロシージャ<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.2.6.6 GetClipText(Clipboard)
+
+**Syntax**
+
+```
+strBuf = Clipboard.GetClipText()
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+クリップボードのテキストデータを返却
+
+**Remarks**
+
+テキストデータ取得<br>
+クリップボードからテキストデータを取得するプロシージャ(Unicode対応)<br>
+
+**Example**
+
+```
+Dim strBuf As String
+Dim v As Variant
+
+strBuf = Clipboard.GetCopyClipText()
+
+v = Split(strBuf, vbCrLf)
+
+```
+
+**See also**
+
+* None
+
+---
+#### 2.2.6.7 SetCopyClipText(Clipboard)
+
+**Syntax**
+
+```
+Clipboard.SetCopyClipText strBuf()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strBuf()|必須|String配列|ファイル情報の配列|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル情報書き込み<br>
+クリップボードにファイル情報を書き込むプロシージャ<br>
+エクプローラのコピーやアウトルックの添付が可能<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None

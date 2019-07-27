@@ -26,4 +26,5 @@
 [2.2.3 OrderedDictionary](https://github.com/RelaxTools/Hidennotare/wiki/OrderedDictionary)  
 [2.2.4 SortedDictionary](https://github.com/RelaxTools/Hidennotare/wiki/SortedDictionary)  
 [2.2.5 JSON](https://github.com/RelaxTools/Hidennotare/wiki/JSON)  
+[2.2.6 Clipboard](https://github.com/RelaxTools/Hidennotare/wiki/Clipboard)  
 [2.2.7 FileIO](https://github.com/RelaxTools/Hidennotare/wiki/FileIO)  
