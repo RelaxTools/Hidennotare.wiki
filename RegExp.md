@@ -56,3 +56,180 @@ End If
 **See also**
 
 * StdSch.Test
+
+---
+#### 2.2.9.2 Replace(RegExp)
+
+**Syntax**
+
+```
+string = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strText|必須|String|検索ターゲットの文字列を指定|
+|strExp|必須|String|正規表現パターンを指定|
+|strReplace|必須|String|置換文字列を指定|
+|blnIgnoreCase|省略可|Boolean|大文字と小文字を区別しない場合はTrue、デフォルト値はFalse|
+
+**Return Value**
+
+置換後の文字列
+
+**Remarks**
+
+文字列の正規表現置換<br>
+指定された正規表現文字列を検索し、パターンに一致する文字列が指定文字列で置換<br>
+
+**Example**
+
+**See also**
+
+* StdSch.Replace
+
+---
+#### 2.2.9.3 Execute(RegExp)
+
+**Syntax**
+
+```
+Set object = RegExp.Execute(strText, strExp, [blnIgnoreCase = False])
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strText|必須|String|検索ターゲットの文字列を指定|
+|strExp|必須|String|正規表現パターンを指定|
+|blnIgnoreCase|省略可|Boolean|大文字と小文字を区別しない場合はTrue、デフォルト値はFalse|
+
+**Return Value**
+
+Collection<MatchBean>を返却。
+
+**Remarks**
+
+文字列の正規表現検索<br>
+指定された正規表現文字列を検索し、パターンに一致する文字列が検索されたかどうかを示す<br>
+Collectionを返します。
+
+**Example**
+
+```
+Dim Col As Collection
+Dim m   As MatchBean
+Set Col = RegExp.Execute(strTarget, "[0-9]+")
+
+For Each m In Col
+    Debug.Print m.Value
+    Debug.Print m.Index
+    Debug.Print m.Length
+Next
+```
+
+**See also**
+
+* StdSch.Execute
+
+---
+#### 2.2.9.4 Check(RegExp)
+
+**Syntax**
+
+```
+boolean = RegExp.Check(strExp)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strExp|必須|String|検索パターンを指定|
+
+**Return Value**
+
+エラー:True/正常:False
+
+**Remarks**
+
+正規表現のチェック<br>
+正規表現をユーザに入力させる場合のチェックに使用<br>
+ブール (Boolean) 値を返します。
+
+**Example**
+
+**See also**
+
+* StdSch.Check
+
+---
+#### 2.2.9.5 ReplaceShape(RegExp)
+
+**Syntax**
+
+```
+RegExp.ReplaceShape sh, strText, strExp, strReplace, [blnIgnoreCase = False]
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|sh|必須|Shape|置換を行うShapeを指定|
+|strText|必須|String|検索ターゲットの文字列を指定|
+|strExp|必須|String|正規表現パターンを指定|
+|strReplace|必須|String|置換文字列を指定|
+|blnIgnoreCase|省略可|Boolean|大文字と小文字を区別しない場合はTrue、デフォルト値はFalse|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ShapeのReplace(書式維持Ver)<br>
+指定された正規表現文字列を検索し、パターンに一致する文字列が指定文字列で置換<br>
+
+**Example**
+
+**See also**
+
+* StdSch.ReplaceShape
+
+---
+#### 2.2.9.6 ReplaceRange(RegExp)
+
+**Syntax**
+
+```
+RegExp.ReplaceRange r, strText, strExp, strReplace, [blnIgnoreCase = False]
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|r|必須|Range|置換を行うRangeを指定|
+|strText|必須|String|検索ターゲットの文字列を指定|
+|strExp|必須|String|正規表現パターンを指定|
+|strReplace|必須|String|置換文字列を指定|
+|blnIgnoreCase|省略可|Boolean|大文字と小文字を区別しない場合はTrue、デフォルト値はFalse|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+RangeのReplace(書式維持Ver)<br>
+指定された正規表現文字列を検索し、パターンに一致する文字列が指定文字列で置換<br>
+
+**Example**
+
+**See also**
+
+* StdSch.ReplaceRange
