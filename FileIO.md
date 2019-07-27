@@ -17,9 +17,11 @@ CreateObject しなくても使える FileSystemObject<br>
 boolean = FileIO.FileExists(strFile)
 ```
 
+**Parameters**
+
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strFile|必須|String|存在チェックを行うファイルをフルパスで指定してください。|
+|strFile|必須|String|存在チェックを行うファイルを指定|
 
 **Return Value**
 
@@ -47,9 +49,11 @@ boolean = FileIO.FileExists(strFile)
 boolean = FileIO.FolderExists(strFolder)
 ```
 
+**Parameters**
+
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strFolder|必須|String|存在チェックを行うフォルダを指定してください。|
+|strFolder|必須|String|存在チェックを行うフォルダを指定|
 
 **Return Value**
 
@@ -77,9 +81,11 @@ boolean = FileIO.FolderExists(strFolder)
 Set Object = FileIO.GetFile(strFile)
 ```
 
+**Parameters**
+
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|strFile|必須|String|ファイルを指定してください。|
+|strFile|必須|String|ファイルを指定|
 
 **Return Value**
 
@@ -98,18 +104,19 @@ Scripting.FileSystemObject の FileObject 。
 * FileIO.GetFolder
 
 ---
-#### 2.2.7.4 GetFile(FileIO)
+#### 2.2.7.4 GetFolder(FileIO)
 
 **Syntax**
 
 ```
-Set Object = FileIO.GetFile(strFolder)
+Set Object = FileIO.GetFolder(strFolder)
 ```
+
+**Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|FileIO|必須。FileIOを指定してください。|
-|strFile|必須|String|ファイルを指定してください。|
+|strFolder|必須|String|フォルダを指定|
 
 **Return Value**
 
@@ -125,4 +132,62 @@ Scripting.FileSystemObject の FolderObject
 
 **See also**
 
-* FileIO.GetFolder
+* FileIO.GetFile
+
+---
+#### 2.2.7.5 TempFolder(FileIO)
+
+**Syntax**
+
+```
+folder = FileIO.TempFolder()
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+テンポラリフォルダのパス
+
+**Remarks**
+
+テンポラリフォルダ取得
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.2.7.6 AppDataFolder(FileIO)
+
+**Syntax**
+
+```
+folder = FileIO.AppDataFolder()
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+アプリケーションフォルダのパス
+
+**Remarks**
+
+アプリケーションフォルダ取得
+
+**Example**
+
+* None
+
+**See also**
+
+* None
