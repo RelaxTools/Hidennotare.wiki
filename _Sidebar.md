@@ -9,11 +9,11 @@
 [1.7 ArrayListとDictionaryのデシリアライズ化](https://github.com/RelaxTools/Hidennotare/wiki/1.7.-ArrayList%E3%81%A8Dictionary%E3%81%AE%E3%83%87%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E5%8C%96)  
 #### 2 リファレンス
 ##### 2.1 インターフェイス
-[2.1.1 IConstructor インターフェイス](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)  
+[2.1.1 IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)  
 ##### 2.2 クラス
-[2.2.1 ArrayList クラス](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)  
-[2.2.2 Dictionary クラス](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)  
-[2.2.3 OrderedDictionary クラス](https://github.com/RelaxTools/Hidennotare/wiki/OrderedDictionary)  
-[2.2.4 SortedDictionary クラス](https://github.com/RelaxTools/Hidennotare/wiki/SortedDictionary)  
-[2.2.5 JSON クラス](https://github.com/RelaxTools/Hidennotare/wiki/JSON)  
-[2.2.7 FileIO クラス](https://github.com/RelaxTools/Hidennotare/wiki/FileIO)  
+[2.2.1 ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)  
+[2.2.2 Dictionary](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)  
+[2.2.3 OrderedDictionary](https://github.com/RelaxTools/Hidennotare/wiki/OrderedDictionary)  
+[2.2.4 SortedDictionary](https://github.com/RelaxTools/Hidennotare/wiki/SortedDictionary)  
+[2.2.5 JSON](https://github.com/RelaxTools/Hidennotare/wiki/JSON)  
+[2.2.7 FileIO](https://github.com/RelaxTools/Hidennotare/wiki/FileIO)  
