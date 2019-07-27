@@ -3,6 +3,7 @@
 **Remarks**
 
 文字列検索<br>
+正規表現検索と互換性を持つ検索クラス<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
@@ -195,14 +196,14 @@ ShapeのReplace(書式維持Ver)<br>
 **Syntax**
 
 ```
-StdSch.ReplaceRange r, strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False]
+StdSch.ReplaceRange rng, strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False]
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|r|必須|Range|置換するRangeを指定|
+|rng|必須|Range|置換するRangeを指定|
 |strText|必須|String|検索ターゲットの文字列を指定|
 |strExp|必須|String|検索パターンを指定|
 |strReplace|必須|String|置換文字列を指定|

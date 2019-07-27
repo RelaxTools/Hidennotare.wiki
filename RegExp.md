@@ -206,14 +206,14 @@ ShapeのReplace(書式維持Ver)<br>
 **Syntax**
 
 ```
-RegExp.ReplaceRange r, strText, strExp, strReplace, [blnIgnoreCase = False]
+RegExp.ReplaceRange rng, strText, strExp, strReplace, [blnIgnoreCase = False]
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|r|必須|Range|置換を行うRangeを指定|
+|rng|必須|Range|置換を行うRangeを指定|
 |strText|必須|String|検索ターゲットの文字列を指定|
 |strExp|必須|String|正規表現パターンを指定|
 |strReplace|必須|String|置換文字列を指定|
