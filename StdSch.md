@@ -40,7 +40,7 @@ boolean = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = Fa
 
 **Remarks**
 
-文字列の検索d<br>
+文字列の検索<br>
 指定された文字列を検索し、パターンに一致する文字列が検索されたかどうかを示す<br>
 ブール (Boolean) 値を返します。
 

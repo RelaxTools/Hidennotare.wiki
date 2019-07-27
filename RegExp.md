@@ -3,6 +3,7 @@
 **Remarks**
 
 CreateObjectしなくても使える正規表現<br>
+VBScript.RegExpをラップしたクラスです。<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
@@ -38,17 +39,19 @@ boolean = RegExp.Test(strText, strExp, [blnIgnoreCase = False])
 
 **Remarks**
 
-文字列の検索d<br>
+文字列の正規表現検索<br>
 指定された正規表現文字列を検索し、パターンに一致する文字列が検索されたかどうかを示す<br>
 ブール (Boolean) 値を返します。
 
 **Example**
 
+```
 If RegExp.Test(strTarget, "[0-9]+") Then
     Debug.Print "Number"
 Else
     Debug.Print "Other"
 End If
+```
 
 **See also**
 
