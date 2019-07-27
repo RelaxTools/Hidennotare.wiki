@@ -10,6 +10,16 @@
 #### 2 リファレンス
 ##### 2.1 インターフェイス
 [2.1.1 IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)  
+[2.1.2 IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)  
+[2.1.3 IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)  
+[2.1.4 ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)  
+[2.1.5 IIterator](https://github.com/RelaxTools/Hidennotare/wiki/IIterator)  
+[2.1.6 IDictionaryAccessor](https://github.com/RelaxTools/Hidennotare/wiki/IDictionaryAccessor)  
+[2.1.7 INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)  
+[2.1.8 IReader](https://github.com/RelaxTools/Hidennotare/wiki/IReader)  
+[2.1.9 IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)  
+[2.1.10 IComparer](https://github.com/RelaxTools/Hidennotare/wiki/IComparer)  
+[2.1.11 IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)  
 ##### 2.2 クラス
 [2.2.1 ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)  
 [2.2.2 Dictionary](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)  
