@@ -9,7 +9,7 @@
 [1.7 ArrayListとDictionaryのデシリアライズ化](https://github.com/RelaxTools/Hidennotare/wiki/1.7.-ArrayList%E3%81%A8Dictionary%E3%81%AE%E3%83%87%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E5%8C%96)  
 #### 2 リファレンス
 ##### 2.1 標準モジュール
-[2.1.1 Core 標準モジュール](https://github.com/RelaxTools/Hidennotare/wiki/Core)  
+[2.1.1 Core](https://github.com/RelaxTools/Hidennotare/wiki/Core)  
 ##### 2.2 インターフェイス
 [2.2.1 IComparer](https://github.com/RelaxTools/Hidennotare/wiki/IComparer)  
 [2.2.2 IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)  
