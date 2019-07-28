@@ -191,3 +191,739 @@ folder = FileIO.AppDataFolder()
 **See also**
 
 * None
+
+---
+#### 2.3.4.7 FileSearch(FileIO)
+
+**Syntax**
+
+```
+FileIO.FileSearch strPath, varPatterns, Col, [SubDir = True, NaturalSort = True]
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|検索するフォルダを指定|
+|varPatterns|必須|Variant|ファイルのパターン|
+|Col|必須|Collection|検索したファイル一覧を返却する。|
+|SubDir|省略可|Boolean|Trueの場合サブフォルダを検索する。|
+|NaturalSort|省略可|NaturalSort|Trueの場合、自然数ソートを行う。省略時True|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル検索<br>
+FileSearchExの方が高速で多機能です。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* FileIO.FileSearch
+* FileIO.FileSearchEx
+* FileIO.SearchTreeForFile
+
+---
+#### 2.3.4.8 FileSearch(FileIO)
+
+**Syntax**
+
+```
+FileIO.FileSearch strPath, varPatterns, Col, [SubDir = True, NaturalSort = True]
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|検索するフォルダを指定|
+|varPatterns|必須|Variant|ファイルのパターンを指定。複数の場合には配列で指定。ワイルドカードが使用可能。|
+|Col|必須|Collection|検索したファイル一覧を返却する。|
+|SubDir|省略可|Boolean|True(-1):制限なし/False(0):指定フォルダのみ/階数:指定階数まで検索|
+|ReturnFind|省略可|NaturalSort|Trueの場合、自然数ソートを行う。省略時True|
+|NaturalSort|省略可|NaturalSort|Trueの場合、自然数ソートを行う。省略時True|
+|varExcludedFolder|省略可|除外フォルダを指定。|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル一覧取得(フィルタ高速版)<br>
+FileSystemObject は便利だが、フィルタがかけられず、全部のファイルを列挙するためファイル検索が遅い問題がある。<br>
+VBA.DIRは3桁以上の拡張子非対応、UNC非対応のため、Winddows API にて実装<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* FileIO.FileSearch
+* FileIO.FileSearchEx
+* FileIO.SearchTreeForFile
+
+---
+#### 2.3.4.9 SearchTreeForFile(FileIO)
+
+**Syntax**
+
+```
+strfile = FileIO.SearchTreeForFile(strPath, strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|検索するフォルダを指定|
+|strFile|必須|String|ファイルのパターンを指定。ワイルドカードが使用可能。|
+
+**Return Value**
+
+検索したファイル名
+
+**Remarks**
+
+ファイル検索<br>
+指定のファイルがファイルが見つかったら即リターンします。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* FileIO.FileSearch
+* FileIO.FileSearchEx
+* FileIO.SearchTreeForFile
+
+---
+#### 2.3.4.10 BuildPath(FileIO)
+
+**Syntax**
+
+```
+strfile = FileIO.BuildPath(strPath, strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|結合するフォルダを指定|
+|strFile|必須|String|結合ファイルを指定|
+
+**Return Value**
+
+結合したファイル名
+
+**Remarks**
+
+ファイルパス結合<br>
+指定のファイルがファイルが見つかったら即リターンします。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.11 DeleteFile(FileIO)
+
+**Syntax**
+
+```
+FileIO.DeleteFile(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strFile|必須|String|削除するファイルを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル削除<br>
+指定ファイルを削除<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.12 TruncateFile(FileIO)
+
+**Syntax**
+
+```
+FileIO.TruncateFile(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strFile|必須|String|クリアするファイルを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル内容のクリア<br>
+ファイルを削除するのではなく内容のクリア<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.13 DeleteFolder(FileIO)
+
+**Syntax**
+
+```
+FileIO.DeleteFolder(strPath)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|削除するフォルダを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+フォルダ削除<br>
+指定フォルダを以下を含む、フォルダ自体を削除<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* ClearFolder
+
+---
+#### 2.3.4.14 ClearFolder(FileIO)
+
+**Syntax**
+
+```
+FileIO.ClearFolder(strPath)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|クリアするフォルダを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+指定フォルダ以下ファイル＆フォルダ削除<br>
+指定フォルダは消さずにそれ以下を消すことに注意<br>
+ワークフォルダのクリアに向く<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* DeleteFolder
+
+---
+#### 2.3.4.15 CreateFolder(FileIO)
+
+**Syntax**
+
+```
+FileIO.CreateFolder(strPath)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|作成するフォルダを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+フォルダ作成<br>
+上位フォルダが無い場合、再帰で作成する。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* ClearFolder
+
+---
+#### 2.3.4.16 GetFileName(FileIO)
+
+**Syntax**
+
+```
+FileName = FileIO.GetFileName(strPath)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|ファイルを含むフォルダを指定|
+
+**Return Value**
+
+ファイル名のみを返却
+
+**Remarks**
+
+ファイル名取得<br>
+パス情報からファイル名を取得<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* GetExtensionName
+* GetBaseName
+* GetParentFolderName
+
+---
+#### 2.3.4.17 GetExtensionName(FileIO)
+
+**Syntax**
+
+```
+ExtensionName = FileIO.GetExtensionName(strPath)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|ファイルを含むフォルダを指定|
+
+**Return Value**
+
+拡張子のみを返却
+
+**Remarks**
+
+拡張子取得<br>
+パス情報又はファイルから拡張子を取得<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* GetFileName
+* GetBaseName
+* GetParentFolderName
+
+---
+#### 2.3.4.18 GetBaseName(FileIO)
+
+**Syntax**
+
+```
+BaseName = FileIO.GetBaseName(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|ファイルを含むフォルダを指定|
+
+**Return Value**
+
+拡張子を除いたファイル名のみを返却
+
+**Remarks**
+
+ファイル名取得（拡張子除く）<br>
+拡張子を除いたファイル名のみを取得<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* GetFileName
+* GetExtensionName
+* GetParentFolderName
+
+---
+#### 2.3.4.19 GetParentFolderName(FileIO)
+
+**Syntax**
+
+```
+PathName = FileIO.GetParentFolderName(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strPath|必須|String|ファイルを含むフォルダを指定|
+
+**Return Value**
+
+上位パスのみを返却
+
+**Remarks**
+
+パス情報取得<br>
+指定ファイルの上位パスを返却する。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* GetFileName
+
+---
+#### 2.3.4.20 SetMyDocument(FileIO)
+
+**Syntax**
+
+```
+FileIO.SetMyDocument(strFile)
+```
+
+**Parameters**
+
+なし
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+マイドキュメントフォルダ移動<br>
+カレントフォルダをマイドキュメントに移動する。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.21 DriveToUNC(FileIO)
+
+**Syntax**
+
+```
+uncPath = FileIO.DriveToUNC(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strFile|必須|String|ドライブを含むファイル／フォルダを指定|
+
+**Return Value**
+
+上位パスのみを返却
+
+**Remarks**
+
+ドライブ名→UNC名変換<br>
+ドライブ名(J:等)を指定。エラーの場合ドライブ名をそのまま返却<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.22 OpenFolder(FileIO)
+
+**Syntax**
+
+```
+FileIO.OpenFolder(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strFolder|必須|String|開くフォルダを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+フォルダを開く<br>
+指定フォルダをエクスプローラで開く<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.23 OpenFileOnExplorer(FileIO)
+
+**Syntax**
+
+```
+FileIO.OpenFileOnExplorer(strFile)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|strFile|必須|String|開くファイルを指定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイルをエクスプローラーで開いて選択<br>
+初心者忘備録<br>
+https://www.ka-net.org/blog/?p=9180<br>
+指定したファイルをエクスプローラーで開いて選択するVBAマクロ<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.24 CopyFile(FileIO)
+
+**Syntax**
+
+```
+FileIO.CopyFile(source, destination, [keepTimestamp = False])
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|source|必須|String|コピー元|
+|destination|必須|コピー先|
+|keepTimestamp|必須|True:タイムスタンプを維持する/False:維持しない。デフォルトFalse|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイルコピー<br>
+タイムスタンプ維持＆読み取り専用の上書きコピー対応＆対象ファイル無でもエラーにならない<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+#### 2.3.4.25 SetCreationTime(FileIO)
+
+**Syntax**
+
+```
+FileIO.SetCreationTime(stFilePath, dtCreateTime)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|stFilePath|必須|String|作成日付を設定するファイルを指定|
+|dtCreateTime|必須|作成日付を設定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル／フォルダの作成日時設定<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* SetLastWriteTime
+* SetLastAccessTime
+
+---
+#### 2.3.4.26 SetLastWriteTime(FileIO)
+
+**Syntax**
+
+```
+FileIO.SetLastWriteTime(stFilePath, dtCreateTime)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|stFilePath|必須|String|更新日付を設定するファイルを指定|
+|dtCreateTime|必須|更新日付を設定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル／フォルダの更新日時設定<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* SetCreationTime
+* SetLastAccessTime
+
+---
+#### 2.3.4.27 SetLastAccessTime(FileIO)
+
+**Syntax**
+
+```
+FileIO.SetLastAccessTime(stFilePath, dtCreateTime)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|stFilePath|必須|String|アクセス日付を設定するファイルを指定|
+|dtCreateTime|必須|アクセス日付を設定|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+ファイル／フォルダのアクセス日時設定<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* SetCreationTime
+* SetLastWriteTime
+
+---
+#### 2.3.4.28 CreateFolderImage(FileIO)
+
+**Syntax**
+
+```
+FileIO.CreateFolderImage(source, destination)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|source|必須|String|コピー元|
+|destination|必須|コピー先|
+
+**Return Value**
+
+なし
+
+**Remarks**
+
+フォルダイメージコピー<br>
+元フォルダと同じ構成のフォルダを作成する。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
