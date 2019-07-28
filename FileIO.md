@@ -161,7 +161,7 @@ folder = FileIO.TempFolder()
 
 **See also**
 
-* None
+* FileIO.AppDataFolder
 
 ---
 #### 2.3.4.6 AppDataFolder(FileIO)
@@ -190,7 +190,7 @@ folder = FileIO.AppDataFolder()
 
 **See also**
 
-* None
+* FileIO.TempFolder
 
 ---
 #### 2.3.4.7 FileSearch(FileIO)
@@ -369,7 +369,7 @@ FileIO.DeleteFile(strFile)
 
 **See also**
 
-* None
+* FileIO.TruncateFile
 
 ---
 #### 2.3.4.12 TruncateFile(FileIO)
@@ -401,7 +401,7 @@ FileIO.TruncateFile(strFile)
 
 **See also**
 
-* None
+* FileIO.DeleteFile
 
 ---
 #### 2.3.4.13 DeleteFolder(FileIO)
@@ -433,7 +433,7 @@ FileIO.DeleteFolder(strPath)
 
 **See also**
 
-* ClearFolder
+* FileIO.ClearFolder
 
 ---
 #### 2.3.4.14 ClearFolder(FileIO)
@@ -466,7 +466,7 @@ FileIO.ClearFolder(strPath)
 
 **See also**
 
-* DeleteFolder
+* FileIO.DeleteFolder
 
 ---
 #### 2.3.4.15 CreateFolder(FileIO)
@@ -498,7 +498,7 @@ FileIO.CreateFolder(strPath)
 
 **See also**
 
-* ClearFolder
+* None
 
 ---
 #### 2.3.4.16 GetFileName(FileIO)
@@ -530,9 +530,9 @@ FileName = FileIO.GetFileName(strPath)
 
 **See also**
 
-* GetExtensionName
-* GetBaseName
-* GetParentFolderName
+* FileIO.GetExtensionName
+* FileIO.GetBaseName
+* FileIO.GetParentFolderName
 
 ---
 #### 2.3.4.17 GetExtensionName(FileIO)
@@ -564,9 +564,9 @@ ExtensionName = FileIO.GetExtensionName(strPath)
 
 **See also**
 
-* GetFileName
-* GetBaseName
-* GetParentFolderName
+* FileIO.GetFileName
+* FileIO.GetBaseName
+* FileIO.GetParentFolderName
 
 ---
 #### 2.3.4.18 GetBaseName(FileIO)
@@ -598,9 +598,9 @@ BaseName = FileIO.GetBaseName(strFile)
 
 **See also**
 
-* GetFileName
-* GetExtensionName
-* GetParentFolderName
+* FileIO.GetFileName
+* FileIO.GetExtensionName
+* FileIO.GetParentFolderName
 
 ---
 #### 2.3.4.19 GetParentFolderName(FileIO)
@@ -632,7 +632,9 @@ PathName = FileIO.GetParentFolderName(strFile)
 
 **See also**
 
-* GetFileName
+* FileIO.GetFileName
+* FileIO.GetExtensionName
+* FileIO.GetBaseName
 
 ---
 #### 2.3.4.20 SetMyDocument(FileIO)
@@ -726,7 +728,7 @@ FileIO.OpenFolder(strFile)
 
 **See also**
 
-* None
+* FileIO.OpenFileOnExplorer
 
 ---
 #### 2.3.4.23 OpenFileOnExplorer(FileIO)
@@ -760,7 +762,7 @@ https://www.ka-net.org/blog/?p=9180<br>
 
 **See also**
 
-* None
+* FileIO.OpenFolder
 
 ---
 #### 2.3.4.24 CopyFile(FileIO)
@@ -826,8 +828,8 @@ FileIO.SetCreationTime(stFilePath, dtCreateTime)
 
 **See also**
 
-* SetLastWriteTime
-* SetLastAccessTime
+* FileIO.SetLastWriteTime
+* FileIO.SetLastAccessTime
 
 ---
 #### 2.3.4.26 SetLastWriteTime(FileIO)
@@ -859,8 +861,8 @@ FileIO.SetLastWriteTime(stFilePath, dtCreateTime)
 
 **See also**
 
-* SetCreationTime
-* SetLastAccessTime
+* FileIO.SetCreationTime
+* FileIO.SetLastAccessTime
 
 ---
 #### 2.3.4.27 SetLastAccessTime(FileIO)
@@ -892,8 +894,8 @@ FileIO.SetLastAccessTime(stFilePath, dtCreateTime)
 
 **See also**
 
-* SetCreationTime
-* SetLastWriteTime
+* FileIO.SetCreationTime
+* FileIO.SetLastWriteTime
 
 ---
 #### 2.3.4.28 CreateFolderImage(FileIO)
