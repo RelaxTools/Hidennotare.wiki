@@ -1,4 +1,4 @@
-### 2.1.3 IDictionary インターフェイス
+### 2.2.4 IDictionary インターフェイス
 
 **Remarks**
 

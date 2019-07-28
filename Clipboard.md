@@ -1,4 +1,4 @@
-### 2.2.6 Clipboard クラス
+### 2.3.2 Clipboard クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ Clipboard に関するクラス<br>
 |2018-12-19|Ver.1.0.2|GetClipText CF_UNICODETEXT に変更<br>SetClipText CF_UNICODETEXT に変更<br>GetFileNameFromCliをUnicode対応<br>SetCopyClipTextをUnicode対応|
 
 ---
-#### 2.2.6.1 getObjectLink(Clipboard)
+#### 2.3.2.1 getObjectLink(Clipboard)
 
 **Syntax**
 
@@ -48,7 +48,7 @@ Excelでコピーした時のちかちかする範囲を取得できる。<br>
 * None
 
 ---
-#### 2.2.6.2 ClearClipboard(Clipboard)
+#### 2.3.2.2 ClearClipboard(Clipboard)
 
 **Syntax**
 
@@ -78,7 +78,7 @@ String = Clipboard.ClearClipboard()
 * None
 
 ---
-#### 2.2.6.3 CreatePictureFromClipboard(Clipboard)
+#### 2.3.2.3 CreatePictureFromClipboard(Clipboard)
 
 **Syntax**
 
@@ -110,7 +110,7 @@ Picture オブジェクト生成<br>
 * None
 
 ---
-#### 2.2.6.4 GetCopyClipText(Clipboard)
+#### 2.3.2.4 GetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -148,7 +148,7 @@ v = Split(strBuf, vbCrLf)
 * None
 
 ---
-#### 2.2.6.5 SetClipText(Clipboard)
+#### 2.3.2.5 SetClipText(Clipboard)
 
 **Syntax**
 
@@ -180,7 +180,7 @@ Clipboard.SetClipText strData
 * None
 
 ---
-#### 2.2.6.6 GetClipText(Clipboard)
+#### 2.3.2.6 GetClipText(Clipboard)
 
 **Syntax**
 
@@ -210,7 +210,7 @@ strBuf = Clipboard.GetClipText()
 * None
 
 ---
-#### 2.2.6.7 SetCopyClipText(Clipboard)
+#### 2.3.2.7 SetCopyClipText(Clipboard)
 
 **Syntax**
 

@@ -1,4 +1,4 @@
-### 2.1.10 IComparer インターフェイス
+### 2.2.1 IComparer インターフェイス
 
 **Remarks**
 

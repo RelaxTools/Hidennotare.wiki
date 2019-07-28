@@ -1,4 +1,4 @@
-### 2.1.1 IConstructor インターフェイス
+### 2.2.2 IConstructor インターフェイス
 
 **Remarks**
 

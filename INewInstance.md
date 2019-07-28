@@ -1,4 +1,4 @@
-### 2.1.7 INewInstance インターフェイス
+### 2.2.8 INewInstance インターフェイス
 
 **Remarks**
 

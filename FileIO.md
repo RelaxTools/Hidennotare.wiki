@@ -1,4 +1,4 @@
-### 2.2.7 FileIO クラス
+### 2.3.4 FileIO クラス
 
 **Remarks**
 
@@ -9,7 +9,7 @@ CreateObject しなくても使える FileSystemObject<br>
 
 
 ---
-#### 2.2.7.1 FileExists(FileIO)
+#### 2.3.4.1 FileExists(FileIO)
 
 **Syntax**
 
@@ -41,7 +41,7 @@ boolean = FileIO.FileExists(strFile)
 * FileIO.FolderExists
 
 ---
-#### 2.2.7.2 FolderExists(FileIO)
+#### 2.3.4.2 FolderExists(FileIO)
 
 **Syntax**
 
@@ -73,7 +73,7 @@ boolean = FileIO.FolderExists(strFolder)
 * FileIO.FileExists
 
 ---
-#### 2.2.7.3 GetFile(FileIO)
+#### 2.3.4.3 GetFile(FileIO)
 
 **Syntax**
 
@@ -104,7 +104,7 @@ Scripting.FileSystemObject の FileObject 。
 * FileIO.GetFolder
 
 ---
-#### 2.2.7.4 GetFolder(FileIO)
+#### 2.3.4.4 GetFolder(FileIO)
 
 **Syntax**
 
@@ -135,7 +135,7 @@ Scripting.FileSystemObject の FolderObject
 * FileIO.GetFile
 
 ---
-#### 2.2.7.5 TempFolder(FileIO)
+#### 2.3.4.5 TempFolder(FileIO)
 
 **Syntax**
 
@@ -164,7 +164,7 @@ folder = FileIO.TempFolder()
 * None
 
 ---
-#### 2.2.7.6 AppDataFolder(FileIO)
+#### 2.3.4.6 AppDataFolder(FileIO)
 
 **Syntax**
 

@@ -1,4 +1,4 @@
-### 2.2.2 Dictionary クラス
+### 2.3.3 Dictionary クラス
 
 **Remarks**
 

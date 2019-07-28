@@ -1,4 +1,4 @@
-### 2.1.5 IIterator インターフェイス
+### 2.2.6 IIterator インターフェイス
 
 **Remarks**
 
