@@ -10,6 +10,7 @@
 #### 2 リファレンス
 ##### 2.1 標準モジュール
 [2.1.1 Core](https://github.com/RelaxTools/Hidennotare/wiki/Core)  
+[2.1.2 Document](https://github.com/RelaxTools/Hidennotare/wiki/Document)  
 ##### 2.2 インターフェイス
 [2.2.1 IComparer](https://github.com/RelaxTools/Hidennotare/wiki/IComparer)  
 [2.2.2 IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)  
