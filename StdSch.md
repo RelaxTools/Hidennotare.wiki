@@ -1,4 +1,4 @@
-### 2.3.9 StdSch クラス
+### 2.3.16 StdSch クラス
 
 **Remarks**
 
@@ -17,7 +17,7 @@
 |2018-12-16|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.9.1 Test(StdSch)
+#### 2.3.16.1 Test(StdSch)
 
 **Syntax**
 
@@ -52,7 +52,7 @@ boolean = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = Fa
 * RegExp.Test
 
 ---
-#### 2.3.9.2 Replace(StdSch)
+#### 2.3.16.2 Replace(StdSch)
 
 **Syntax**
 
@@ -87,7 +87,7 @@ string = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, bln
 * RegExp.Replace
 
 ---
-#### 2.3.9.3 Execute(StdSch)
+#### 2.3.16.3 Execute(StdSch)
 
 **Syntax**
 
@@ -124,7 +124,7 @@ Collectionを返します。
 * StdSch.Execute
 
 ---
-#### 2.3.9.4 Check(StdSch)
+#### 2.3.16.4 Check(StdSch)
 
 **Syntax**
 
@@ -155,7 +155,7 @@ boolean = StdSch.Check(strExp)
 * RegExp.Test
 
 ---
-#### 2.3.9.5 ReplaceShape(StdSch)
+#### 2.3.16.5 ReplaceShape(StdSch)
 
 **Syntax**
 
@@ -191,7 +191,7 @@ ShapeのReplace(書式維持Ver)<br>
 * RegExp.ReplaceShape
 
 ---
-#### 2.3.9.6 ReplaceRange(StdSch)
+#### 2.3.16.6 ReplaceRange(StdSch)
 
 **Syntax**
 

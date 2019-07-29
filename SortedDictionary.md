@@ -1,4 +1,4 @@
-### 2.3.8 SortedDictionary クラス
+### 2.3.15 SortedDictionary クラス
 
 **Remarks**
 
