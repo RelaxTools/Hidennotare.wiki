@@ -1,4 +1,4 @@
-### 2.3.11 RangeCursor クラス
+### 2.3.12 RangeCursor クラス
 
 **Remarks**
 

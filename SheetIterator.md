@@ -1,4 +1,4 @@
-### 2.3.14 SheetIterator クラス
+### 2.3.15 SheetIterator クラス
 
 **Remarks**
 

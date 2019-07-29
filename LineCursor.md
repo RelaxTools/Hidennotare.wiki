@@ -1,4 +1,4 @@
-### 2.3.9 LineCursor クラス
+### 2.3.10 LineCursor クラス
 
 **Remarks**
 

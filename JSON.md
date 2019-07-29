@@ -1,4 +1,4 @@
-### 2.3.8 JSON クラス
+### 2.3.9 JSON クラス
 
 **Remarks**
 
@@ -23,7 +23,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 * IConstructor クラス
 
 ---
-#### 2.3.8.1 ParseJSON(JSON)
+#### 2.3.9.1 ParseJSON(JSON)
 
 **Syntax**
 
