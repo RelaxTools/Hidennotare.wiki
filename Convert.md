@@ -101,15 +101,15 @@ strBuf|必須|String|制御文字をエスケープする文字列を指定|
 
 **See also**
 
-* Convert.UnEscape
+* Convert.Unescape
 
 ---
-#### 2.3.6.4 UnEscape(Convert)
+#### 2.3.6.4 Unescape(Convert)
 
 **Syntax**
 
 ```
-string = Convert.UnEscape(strBuf)
+string = Convert.Unescape(strBuf)
 ```
 
 **Parameters**
