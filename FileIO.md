@@ -231,12 +231,12 @@ FileSearchExの方が高速で多機能です。<br>
 * FileIO.SearchTreeForFile
 
 ---
-#### 2.3.8.8 FileSearch(FileIO)
+#### 2.3.8.8 FileSearchEx(FileIO)
 
 **Syntax**
 
 ```
-FileIO.FileSearch strPath, varPatterns, Col, [SubDir = True, NaturalSort = True]
+FileIO.FileSearchEx strPath, varPatterns, Col, [SubDir = True, ReturnFind = False, NaturalSort = True, varExcludedFolder = ""]
 ```
 
 **Parameters**
@@ -249,7 +249,7 @@ FileIO.FileSearch strPath, varPatterns, Col, [SubDir = True, NaturalSort = True]
 |SubDir|省略可|Boolean|True(-1):制限なし/False(0):指定フォルダのみ/階数:指定階数まで検索|
 |ReturnFind|省略可|NaturalSort|Trueの場合、自然数ソートを行う。省略時True|
 |NaturalSort|省略可|NaturalSort|Trueの場合、自然数ソートを行う。省略時True|
-|varExcludedFolder|省略可|除外フォルダを指定。|
+|varExcludedFolder|省略可|除外フォルダを指定。複数の場合には配列で指定。|
 
 **Return Value**
 
@@ -268,7 +268,6 @@ VBA.DIRは3桁以上の拡張子非対応、UNC非対応のため、Winddows API
 **See also**
 
 * FileIO.FileSearch
-* FileIO.FileSearchEx
 * FileIO.SearchTreeForFile
 
 ---

@@ -12,7 +12,7 @@ Keyの値が追加順を保証します。
 **Implements**
 * ICursor
 * IDictionary
-* IDictionaryAccessor
+* ICompatibleProperty
 * INewInstance
 
 **Sample**

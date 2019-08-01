@@ -12,7 +12,7 @@ Keyの順番をソートできるDictionary
 * ICursor
 * IConstructor
 * IDictionary
-* IDictionaryAccessor
+* ICompatibleProperty
 * INewInstance
 
 **Sample**

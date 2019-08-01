@@ -15,7 +15,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 * IList クラス
 * IDictionary クラス
 * INewInstance クラス
-* IDictionaryAccessor クラス
+* ICompatibleProperty クラス
 * StringHelper クラス
 * Convert クラス
 * ICursor クラス
@@ -45,7 +45,7 @@ Set object = JSON.ParseJSON(strJSON, [obj = Nothing])
 **Remarks**
 
 JSON文字列からDictionary(OrderedDictionary/SortedDictionary) または ArrayList を復元する機能。<br>
-IDictionaryAccessor(I/F)とINewInstance(I/F)に対応すれば、通常のクラスにも復元可能。
+ICompatibleProperty(I/F)とINewInstance(I/F)に対応すれば、通常のクラスにも復元可能。
 
 **Example**
 

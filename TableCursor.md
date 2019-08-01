@@ -1,4 +1,4 @@
-### 2.3.18 TableCursor クラス
+### 2.3.19 TableCursor クラス
 
 **Remarks**
 

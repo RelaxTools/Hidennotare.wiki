@@ -39,6 +39,6 @@ dic.Add Key, Value
 * ArrayList クラス
 * IDictionary クラス
 * INewInstance クラス
-* IDictionaryAccessor クラス
+* ICompatibleProperty クラス
 * Convert クラス
 * ICursor クラス

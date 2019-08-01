@@ -45,7 +45,7 @@
 **Syntax**
 
 ```
-Set list = Constructor(New ArrayList, コレクション)
+Set ret = Constructor(New ArrayList, コレクション)
 ```
 
 **Parameters**
@@ -56,7 +56,9 @@ Set list = Constructor(New ArrayList, コレクション)
 
 **Return Value**
 
-新しいインスタンス(ArrayList)
+|Name|Data type|Description|
+---|---|---
+|ret|Object|新しいインスタンス(ArrayList)|
 
 **Remarks**
 
@@ -76,7 +78,7 @@ Set list = Constructor(New ArrayList, コレクション)
 **Syntax**
 
 ```
-Set list = Constructor(New ArrayList, Array)
+Set ret = Constructor(New ArrayList, Array)
 ```
 
 **Parameters**
@@ -87,7 +89,9 @@ Set list = Constructor(New ArrayList, Array)
 
 **Return Value**
 
-新しいインスタンス(ArrayList)
+|Name|Data type|Description|
+---|---|---
+|ret|Object|新しいインスタンス(ArrayList)|
 
 **Remarks**
 
@@ -107,7 +111,7 @@ Set list = Constructor(New ArrayList, Array)
 **Syntax**
 
 ```
-boolean = ArrayList.IsArray(v)
+flg = ArrayList.IsArray(v)
 ```
 
 **Parameters**
@@ -118,7 +122,9 @@ boolean = ArrayList.IsArray(v)
 
 **Return Value**
 
-配列である:True / 配列ではないまたはエラー:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|配列である:True / 配列ではないまたはエラー:False|
 
 **Remarks**
 
@@ -140,7 +146,7 @@ boolean = ArrayList.IsArray(v)
 **Syntax**
 
 ```
-boolean = ArrayList.TryUBound(ary, idx, [dimension = 1])
+flg = ArrayList.TryUBound(ary, idx, [dimension = 1])
 ```
 
 **Parameters**
@@ -153,7 +159,9 @@ boolean = ArrayList.TryUBound(ary, idx, [dimension = 1])
 
 **Return Value**
 
-正常:True / エラー:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|正常:True / エラー:False|
 
 **Remarks**
 
@@ -173,7 +181,7 @@ boolean = ArrayList.TryUBound(ary, idx, [dimension = 1])
 **Syntax**
 
 ```
-boolean = ArrayList.TryLBound(ary, idx, [dimension = 1])
+flg = ArrayList.TryLBound(ary, idx, [dimension = 1])
 ```
 
 **Parameters**
@@ -186,7 +194,9 @@ boolean = ArrayList.TryLBound(ary, idx, [dimension = 1])
 
 **Return Value**
 
-正常:True / エラー:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|正常:True / エラー:False|
 
 **Remarks**
 
@@ -206,7 +216,7 @@ boolean = ArrayList.TryLBound(ary, idx, [dimension = 1])
 **Syntax**
 
 ```
-Set IList = ArrayList.ParseFromListbox(objList,[obj = Nothing])
+Set ret = ArrayList.ParseFromListbox(objList,[obj = Nothing])
 ```
 
 **Parameters**
@@ -218,14 +228,17 @@ Set IList = ArrayList.ParseFromListbox(objList,[obj = Nothing])
 
 **Return Value**
 
-ArrayList
+|Name|Data type|Description|
+---|---|---
+|ret|Boolean|新しいインスタンス(ArrayList)|
+
 
 **Remarks**
 
 ListBox/ComboBox パース<br>
 ListBox/ComboBoxからArrayList(レコードはDictionary)を生成する。<br>
 Tagにレコードを生成するためのフィールド名リスト（カンマ区切り）が必須。<br>
-レコードに使用するオブジェクトは INewInstance と IDictionaryAccessor を Implements したクラスであること。
+レコードに使用するオブジェクトは INewInstance と ICompatibleProperty を Implements したクラスであること。
 
 **Example**
 
@@ -242,7 +255,7 @@ Tagにレコードを生成するためのフィールド名リスト（カン�
 * ArrayList.CopyToListbox
 * Dictionary クラス
 * INewInstance インターフェース
-* IDictionaryAccessor インターフェース
+* ICompatibleProperty インターフェース
 
 ---
 #### 2.3.1.7 CopyToListbox(ArrayList)
@@ -268,7 +281,7 @@ ArrayList.CopyToListbox objList
 ListBox/ComboBox へコピー<br>
 ArrayListの内容をListBox/ComboBoxにコピーする。<br>
 ListBox/ComboBoxのTagにArrayListのレコードを対応づけるフィールド名リスト（カンマ区切り）が必須。<br>
-レコードに使用するオブジェクトは INewInstance と IDictionaryAccessor を Implements したクラスであること。
+レコードに使用するオブジェクトは INewInstance と ICompatibleProperty を Implements したクラスであること。
 
 **Example**
 
@@ -284,7 +297,7 @@ ListBox/ComboBoxのTagにArrayListのレコードを対応づけるフィール�
 * ArrayList.ParseFromListbox
 * Dictionary クラス
 * INewInstance インターフェース
-* IDictionaryAccessor インターフェース
+* ICompatibleProperty インターフェース
 
 ---
 #### 2.3.1.8 ParseFromListObject(ArrayList)
@@ -292,7 +305,7 @@ ListBox/ComboBoxのTagにArrayListのレコードを対応づけるフィール�
 **Syntax**
 
 ```
-Set IList = ArrayList.ParseFromListObject(objList,[obj = Nothing])
+Set ret = ArrayList.ParseFromListObject(objList,[obj = Nothing])
 ```
 
 **Parameters**
@@ -304,14 +317,16 @@ Set IList = ArrayList.ParseFromListObject(objList,[obj = Nothing])
 
 **Return Value**
 
-ArrayList
+|Name|Data type|Description|
+---|---|---
+|ret|Boolean|新しいインスタンス(ArrayList)|
 
 **Remarks**
 
 ListObject パース<br>
 ListobjectからArrayList(レコードはDictionary)を生成する。<br>
 ListObject(テーブル)の列ヘッダの情報が必須<br>
-レコードに使用するオブジェクトは INewInstance と IDictionaryAccessor を Implements したクラスであること。
+レコードに使用するオブジェクトは INewInstance と ICompatibleProperty を Implements したクラスであること。
 
 **Example**
 
@@ -349,7 +364,7 @@ End Sub
 * ArrayList.CopyToListObject
 * Dictionary クラス
 * INewInstance インターフェース
-* IDictionaryAccessor インターフェース
+* ICompatibleProperty インターフェース
 
 ---
 #### 2.3.1.9 CopyToListObject(ArrayList)
@@ -375,7 +390,7 @@ ArrayList.CopyToListObject objList
 ListObject(テーブル機能)へコピー<br>
 ArrayListの内容をListobjectにコピーする。<br>
 ListobjectにArrayListのレコードを対応づける列名が必須。<br>
-レコードに使用するオブジェクトは INewInstance と IDictionaryAccessor を Implements したクラスであること。
+レコードに使用するオブジェクトは INewInstance と ICompatibleProperty を Implements したクラスであること。
 
 **Example**
 
@@ -412,7 +427,7 @@ End Sub
 * ArrayList.ParseFromListbox
 * Dictionary クラス
 * INewInstance インターフェース
-* IDictionaryAccessor インターフェース
+* ICompatibleProperty インターフェース
 
 ---
 #### 2.3.1.10 CopyToRange(ArrayList)
@@ -438,7 +453,7 @@ ArrayList.CopyToRange objct
 ArrayListをシートへ貼り付ける<br>
 指定されたRangeを起点にArrayListの内容を貼り付ける<br>
 ListobjectにArrayListのレコードを対応づける列名が必須。<br>
-レコードに使用するオブジェクトは INewInstance と IDictionaryAccessor を Implements したクラスであること。
+レコードに使用するオブジェクトは INewInstance と ICompatibleProperty を Implements したクラスであること。
 
 **Example**
 
@@ -449,7 +464,7 @@ ListobjectにArrayListのレコードを対応づける列名が必須。<br>
 * ArrayList.ParseFromListbox
 * Dictionary クラス
 * INewInstance インターフェース
-* IDictionaryAccessor インターフェース
+* ICompatibleProperty インターフェース
 
 ---
 #### 2.3.1.11 GetIList(ArrayList)
@@ -464,11 +479,13 @@ ListobjectにArrayListのレコードを対応づける列名が必須。<br>
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|object|必須|Object|ToIDictionaryAccessor I/F に対応するクラス|
+|object|必須|Object|IList I/F に対応するクラス|
 
 **Return Value**
 
-IList I/F
+|Name|Data type|Description|
+---|---|---
+|obj|IList|現在のインスタンス(IList I/F)|
 
 **Remarks**
 
@@ -598,7 +615,9 @@ var = expression.Count
 
 **Return Value**
 
-ArrayListの要素数を返却
+|Name|Data type|Description|
+---|---|---
+|var|Long|ArrayListの要素数を返却|
 
 **Remarks**
 
@@ -631,7 +650,9 @@ var = expression.Item(idx)
 
 **Return Value**
 
-ArrayList の指定位置の項目
+|Name|Data type|Description|
+---|---|---
+|var|Variant|ArrayList の指定位置の項目|
 
 **Remarks**
 
@@ -652,7 +673,7 @@ ArrayList の指定位置の項目を取得
 **Syntax**
 
 ```
-var = expression.RemoveAt(idx)
+expression.RemoveAt(idx)
 ```
 
 **Parameters**
@@ -664,7 +685,7 @@ var = expression.RemoveAt(idx)
 
 **Return Value**
 
-ArrayList の指定位置の項目
+なし
 
 **Remarks**
 
@@ -685,7 +706,7 @@ ArrayList の指定位置の項目を削除
 **Syntax**
 
 ```
-var = expression.Sort([cp = Nothing])
+expression.Sort([cp = Nothing])
 ```
 
 **Parameters**
@@ -697,7 +718,7 @@ var = expression.Sort([cp = Nothing])
 
 **Return Value**
 
-ArrayList の指定位置の項目
+なし
 
 **Remarks**
 
@@ -729,7 +750,9 @@ var = expression.ToArray()
 
 **Return Value**
 
-配列を返却
+|Name|Data type|Description|
+---|---|---
+|var|Variant|配列を返却目|
 
 **Remarks**
 
@@ -761,7 +784,9 @@ var = expression.ToCollection()
 
 **Return Value**
 
-Collectionを返却
+|Name|Data type|Description|
+---|---|---
+|var|Collection|Collectionを返却|
 
 **Remarks**
 
@@ -793,7 +818,9 @@ var = expression.ToString()
 
 **Return Value**
 
-JSON文字列を返却
+|Name|Data type|Description|
+---|---|---
+|var|String|JSON文字列を返却|
 
 **Remarks**
 
@@ -825,7 +852,9 @@ Set var = expression.GetCursor()
 
 **Return Value**
 
-ICursor I/F を返却
+|Name|Data type|Description|
+---|---|---
+|var|ICursor|ICursor I/F を返却|
 
 **Remarks**
 
@@ -847,7 +876,7 @@ ArrayList の ICursor インターフェースを取得
 **Syntax**
 
 ```
-Set var = expression.Eof()
+var = expression.Eof()
 ```
 
 **Parameters**
@@ -858,7 +887,9 @@ Set var = expression.Eof()
 
 **Return Value**
 
-カーソルが終了:True / カーソルが終了していない:False
+|Name|Data type|Description|
+---|---|---
+|var|Boolean|カーソルが終了:True / カーソルが終了していない:False|
 
 **Remarks**
 
@@ -879,7 +910,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 **Syntax**
 
 ```
-Set var = expression.Item()
+var = expression.Item()
 ```
 
 **Parameters**
@@ -890,7 +921,9 @@ Set var = expression.Item()
 
 **Return Value**
 
-カーソル位置の内容を取得します。
+|Name|Data type|Description|
+---|---|---
+|var|Variant|カーソル位置の内容を取得します。|
 
 **Remarks**
 
@@ -975,7 +1008,7 @@ ICursor I/F のメソッドです。<br>
 **Syntax**
 
 ```
-expression.NewInstance()
+Set var = expression.NewInstance()
 ```
 
 **Parameters**
@@ -986,7 +1019,9 @@ expression.NewInstance()
 
 **Return Value**
 
-新しいArrayListのインスタンス(IList I/F)
+|Name|Data type|Description|
+---|---|---
+|var|Object|新しいArrayListのインスタンス(IList I/F)|
 
 **Remarks**
 
