@@ -14,7 +14,7 @@ CreateObject しなくても使える FileSystemObject<br>
 **Syntax**
 
 ```
-boolean = FileIO.FileExists(strFile)
+flg = FileIO.FileExists(strFile)
 ```
 
 **Parameters**
@@ -25,7 +25,10 @@ boolean = FileIO.FileExists(strFile)
 
 **Return Value**
 
-存在する場合:True / 存在しない場合:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|存在する場合:True / 存在しない場合:False|
+
 
 **Remarks**
 
@@ -57,7 +60,9 @@ boolean = FileIO.FolderExists(strFolder)
 
 **Return Value**
 
-存在する場合:True / 存在しない場合:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|存在する場合:True / 存在しない場合:False|
 
 **Remarks**
 
@@ -78,7 +83,7 @@ boolean = FileIO.FolderExists(strFolder)
 **Syntax**
 
 ```
-Set Object = FileIO.GetFile(strFile)
+Set ret = FileIO.GetFile(strFile)
 ```
 
 **Parameters**
@@ -93,7 +98,9 @@ Scripting.FileSystemObject の FileObject 。
 
 **Remarks**
 
-ファイルオブジェクト取得
+|Name|Data type|Description|
+---|---|---
+|ret|Object|ファイルオブジェクト取得|
 
 **Example**
 
@@ -109,7 +116,7 @@ Scripting.FileSystemObject の FileObject 。
 **Syntax**
 
 ```
-Set Object = FileIO.GetFolder(strFolder)
+Set ret = FileIO.GetFolder(strFolder)
 ```
 
 **Parameters**
@@ -124,7 +131,9 @@ Scripting.FileSystemObject の FolderObject
 
 **Remarks**
 
-フォルダーオブジェクト取得
+|Name|Data type|Description|
+---|---|---
+|ret|Object|フォルダーオブジェクト取得|
 
 **Example**
 
@@ -140,7 +149,7 @@ Scripting.FileSystemObject の FolderObject
 **Syntax**
 
 ```
-folder = FileIO.TempFolder()
+ret = FileIO.TempFolder()
 ```
 
 **Parameters**
@@ -149,7 +158,9 @@ folder = FileIO.TempFolder()
 
 **Return Value**
 
-テンポラリフォルダのパス
+|Name|Data type|Description|
+---|---|---
+|ret|String|テンポラリフォルダのパス|
 
 **Remarks**
 
@@ -182,7 +193,9 @@ folder = FileIO.AppDataFolder()
 
 **Remarks**
 
-アプリケーションフォルダ取得
+|Name|Data type|Description|
+---|---|---
+|ret|String|アプリケーションフォルダ取得|
 
 **Example**
 
@@ -276,7 +289,7 @@ VBA.DIRは3桁以上の拡張子非対応、UNC非対応のため、Winddows API
 **Syntax**
 
 ```
-strfile = FileIO.SearchTreeForFile(strPath, strFile)
+ret = FileIO.SearchTreeForFile(strPath, strFile)
 ```
 
 **Parameters**
@@ -288,7 +301,9 @@ strfile = FileIO.SearchTreeForFile(strPath, strFile)
 
 **Return Value**
 
-検索したファイル名
+|Name|Data type|Description|
+---|---|---
+|ret|String|検索したファイル名|
 
 **Remarks**
 
@@ -311,7 +326,7 @@ strfile = FileIO.SearchTreeForFile(strPath, strFile)
 **Syntax**
 
 ```
-strfile = FileIO.BuildPath(strPath, strFile)
+ret = FileIO.BuildPath(strPath, strFile)
 ```
 
 **Parameters**
@@ -323,7 +338,9 @@ strfile = FileIO.BuildPath(strPath, strFile)
 
 **Return Value**
 
-結合したファイル名
+|Name|Data type|Description|
+---|---|---
+|ret|String|結合したファイル名|
 
 **Remarks**
 
@@ -505,7 +522,7 @@ FileIO.CreateFolder(strPath)
 **Syntax**
 
 ```
-FileName = FileIO.GetFileName(strPath)
+ret = FileIO.GetFileName(strPath)
 ```
 
 **Parameters**
@@ -516,7 +533,9 @@ FileName = FileIO.GetFileName(strPath)
 
 **Return Value**
 
-ファイル名のみを返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|ファイル名のみを返却|
 
 **Remarks**
 
@@ -539,7 +558,7 @@ FileName = FileIO.GetFileName(strPath)
 **Syntax**
 
 ```
-ExtensionName = FileIO.GetExtensionName(strPath)
+ret = FileIO.GetExtensionName(strPath)
 ```
 
 **Parameters**
@@ -550,7 +569,9 @@ ExtensionName = FileIO.GetExtensionName(strPath)
 
 **Return Value**
 
-拡張子のみを返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|拡張子のみを返却|
 
 **Remarks**
 
@@ -573,7 +594,7 @@ ExtensionName = FileIO.GetExtensionName(strPath)
 **Syntax**
 
 ```
-BaseName = FileIO.GetBaseName(strFile)
+ret = FileIO.GetBaseName(strFile)
 ```
 
 **Parameters**
@@ -584,7 +605,10 @@ BaseName = FileIO.GetBaseName(strFile)
 
 **Return Value**
 
-拡張子を除いたファイル名のみを返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|拡張子を除いたファイル名のみを返却|
+
 
 **Remarks**
 
@@ -607,7 +631,7 @@ BaseName = FileIO.GetBaseName(strFile)
 **Syntax**
 
 ```
-PathName = FileIO.GetParentFolderName(strFile)
+ret = FileIO.GetParentFolderName(strFile)
 ```
 
 **Parameters**
@@ -618,7 +642,9 @@ PathName = FileIO.GetParentFolderName(strFile)
 
 **Return Value**
 
-上位パスのみを返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|上位パスのみを返却|
 
 **Remarks**
 
@@ -671,7 +697,7 @@ FileIO.SetMyDocument(strFile)
 **Syntax**
 
 ```
-uncPath = FileIO.DriveToUNC(strFile)
+ret = FileIO.DriveToUNC(strFile)
 ```
 
 **Parameters**
@@ -682,7 +708,9 @@ uncPath = FileIO.DriveToUNC(strFile)
 
 **Return Value**
 
-上位パスのみを返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|UNCパスを返却|
 
 **Remarks**
 

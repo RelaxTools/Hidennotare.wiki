@@ -28,7 +28,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 **Syntax**
 
 ```
-Set object = JSON.ParseJSON(strJSON, [obj = Nothing])
+Set ret = JSON.ParseJSON(strJSON, [obj = Nothing])
 ```
 
 **Parameters**
@@ -40,7 +40,9 @@ Set object = JSON.ParseJSON(strJSON, [obj = Nothing])
 
 **Return Value**
 
-変換後のオブジェクト
+|Name|Data type|Description|
+---|---|---
+|ret|Object|変換後のオブジェクト|
 
 **Remarks**
 

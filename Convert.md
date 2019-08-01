@@ -16,7 +16,7 @@
 **Syntax**
 
 ```
-string = Convert.FromUTF8(bytBuf())
+ret = Convert.FromUTF8(bytBuf())
 ```
 
 **Parameters**
@@ -27,7 +27,10 @@ string = Convert.FromUTF8(bytBuf())
 
 **Return Value**
 
-String型(UTF16LE)
+|Name|Data type|Description|
+---|---|---
+|ret|String|String型(UTF16LE)|
+
 
 **Remarks**
 
@@ -47,7 +50,7 @@ Byte型配列(UTF8)からString型(UTF16LE)に変換<br>
 **Syntax**
 
 ```
-byte() = Convert.ToUTF8(strBuf)
+ret() = Convert.ToUTF8(strBuf)
 ```
 
 **Parameters**
@@ -58,7 +61,9 @@ strBuf|必須|String|UTF8からString型に変換|
 
 **Return Value**
 
-byte配列(UTF8)
+|Name|Data type|Description|
+---|---|---
+|ret|Byte()|byte配列(UTF8)|
 
 **Remarks**
 
@@ -78,7 +83,7 @@ String型(UTF16LE)をByte型配列(UTF8)に変換<br>
 **Syntax**
 
 ```
-string = Convert.Escape(strBuf)
+ret = Convert.Escape(strBuf)
 ```
 
 **Parameters**
@@ -89,7 +94,9 @@ strBuf|必須|String|制御文字をエスケープする文字列を指定|
 
 **Return Value**
 
-エスケープ後の文字列
+|Name|Data type|Description|
+---|---|---
+|ret|String|エスケープ後の文字列|
 
 **Remarks**
 
@@ -109,7 +116,7 @@ strBuf|必須|String|制御文字をエスケープする文字列を指定|
 **Syntax**
 
 ```
-string = Convert.Unescape(strBuf)
+ret = Convert.Unescape(strBuf)
 ```
 
 **Parameters**
@@ -120,7 +127,9 @@ strBuf|必須|String|アンエスケープする文字列を指定|
 
 **Return Value**
 
-アンエスケープ後の文字列
+|Name|Data type|Description|
+---|---|---
+|ret|String|アンエスケープ後の文字列|
 
 **Remarks**
 
@@ -140,7 +149,7 @@ strBuf|必須|String|アンエスケープする文字列を指定|
 **Syntax**
 
 ```
-string = Convert.ToHiragana(strBuf, [flag = False])
+ret = Convert.ToHiragana(strBuf, [flag = False])
 ```
 
 **Parameters**
@@ -151,7 +160,9 @@ strBuf|必須|カタカナからひらがなに変換|
 
 **Return Value**
 
-ひらがなに変換された文字列
+|Name|Data type|Description|
+---|---|---
+|ret|String|ひらがなに変換された文字列|
 
 **Remarks**
 
@@ -182,7 +193,9 @@ strBuf|必須|ひらがなからカタカナに変換|
 
 **Return Value**
 
-カタカナに変換された文字列
+|Name|Data type|Description|
+---|---|---
+|ret|String|カタカナに変換された文字列|
 
 **Remarks**
 

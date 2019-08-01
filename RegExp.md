@@ -35,7 +35,9 @@ boolean = RegExp.Test(strText, strExp, [blnIgnoreCase = False])
 
 **Return Value**
 
-マッチ:True / アンマッチ:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|マッチ:True / アンマッチ:False|
 
 **Remarks**
 
@@ -63,7 +65,7 @@ End If
 **Syntax**
 
 ```
-string = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
+ret = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
 ```
 
 **Parameters**
@@ -77,7 +79,9 @@ string = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
 
 **Return Value**
 
-置換後の文字列
+|Name|Data type|Description|
+---|---|---
+|ret|String|置換後の文字列|
 
 **Remarks**
 
@@ -96,7 +100,7 @@ string = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
 **Syntax**
 
 ```
-Set object = RegExp.Execute(strText, strExp, [blnIgnoreCase = False])
+Set ret = RegExp.Execute(strText, strExp, [blnIgnoreCase = False])
 ```
 
 **Parameters**
@@ -109,7 +113,9 @@ Set object = RegExp.Execute(strText, strExp, [blnIgnoreCase = False])
 
 **Return Value**
 
-Collection<MatchBean>を返却。
+|Name|Data type|Description|
+---|---|---
+|ret|Collection<MatchBean>|Collection<MatchBean>を返却|
 
 **Remarks**
 
@@ -141,7 +147,7 @@ Next
 **Syntax**
 
 ```
-boolean = RegExp.Check(strExp)
+flg = RegExp.Check(strExp)
 ```
 
 **Parameters**
@@ -152,7 +158,9 @@ boolean = RegExp.Check(strExp)
 
 **Return Value**
 
-エラー:True/正常:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|エラー:True/正常:False|
 
 **Remarks**
 

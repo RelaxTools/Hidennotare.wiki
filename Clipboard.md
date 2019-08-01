@@ -23,7 +23,7 @@ Clipboard に関するクラス<br>
 **Syntax**
 
 ```
-String = Clipboard.getObjectLink()
+ret = Clipboard.getObjectLink()
 ```
 
 **Parameters**
@@ -32,7 +32,9 @@ String = Clipboard.getObjectLink()
 
 **Return Value**
 
-Excelのコピー元アドレス
+|Name|Data type|Description|
+---|---|---
+|ret|String|Excelのコピー元アドレス|
 
 **Remarks**
 
@@ -83,7 +85,7 @@ String = Clipboard.ClearClipboard()
 **Syntax**
 
 ```
-Set StdPicture = Clipboard.CreatePictureFromClipboard(Object)
+Set ret = Clipboard.CreatePictureFromClipboard(Object)
 ```
 
 **Parameters**
@@ -94,7 +96,9 @@ Set StdPicture = Clipboard.CreatePictureFromClipboard(Object)
 
 **Return Value**
 
-StdPicture オブジェクト
+|Name|Data type|Description|
+---|---|---
+|ret|StdPicture|StdPicture オブジェクト|
 
 **Remarks**
 
@@ -115,7 +119,7 @@ Picture オブジェクト生成<br>
 **Syntax**
 
 ```
-String = Clipboard.GetCopyClipText()
+ret = Clipboard.GetCopyClipText()
 ```
 
 **Parameters**
@@ -124,7 +128,9 @@ String = Clipboard.GetCopyClipText()
 
 **Return Value**
 
-クリップボードの改行(vbCrLf)で区切られたファイル情報を返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|クリップボードの改行(vbCrLf)で区切られたファイル情報を返却|
 
 **Remarks**
 
@@ -185,7 +191,7 @@ Clipboard.SetClipText strData
 **Syntax**
 
 ```
-strBuf = Clipboard.GetClipText()
+ret = Clipboard.GetClipText()
 ```
 
 **Parameters**
@@ -194,7 +200,10 @@ strBuf = Clipboard.GetClipText()
 
 **Return Value**
 
-クリップボードのテキストデータを返却
+|Name|Data type|Description|
+---|---|---
+|ret|String|クリップボードのテキストデータを返却|
+
 
 **Remarks**
 

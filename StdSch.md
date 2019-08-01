@@ -22,7 +22,7 @@
 **Syntax**
 
 ```
-boolean = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
+flg = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
 ```
 
 **Parameters**
@@ -37,7 +37,9 @@ boolean = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = Fa
 
 **Return Value**
 
-マッチ:True / アンマッチ:False
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|マッチ:True / アンマッチ:False|
 
 **Remarks**
 
@@ -57,7 +59,7 @@ boolean = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = Fa
 **Syntax**
 
 ```
-string = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
+ret = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
 ```
 
 **Parameters**
@@ -73,7 +75,9 @@ string = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, bln
 
 **Return Value**
 
-置換後の文字列
+|Name|Data type|Description|
+---|---|---
+|ret|String|置換後の文字列|
 
 **Remarks**
 
@@ -92,7 +96,7 @@ string = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, bln
 **Syntax**
 
 ```
-Set object = StdSch.Execute(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
+Set ret = StdSch.Execute(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
 ```
 
 **Parameters**
@@ -107,7 +111,9 @@ Set object = StdSch.Execute(strText, strExp, [blnIgnoreCase = False, blnMatchByt
 
 **Return Value**
 
-Collection<MatchBean>を返却。
+|Name|Data type|Description|
+---|---|---
+|ret|Collection<MatchBean>|Collection<MatchBean>を返却|
 
 **Remarks**
 
@@ -129,7 +135,7 @@ Collectionを返します。
 **Syntax**
 
 ```
-boolean = StdSch.Check(strExp)
+flg = StdSch.Check(strExp)
 ```
 
 **Parameters**
@@ -140,7 +146,9 @@ boolean = StdSch.Check(strExp)
 
 **Return Value**
 
-常にTrueを返却
+|Name|Data type|Description|
+---|---|---
+|flg|Boolean|常にTrueを返却|
 
 **Remarks**
 

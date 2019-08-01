@@ -29,7 +29,7 @@ End With
 **Syntax**
 
 ```
-Constructor(New BookReader, FileName, [Readonly = True, Application = Excel.Application])
+Set ret Constructor(New BookReader, FileName, [Readonly = True, Application = Excel.Application])
 ```
 
 **Parameters**
@@ -42,7 +42,9 @@ Constructor(New BookReader, FileName, [Readonly = True, Application = Excel.Appl
 
 **Return Value**
 
-新しいインスタンス(BookReader)
+|Name|Data type|Description|
+---|---|---
+|ret|BookReader|新しいインスタンス(BookReader)|
 
 **Remarks**
 
@@ -78,7 +80,7 @@ End With
 **Syntax**
 
 ```
-Set collection = object.VisibleSheets()
+Set col = object.VisibleSheets()
 ```
 
 **Parameters**
@@ -87,7 +89,9 @@ Set collection = object.VisibleSheets()
 
 **Return Value**
 
-表示シートのコレクションを返却
+|Name|Data type|Description|
+---|---|---
+|col|Collection|表示シートのコレクションを返却|
 
 **Remarks**
 

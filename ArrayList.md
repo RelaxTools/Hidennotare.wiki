@@ -512,7 +512,7 @@ expression.Clear
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|Range|IList I/F|
+|expression|必須|IList I/F|IList I/Fのインスタンス|
 
 **Return Value**
 
@@ -544,7 +544,7 @@ expression.Add(var)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 |var|必須|Variant|追加する変数を指定します。|
 
 **Return Value**
@@ -577,7 +577,7 @@ expression.Insert(index, var)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 |index|必須|long|追加する位置を指定します。|
 |var|必須|Variant|追加する変数を指定します。|
 
@@ -611,7 +611,7 @@ var = expression.Count
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 
 **Return Value**
 
@@ -645,7 +645,7 @@ var = expression.Item(idx)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 |idx|必須|IList|Long|取得する項目の位置を指定します。|
 
 **Return Value**
@@ -680,7 +680,7 @@ expression.RemoveAt(idx)
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 |idx|必須|IList|Long|削除する項目の位置を指定します。|
 
 **Return Value**
@@ -713,7 +713,7 @@ expression.Sort([cp = Nothing])
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 |CP|省略可|IComparer|ソート条件を指定します。省略時はBinaryCompareです。|
 
 **Return Value**
@@ -746,13 +746,13 @@ var = expression.ToArray()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 
 **Return Value**
 
 |Name|Data type|Description|
 ---|---|---
-|var|Variant|配列を返却目|
+|var|Variant|配列を返却|
 
 **Remarks**
 
@@ -780,7 +780,7 @@ var = expression.ToCollection()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 
 **Return Value**
 
@@ -814,7 +814,7 @@ var = expression.ToString()
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
+|expression|必須|IList|IList I/F のインスタンス|
 
 **Return Value**
 
