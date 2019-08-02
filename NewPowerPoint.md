@@ -1,0 +1,25 @@
+### 2.3.29 PowerPoint クラス
+
+**Remarks**
+
+別プロセスPowerPoint起動<br>
+起動時ではなく最初の参照時にPowerPointを起動するため注意。<br>
+
+**Example**
+
+```
+With Constructor(New Using, New PowerPoint)
+   .Args(1).GetInstance
+End With
+```
+
+**Dependent**
+
+* IUsing
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-05-22|Ver.1.0.0|新規作成|
+

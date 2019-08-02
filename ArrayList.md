@@ -38,6 +38,18 @@
  Dim list As IList
  Set list = Constructor(New ArrayList, １次元配列)
 ```
+**Dependent**
+
+* IConstructor
+* ICursor
+* IList
+* INewInstance
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-01-01|Ver.1.0.0|新規作成|
 
 ---
 #### 2.3.1.1 コンストラクタ(1) Collection
@@ -253,9 +265,9 @@ Tagにレコードを生成するためのフィールド名リスト（カン�
 **See also**
 
 * ArrayList.CopyToListbox
-* Dictionary クラス
-* INewInstance インターフェース
-* ICompatibleProperty インターフェース
+* Dictionary
+* INewInstance
+* ICompatibleProperty
 
 ---
 #### 2.3.1.7 CopyToListbox(ArrayList)
@@ -274,7 +286,7 @@ ArrayList.CopyToListbox objList
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -295,9 +307,9 @@ ListBox/ComboBoxのTagにArrayListのレコードを対応づけるフィール�
 **See also**
 
 * ArrayList.ParseFromListbox
-* Dictionary クラス
-* INewInstance インターフェース
-* ICompatibleProperty インターフェース
+* Dictionary
+* INewInstance
+* ICompatibleProperty
 
 ---
 #### 2.3.1.8 ParseFromListObject(ArrayList)
@@ -362,9 +374,9 @@ End Sub
 **See also**
 
 * ArrayList.CopyToListObject
-* Dictionary クラス
-* INewInstance インターフェース
-* ICompatibleProperty インターフェース
+* Dictionary
+* INewInstance
+* ICompatibleProperty
 
 ---
 #### 2.3.1.9 CopyToListObject(ArrayList)
@@ -383,7 +395,7 @@ ArrayList.CopyToListObject objList
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -425,9 +437,9 @@ End Sub
 **See also**
 
 * ArrayList.ParseFromListbox
-* Dictionary クラス
-* INewInstance インターフェース
-* ICompatibleProperty インターフェース
+* Dictionary
+* INewInstance
+* ICompatibleProperty
 
 ---
 #### 2.3.1.10 CopyToRange(ArrayList)
@@ -446,7 +458,7 @@ ArrayList.CopyToRange objct
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -457,14 +469,14 @@ ListobjectにArrayListのレコードを対応づける列名が必須。<br>
 
 **Example**
 
-なし
+* None
 
 **See also**
 
 * ArrayList.ParseFromListbox
-* Dictionary クラス
-* INewInstance インターフェース
-* ICompatibleProperty インターフェース
+* Dictionary
+* INewInstance
+* ICompatibleProperty
 
 ---
 #### 2.3.1.11 GetIList(ArrayList)
@@ -497,7 +509,7 @@ IList I/F を取得する。
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.12 Clear(IList I/F)
@@ -516,7 +528,7 @@ expression.Clear
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -525,11 +537,11 @@ ArrayListの全項目をクリアします。
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.13 Add(IList I/F)
@@ -549,7 +561,7 @@ expression.Add(var)
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -558,11 +570,11 @@ ArrayList に項目を追加する。
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.14 Insert(IList I/F)
@@ -583,7 +595,7 @@ expression.Insert(index, var)
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -592,11 +604,11 @@ ArrayList の指定位置に項目を追加する。
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.15 Count(IList I/F)
@@ -626,11 +638,11 @@ ArrayList 要素数を返却
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.16 Item(IList I/F)
@@ -661,11 +673,11 @@ ArrayList の指定位置の項目を取得
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.17 RemoveAt(IList I/F)
@@ -685,7 +697,7 @@ expression.RemoveAt(idx)
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -694,11 +706,11 @@ ArrayList の指定位置の項目を削除
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.18 Sort(IList I/F)
@@ -718,7 +730,7 @@ expression.Sort([cp = Nothing])
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -727,11 +739,11 @@ ArrayList の指定位置の項目を削除
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.19 ToArray(IList I/F)
@@ -761,11 +773,11 @@ ArrayList を１～２次元配列に変換
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.20 ToCollection(IList I/F)
@@ -795,11 +807,11 @@ ArrayList をCollectionに変換
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.21 ToString(IList I/F)
@@ -829,11 +841,11 @@ ArrayList をJSONに変換
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
+* IList
 
 ---
 #### 2.3.1.22 GetCursor(IList I/F)
@@ -859,16 +871,16 @@ Set var = expression.GetCursor()
 **Remarks**
 
 IList I/F のメソッドです。<br>
-ArrayList の ICursor インターフェースを取得
+ICursor インターフェースを取得
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
-* ICursor インターフェース
+* IList
+* ICursor
 
 ---
 #### 2.3.1.23 Eof(ICursor I/F)
@@ -898,11 +910,11 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* ICursor インターフェース
+* ICursor
 
 ---
 #### 2.3.1.24 Item(ICursor I/F)
@@ -928,15 +940,15 @@ var = expression.Item()
 **Remarks**
 
 ICursor I/F のプロパティです。<br>
-ICursor の Item プロパティを取得。ArrayListの内容を取得します。
+ICursor の Item プロパティを取得。現在行の内容を取得します。
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* ICursor インターフェース
+* ICursor
 
 ---
 #### 2.3.1.25 MoveFirst(ICursor I/F)
@@ -955,7 +967,7 @@ expression.MoveFirst()
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -964,11 +976,11 @@ ICursor I/F のメソッドです。<br>
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* ICursor インターフェース
+* ICursor
 
 ---
 #### 2.3.1.26 MoveNext(ICursor I/F)
@@ -987,7 +999,7 @@ expression.MoveNext()
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -996,11 +1008,11 @@ ICursor I/F のメソッドです。<br>
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* ICursor インターフェース
+* ICursor
 
 ---
 #### 2.3.1.27 NewInstance(INewInstance I/F)
@@ -1030,9 +1042,9 @@ INewInstance I/F のメソッドです。<br>
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-* IList インターフェース
-* INewInstance インターフェース
+* IList
+* INewInstance

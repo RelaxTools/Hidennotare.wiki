@@ -1,0 +1,16 @@
+### 2.3.35 Process クラス
+
+**Remarks**
+
+プロセス管理<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
+
+**Dependent**
+
+* ExcelHelper
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2018-12-16|Ver.1.0.0|新規作成|

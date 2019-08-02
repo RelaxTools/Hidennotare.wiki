@@ -1,4 +1,4 @@
-### 2.3.9 JSON クラス
+### 2.3.17 JSON クラス
 
 **Remarks**
 
@@ -8,22 +8,22 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 
 **Dependent**
 
-* Message クラス
-* StringBuilder クラス
-* ArrayList クラス
-* Dictionary クラス
-* IList クラス
-* IDictionary クラス
-* INewInstance クラス
-* ICompatibleProperty クラス
-* StringHelper クラス
-* Convert クラス
-* ICursor クラス
-* CharCursor クラス
-* IConstructor クラス
+* Message
+* StringBuilder
+* ArrayList
+* Dictionary
+* IList
+* IDictionary
+* INewInstance
+* ICompatibleProperty
+* StringHelper
+* Convert
+* ICursor
+* CharCursor
+* IConstructor
 
 ---
-#### 2.3.9.1 ParseJSON(JSON)
+#### 2.3.17.1 ParseJSON(JSON)
 
 **Syntax**
 
@@ -72,7 +72,7 @@ ICompatibleProperty(I/F)とINewInstance(I/F)に対応すれば、通常のクラ
 
 **See also**
 
-* ArrayList クラス
-* Dictionary クラス
-* OrderdDictionary クラス
-* SortedDictionary クラス
+* ArrayList
+* Dictionary
+* OrderdDictionary
+* SortedDictionary

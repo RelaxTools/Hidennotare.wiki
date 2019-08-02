@@ -1,4 +1,4 @@
-### 2.3.13 RegExp クラス
+### 2.3.38 RegExp クラス
 
 **Remarks**
 
@@ -17,7 +17,7 @@ VBScript.RegExpをラップしたクラスです。<br>
 |2018-12-16|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.13.1 Test(RegExp)
+#### 2.3.38.1 Test(RegExp)
 
 **Syntax**
 
@@ -60,7 +60,7 @@ End If
 * StdSch.Test
 
 ---
-#### 2.3.13.2 Replace(RegExp)
+#### 2.3.38.2 Replace(RegExp)
 
 **Syntax**
 
@@ -95,7 +95,7 @@ ret = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
 * StdSch.Replace
 
 ---
-#### 2.3.13.3 Execute(RegExp)
+#### 2.3.38.3 Execute(RegExp)
 
 **Syntax**
 
@@ -142,7 +142,7 @@ Next
 * StdSch.Execute
 
 ---
-#### 2.3.13.4 Check(RegExp)
+#### 2.3.38.4 Check(RegExp)
 
 **Syntax**
 
@@ -175,7 +175,7 @@ flg = RegExp.Check(strExp)
 * StdSch.Check
 
 ---
-#### 2.3.13.5 ReplaceShape(RegExp)
+#### 2.3.38.5 ReplaceShape(RegExp)
 
 **Syntax**
 
@@ -195,7 +195,7 @@ RegExp.ReplaceShape sh, strText, strExp, strReplace, [blnIgnoreCase = False]
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -209,7 +209,7 @@ ShapeのReplace(書式維持Ver)<br>
 * StdSch.ReplaceShape
 
 ---
-#### 2.3.13.6 ReplaceRange(RegExp)
+#### 2.3.38.6 ReplaceRange(RegExp)
 
 **Syntax**
 
@@ -229,7 +229,7 @@ RegExp.ReplaceRange rng, strText, strExp, strReplace, [blnIgnoreCase = False]
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 

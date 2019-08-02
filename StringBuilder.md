@@ -1,4 +1,4 @@
-### 2.3.18 StringBuilder クラス
+### 2.3.45 StringBuilder クラス
 
 **Remarks**
 
@@ -22,7 +22,7 @@ Debug.Print SB.ToString
 ```
 
 ---
-#### 2.3.18.1 コンストラクタ
+#### 2.3.45.1 コンストラクタ
 
 **Syntax**
 
@@ -66,7 +66,7 @@ Next
 * None
 
 ---
-#### 2.3.18.2 Clear(StringBuilder)
+#### 2.3.45.2 Clear(StringBuilder)
 
 **Syntax**
 
@@ -82,7 +82,7 @@ expression.Clear()
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -91,14 +91,14 @@ expression.Clear()
 
 **Example**
 
-なし
+* None
 
 **See also**
 
-なし
+* None
 
 ---
-#### 2.3.18.3 Append(StringBuilder)
+#### 2.3.45.3 Append(StringBuilder)
 
 **Syntax**
 
@@ -116,7 +116,7 @@ expression.Append(strBuf, [quotation = False])
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -149,10 +149,10 @@ Debug.Print SB.ToString
 
 **See also**
 
-なし
+* None
 
 ---
-#### 2.3.18.4 ToString(StringBuilder)
+#### 2.3.45.4 ToString(StringBuilder)
 
 **Syntax**
 
@@ -222,10 +222,10 @@ Debug.Print SB.ToString(",","[","]")
 
 **See also**
 
-なし
+* None
 
 ---
-#### 2.3.18.5 ToArray(StringBuilder)
+#### 2.3.45.5 ToArray(StringBuilder)
 
 **Syntax**
 
@@ -235,7 +235,7 @@ var = expression.ToArray()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
@@ -271,10 +271,10 @@ B
 
 **See also**
 
-なし
+* None
 
 ---
-#### 2.3.18.6 Length(StringBuilder)
+#### 2.3.45.6 Length(StringBuilder)
 
 **Syntax**
 
@@ -284,7 +284,7 @@ var = expression.Length()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
@@ -320,10 +320,10 @@ Debug.Print SB.Length
 
 **See also**
 
-なし
+* None
 
 ---
-#### 2.3.18.7 Replace(StringBuilder)
+#### 2.3.45.7 Replace(StringBuilder)
 
 **Syntax**
 
@@ -341,7 +341,7 @@ expression.Replace(strFind, strReplace)
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -370,4 +370,4 @@ AC
 
 **See also**
 
-なし
+* None

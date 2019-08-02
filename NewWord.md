@@ -1,0 +1,25 @@
+### 2.3.30 Word クラス
+
+**Remarks**
+
+別プロセスWord起動<br>
+起動時ではなく最初の参照時にWordを起動するため注意。<br>
+
+**Example**
+
+```
+With Constructor(New Using, New Word)
+   .Args(1).GetInstance
+End With
+```
+
+**Dependent**
+
+* IUsing
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-05-22|Ver.1.0.0|新規作成|
+

@@ -21,7 +21,13 @@ End With
 
 **Dependent**
 
-* IConstructor クラス
+* IConstructor
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-01-01|Ver.1.0.0|新規作成|
 
 ---
 #### 2.3.2.1 コンストラクタ
@@ -85,7 +91,7 @@ Set col = object.VisibleSheets()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
@@ -123,7 +129,7 @@ object.Save([opt = BookReaderConstants.None])
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 

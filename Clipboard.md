@@ -1,4 +1,4 @@
-### 2.3.4 Clipboard クラス
+### 2.3.7 Clipboard クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@ Clipboard に関するクラス<br>
 
 **Dependent**
 
-* Registry クラス
+* Registry
 
 **History**
 
@@ -18,7 +18,7 @@ Clipboard に関するクラス<br>
 |2018-12-19|Ver.1.0.2|GetClipText CF_UNICODETEXT に変更<br>SetClipText CF_UNICODETEXT に変更<br>GetFileNameFromCliをUnicode対応<br>SetCopyClipTextをUnicode対応|
 
 ---
-#### 2.3.4.1 getObjectLink(Clipboard)
+#### 2.3.7.1 getObjectLink(Clipboard)
 
 **Syntax**
 
@@ -28,7 +28,7 @@ ret = Clipboard.getObjectLink()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
@@ -50,7 +50,7 @@ Excelでコピーした時のハイライトの範囲を取得できる。<br>
 * None
 
 ---
-#### 2.3.4.2 ClearClipboard(Clipboard)
+#### 2.3.7.2 ClearClipboard(Clipboard)
 
 **Syntax**
 
@@ -60,11 +60,11 @@ String = Clipboard.ClearClipboard()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -80,7 +80,7 @@ String = Clipboard.ClearClipboard()
 * None
 
 ---
-#### 2.3.4.3 CreatePictureFromClipboard(Clipboard)
+#### 2.3.7.3 CreatePictureFromClipboard(Clipboard)
 
 **Syntax**
 
@@ -114,7 +114,7 @@ Picture オブジェクト生成<br>
 * None
 
 ---
-#### 2.3.4.4 GetCopyClipText(Clipboard)
+#### 2.3.7.4 GetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -124,7 +124,7 @@ ret = Clipboard.GetCopyClipText()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
@@ -154,7 +154,7 @@ v = Split(strBuf, vbCrLf)
 * None
 
 ---
-#### 2.3.4.5 SetClipText(Clipboard)
+#### 2.3.7.5 SetClipText(Clipboard)
 
 **Syntax**
 
@@ -170,7 +170,7 @@ Clipboard.SetClipText strData
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -186,7 +186,7 @@ Clipboard.SetClipText strData
 * None
 
 ---
-#### 2.3.4.6 GetClipText(Clipboard)
+#### 2.3.7.6 GetClipText(Clipboard)
 
 **Syntax**
 
@@ -196,7 +196,7 @@ ret = Clipboard.GetClipText()
 
 **Parameters**
 
-なし
+* None
 
 **Return Value**
 
@@ -219,7 +219,7 @@ ret = Clipboard.GetClipText()
 * None
 
 ---
-#### 2.3.4.7 SetCopyClipText(Clipboard)
+#### 2.3.7.7 SetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -235,7 +235,7 @@ Clipboard.SetCopyClipText strBuf()
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 

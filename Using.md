@@ -1,0 +1,16 @@
+### 2.3.51 Using クラス
+
+**Remarks**
+
+開始／終了(With～End With)管理クラス<br>
+コンストラクタに指定されたオブジェクトのIUsing I/F を呼び出す。
+
+**Dependent**
+
+* None
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-01-01|Ver.1.0.0|新規作成|

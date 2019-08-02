@@ -1,0 +1,16 @@
+### 2.3.52 Web クラス
+
+**Remarks**
+
+Internet系コマンド<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
+
+**Dependent**
+
+* RegExp
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-07-05|Ver.1.0.0|新規作成|

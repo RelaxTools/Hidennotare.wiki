@@ -1,4 +1,4 @@
-### 2.3.17 StdSch クラス
+### 2.3.44 StdSch クラス
 
 **Remarks**
 
@@ -17,7 +17,7 @@
 |2018-12-16|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.17.1 Test(StdSch)
+#### 2.3.44.1 Test(StdSch)
 
 **Syntax**
 
@@ -54,7 +54,7 @@ flg = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False,
 * RegExp.Test
 
 ---
-#### 2.3.17.2 Replace(StdSch)
+#### 2.3.44.2 Replace(StdSch)
 
 **Syntax**
 
@@ -91,7 +91,7 @@ ret = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, blnMat
 * RegExp.Replace
 
 ---
-#### 2.3.17.3 Execute(StdSch)
+#### 2.3.44.3 Execute(StdSch)
 
 **Syntax**
 
@@ -123,14 +123,14 @@ Collectionを返します。
 
 **Example**
 
-なし
+* None
 
 **See also**
 
 * StdSch.Execute
 
 ---
-#### 2.3.17.4 Check(StdSch)
+#### 2.3.44.4 Check(StdSch)
 
 **Syntax**
 
@@ -163,7 +163,7 @@ flg = StdSch.Check(strExp)
 * RegExp.Test
 
 ---
-#### 2.3.17.5 ReplaceShape(StdSch)
+#### 2.3.44.5 ReplaceShape(StdSch)
 
 **Syntax**
 
@@ -185,7 +185,7 @@ StdSch.ReplaceShape sh, strText, strExp, strReplace, [blnIgnoreCase = False, bln
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 
@@ -199,7 +199,7 @@ ShapeのReplace(書式維持Ver)<br>
 * RegExp.ReplaceShape
 
 ---
-#### 2.3.17.6 ReplaceRange(StdSch)
+#### 2.3.44.6 ReplaceRange(StdSch)
 
 **Syntax**
 
@@ -221,7 +221,7 @@ StdSch.ReplaceRange rng, strText, strExp, strReplace, [blnIgnoreCase = False, bl
 
 **Return Value**
 
-なし
+* None
 
 **Remarks**
 

@@ -1,4 +1,4 @@
-### 2.3.7 Dictionary クラス
+### 2.3.12 Dictionary クラス
 
 **Remarks**
 
@@ -34,11 +34,178 @@ dic.Add Key, Value
 
 **Dependent**
 
-* Message クラス
-* StringBuilder クラス
-* ArrayList クラス
-* IDictionary クラス
-* INewInstance クラス
-* ICompatibleProperty クラス
-* Convert クラス
-* ICursor クラス
+* Message
+* StringBuilder
+* ArrayList
+* IDictionary
+* INewInstance
+* ICompatibleProperty
+* Convert
+* ICursor
+
+---
+#### 2.3.12.1 GetCursor(IDictionary I/F)
+
+**Syntax**
+
+```
+Set var = expression.GetCursor()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|IDictionary|IDictionary I/F を指定します。|
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|var|ICursor|ICursor I/F を返却|
+
+**Remarks**
+
+IList I/F のメソッドです。<br>
+ICursor インターフェースを取得
+
+**Example**
+
+* None
+
+**See also**
+
+* IDictionary
+* ICursor
+
+---
+#### 2.3.12.2 Eof(ICursor I/F)
+
+**Syntax**
+
+```
+var = expression.Eof()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|ICursor|ICursor I/F を指定します。|
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|var|Boolean|カーソルが終了:True / カーソルが終了していない:False|
+
+**Remarks**
+
+ICursor I/F のプロパティです。<br>
+ICursor の Eof プロパティを取得。カーソルの終了を検出します。
+
+**Example**
+
+* None
+
+**See also**
+
+* ICursor
+
+---
+#### 2.3.12.3 Item(ICursor I/F)
+
+**Syntax**
+
+```
+var = expression.Item()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|ICursor|ICursor I/F を指定します。|
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|var|Variant|カーソル位置の内容を取得します。|
+
+**Remarks**
+
+ICursor I/F のプロパティです。<br>
+ICursor の Item プロパティを取得。現在行の内容を取得します。
+
+**Example**
+
+* None
+
+**See also**
+
+* ICursor
+
+---
+#### 2.3.12.4 MoveFirst(ICursor I/F)
+
+**Syntax**
+
+```
+expression.MoveFirst()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|ICursor|ICursor I/F を指定します。|
+
+**Return Value**
+
+* None
+
+**Remarks**
+
+ICursor I/F のメソッドです。<br>
+カーソル位置の初期化を行います。
+
+**Example**
+
+* None
+
+**See also**
+
+* ICursor
+
+---
+#### 2.3.12.5 MoveNext(ICursor I/F)
+
+**Syntax**
+
+```
+expression.MoveNext()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|ICursor|ICursor I/F を指定します。|
+
+**Return Value**
+
+* None
+
+**Remarks**
+
+ICursor I/F のメソッドです。<br>
+カーソル位置を次に移動します。
+
+**Example**
+
+* None
+
+**See also**
+
+* ICursor

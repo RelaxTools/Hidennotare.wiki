@@ -1,0 +1,17 @@
+### 2.3.19 Logger クラス
+
+**Remarks**
+
+ログ出力クラス<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
+
+**Dependent**
+
+* Registry
+* ITrunslate
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-01-01|Ver.1.0.0|新規作成|

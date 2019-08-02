@@ -1,0 +1,31 @@
+### 2.3.31 OneTimeSpeedBooster クラス
+
+**Remarks**
+
+マクロ高速化<br>
+起動時ではなく最初の参照時にWordを起動するため注意。<br>
+マクロの高速化に寄与するプロパティを設定する｡
+
+t-hom’s diary<br>
+VBA マクロの高速化のためのApplication設定をクラスモジュールにまとめる<br>
+https://thom.hateblo.jp/entry/2017/03/19/113657<br>
+
+**Example**
+
+```
+With Constructor(New Using, New OneTimeSpeedBooster)
+
+   'メイン処理
+
+End With
+```
+
+**Dependent**
+
+* IUsing
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-05-22|Ver.1.0.0|新規作成|
