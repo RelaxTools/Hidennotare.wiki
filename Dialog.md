@@ -1,4 +1,4 @@
-<a name="#Dialog クラス"></>### 2.3.11 Dialog クラス
+### 2.3.11 Dialog クラス
 
 **Remarks**
 

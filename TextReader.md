@@ -1,4 +1,4 @@
-<a name="#TextReader クラス"></>### 2.3.49 TextReader クラス
+### 2.3.49 TextReader クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ TextReaderクラス<br>
 |2018-12-06|Ver.1.0.0|新規作成|
 
 ---
-<a name="#コンストラクタ"></>#### 2.3.49.1 コンストラクタ
+#### 2.3.49.1 コンストラクタ
 
 **Syntax**
 
@@ -85,7 +85,7 @@ Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなか�
 * None
 
 ---
-<a name="#一括読み込み"></>#### 2.3.49.2 一括読み込み
+#### 2.3.49.2 一括読み込み
 
 **Syntax**
 
@@ -117,7 +117,7 @@ NewLineCodeで改行を指定しなかった場合、文字列を返却。
 * None
 
 ---
-<a name="#GetCursor"></>#### 2.3.49.3 GetCursor(TextReader)
+#### 2.3.49.3 GetCursor(TextReader)
 
 **Syntax**
 
@@ -151,7 +151,7 @@ ICursor インターフェースを取得
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="#Eof"></>#### 2.3.49.4 Eof(ICursor I/F)
+#### 2.3.49.4 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -185,7 +185,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="#Item"></>#### 2.3.49.5 Item(ICursor I/F)
+#### 2.3.49.5 Item(ICursor I/F)
 
 **Syntax**
 
@@ -219,7 +219,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="#MoveFirst"></>#### 2.3.49.6 MoveFirst(ICursor I/F)
+#### 2.3.49.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -251,7 +251,7 @@ ICursor I/F のメソッドです。<br>
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="#MoveNext"></>#### 2.3.49.7 MoveNext(ICursor I/F)
+#### 2.3.49.7 MoveNext(ICursor I/F)
 
 **Syntax**
 

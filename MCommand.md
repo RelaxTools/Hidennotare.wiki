@@ -1,4 +1,4 @@
-<a name="#MCommand クラス"></>### 2.3.20 MCommand クラス
+### 2.3.20 MCommand クラス
 
 **Remarks**
 

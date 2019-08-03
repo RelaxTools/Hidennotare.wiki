@@ -1,4 +1,4 @@
-<a name="#MatchBean クラス"></>### 2.3.26 MatchBean クラス
+### 2.3.26 MatchBean クラス
 
 **Remarks**
 

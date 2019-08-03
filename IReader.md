@@ -1,4 +1,4 @@
-<a name="#IReader インターフェイス"></>### 2.2.9 IReader インターフェイス
+### 2.2.9 IReader インターフェイス
 
 **Remarks**
 

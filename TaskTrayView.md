@@ -1,4 +1,4 @@
-<a name="#TaskTrayView クラス"></>### 2.3.48 TaskTrayView クラス
+### 2.3.48 TaskTrayView クラス
 
 **Remarks**
 

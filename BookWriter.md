@@ -1,4 +1,4 @@
-<a name="#BookWriter クラス"></>### 2.3.3 BookWriter クラス
+### 2.3.3 BookWriter クラス
 
 **Remarks**
 

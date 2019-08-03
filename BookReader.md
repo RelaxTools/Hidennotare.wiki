@@ -1,4 +1,4 @@
-<a name="#BookReader クラス"></>### 2.3.2 BookReader クラス
+### 2.3.2 BookReader クラス
 
 **Remarks**
 
@@ -30,7 +30,7 @@ End With
 |2019-01-01|Ver.1.0.0|新規作成|
 
 ---
-<a name="#コンストラクタ"></>#### 2.3.2.1 コンストラクタ
+#### 2.3.2.1 コンストラクタ
 
 **Syntax**
 
@@ -81,7 +81,7 @@ End With
 * None
 
 ---
-<a name="#VisibleSheets"></>#### 2.3.2.2 VisibleSheets
+#### 2.3.2.2 VisibleSheets
 
 **Syntax**
 
@@ -113,7 +113,7 @@ Set col = object.VisibleSheets()
 * None
 
 ---
-<a name="#Save"></>#### 2.3.2.3 Save
+#### 2.3.2.3 Save
 
 **Syntax**
 

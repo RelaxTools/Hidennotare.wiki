@@ -1,4 +1,4 @@
-<a name="#MTable クラス"></>### 2.3.25 MTable クラス
+### 2.3.25 MTable クラス
 
 **Remarks**
 

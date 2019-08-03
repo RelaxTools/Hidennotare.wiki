@@ -1,4 +1,4 @@
-<a name="#Math クラス"></>### 2.3.27 Math クラス
+### 2.3.27 Math クラス
 
 **Remarks**
 

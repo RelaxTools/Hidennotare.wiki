@@ -1,4 +1,4 @@
-<a name="#Process クラス"></>### 2.3.35 Process クラス
+### 2.3.35 Process クラス
 
 **Remarks**
 
