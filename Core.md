@@ -3,7 +3,7 @@
 
 **Remarks**
 
-* コンストラクタ生成を仲介するヘルパ関数等。
+- コンストラクタ生成を仲介するヘルパ関数等。
 
 ---
 <a name="CastICompatibleProperty"></a>

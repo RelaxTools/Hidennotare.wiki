@@ -24,7 +24,11 @@
 **Syntax**
 
 ```
-flg = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
+flg = StdSch.Test(strText,
+                  strExp,
+                  [blnIgnoreCase = False],
+                  [blnMatchByte = False],
+                  [blnWhole = False])
 ```
 
 **Parameters**
@@ -62,7 +66,12 @@ flg = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False,
 **Syntax**
 
 ```
-ret = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
+ret = StdSch.Replace(strText,
+                     strExp,
+                     strReplace,
+                     [blnIgnoreCase = False],
+                     [blnMatchByte = False],
+                     [blnWhole = False])
 ```
 
 **Parameters**
@@ -100,7 +109,11 @@ ret = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, blnMat
 **Syntax**
 
 ```
-Set ret = StdSch.Execute(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False])
+Set ret = StdSch.Execute(strText,
+                         strExp,
+                         [blnIgnoreCase = False],
+                         [blnMatchByte = False],
+                         [blnWhole = False])
 ```
 
 **Parameters**
@@ -174,7 +187,13 @@ flg = StdSch.Check(strExp)
 **Syntax**
 
 ```
-StdSch.ReplaceShape sh, strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False]
+StdSch.ReplaceShape sh,
+                    strText,
+                    strExp,
+                    strReplace,
+                    [blnIgnoreCase = False],
+                    [blnMatchByte = False],
+                    [blnWhole = False]
 ```
 
 **Parameters**
@@ -211,7 +230,13 @@ ShapeのReplace(書式維持Ver)<br>
 **Syntax**
 
 ```
-StdSch.ReplaceRange rng, strText, strExp, strReplace, [blnIgnoreCase = False, blnMatchByte = False, blnWhole = False]
+StdSch.ReplaceRange rng,
+                    strText,
+                    strExp,
+                    strReplace,
+                    [blnIgnoreCase = False],
+                    [blnMatchByte = False],
+                    [blnWhole = False]
 ```
 
 **Parameters**

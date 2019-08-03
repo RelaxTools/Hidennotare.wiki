@@ -3,4 +3,4 @@
 
 **Remarks**
 
-* [Callbackクラスと連携してクラスモジュール内にOnAction等のロジックをカプセル化する。](https://github.com/RelaxTools/Hidennotare/wiki/Callbackクラスと連携してクラスモジュール内にOnAction等のロジックをカプセル化する。)
+- Callbackクラスと連携してクラスモジュール内にOnAction等のロジックをカプセル化する。

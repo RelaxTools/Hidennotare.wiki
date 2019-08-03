@@ -105,13 +105,13 @@ Set ret = FileIO.GetFile(strFile)
 
 **Return Value**
 
-Scripting.FileSystemObject の FileObject 。
+|Name|Data type|Description|
+---|---|---
+|ret|Object|Scripting.FileSystemObject の FileObject|
 
 **Remarks**
 
-|Name|Data type|Description|
----|---|---
-|ret|Object|ファイルオブジェクト取得|
+ファイルオブジェクト取得
 
 **Example**
 

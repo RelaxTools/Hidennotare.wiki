@@ -3,4 +3,4 @@
 
 **Remarks**
 
-* ドキュメント生成モジュール(Hidennotareをgitやwikiで管理するためのモジュール)
+- ドキュメント生成モジュール(Hidennotareをgitやwikiで管理するためのモジュール)
