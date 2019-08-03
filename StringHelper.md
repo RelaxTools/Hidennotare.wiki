@@ -1,4 +1,4 @@
-### 2.3.46 StringHelper クラス
+<a name="StringHelper クラス"></a>### 2.3.46 StringHelper クラス
 
 **Remarks**
 

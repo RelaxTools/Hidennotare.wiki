@@ -1,4 +1,4 @@
-### 2.3.31 OneTimeSpeedBooster クラス
+<a name="OneTimeSpeedBooster クラス"></a>### 2.3.31 OneTimeSpeedBooster クラス
 
 **Remarks**
 

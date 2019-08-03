@@ -1,4 +1,4 @@
-### 2.3.44 StdSch クラス
+<a name="StdSch クラス"></a>### 2.3.44 StdSch クラス
 
 **Remarks**
 
@@ -17,7 +17,7 @@
 |2018-12-16|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.44.1 Test(StdSch)
+<a name="Test"></a>#### 2.3.44.1 Test(StdSch)
 
 **Syntax**
 
@@ -54,7 +54,7 @@ flg = StdSch.Test(strText, strExp, [blnIgnoreCase = False, blnMatchByte = False,
 * [RegExp.Test](https://github.com/RelaxTools/Hidennotare/wiki/RegExp#Test)
 
 ---
-#### 2.3.44.2 Replace(StdSch)
+<a name="Replace"></a>#### 2.3.44.2 Replace(StdSch)
 
 **Syntax**
 
@@ -91,7 +91,7 @@ ret = StdSch.Replace(strText, strExp, strReplace, [blnIgnoreCase = False, blnMat
 * [RegExp.Replace](https://github.com/RelaxTools/Hidennotare/wiki/RegExp#Replace)
 
 ---
-#### 2.3.44.3 Execute(StdSch)
+<a name="Execute"></a>#### 2.3.44.3 Execute(StdSch)
 
 **Syntax**
 
@@ -130,7 +130,7 @@ Collectionを返します。
 * [StdSch.Execute](https://github.com/RelaxTools/Hidennotare/wiki/StdSch#Execute)
 
 ---
-#### 2.3.44.4 Check(StdSch)
+<a name="Check"></a>#### 2.3.44.4 Check(StdSch)
 
 **Syntax**
 
@@ -163,7 +163,7 @@ flg = StdSch.Check(strExp)
 * [RegExp.Test](https://github.com/RelaxTools/Hidennotare/wiki/RegExp#Test)
 
 ---
-#### 2.3.44.5 ReplaceShape(StdSch)
+<a name="ReplaceShape"></a>#### 2.3.44.5 ReplaceShape(StdSch)
 
 **Syntax**
 
@@ -199,7 +199,7 @@ ShapeのReplace(書式維持Ver)<br>
 * [RegExp.ReplaceShape](https://github.com/RelaxTools/Hidennotare/wiki/RegExp#ReplaceShape)
 
 ---
-#### 2.3.44.6 ReplaceRange(StdSch)
+<a name="ReplaceRange"></a>#### 2.3.44.6 ReplaceRange(StdSch)
 
 **Syntax**
 
