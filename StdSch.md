@@ -9,7 +9,7 @@
 
 **Dependent**
 
-* [MatchBean クラス](https://github.com/RelaxTools/Hidennotare/wiki/MatchBean クラス)
+* [MatchBean](https://github.com/RelaxTools/Hidennotare/wiki/MatchBean)
 
 **History**
 

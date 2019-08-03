@@ -262,7 +262,8 @@ Tagにレコードを生成するためのフィールド名リスト（カン�
 **Example**
 
 ```
-    lstFavorite.Tag = "No,Name,Address" 'これはコードではなくプロパティウィンドウで設定しても良い
+    'これはコードではなくプロパティウィンドウで設定しても良い
+    lstFavorite.Tag = "No,Name,Address"
 
     Dim lst As IList
     Set lst = ArrayList.ParseFromListbox(lstFavorite, New FavoriteBean)
@@ -306,7 +307,8 @@ ListBox/ComboBoxのTagにArrayListのレコードを対応づけるフィール�
 **Example**
 
 ```
-    lstFavorite.Tag = "No,Name,Address" 'これはコードではなくプロパティウィンドウで設定しても良い
+    'これはコードではなくプロパティウィンドウで設定しても良い
+    lstFavorite.Tag = "No,Name,Address"
 
     ArrayList.CopyToListbox lstFavorite
 

@@ -226,7 +226,11 @@ folder = FileIO.AppDataFolder()
 **Syntax**
 
 ```
-FileIO.FileSearch strPath, varPatterns, Col, [SubDir = True, NaturalSort = True]
+FileIO.FileSearch strPath,
+                  varPatterns,
+                  Col,
+                  [SubDir = True],
+                  [NaturalSort = True]
 ```
 
 **Parameters**
@@ -265,7 +269,13 @@ FileSearchExの方が高速で多機能です。<br>
 **Syntax**
 
 ```
-FileIO.FileSearchEx strPath, varPatterns, Col, [SubDir = True, ReturnFind = False, NaturalSort = True, varExcludedFolder = ""]
+FileIO.FileSearchEx strPath,
+                    varPatterns,
+                    Col,
+                    [SubDir = True],
+                    [ReturnFind = False],
+                    [NaturalSort = True],
+                    [varExcludedFolder = ""]
 ```
 
 **Parameters**
@@ -829,7 +839,9 @@ https://www.ka-net.org/blog/?p=9180<br>
 **Syntax**
 
 ```
-FileIO.CopyFile(source, destination, [keepTimestamp = False])
+FileIO.CopyFile(source,
+                destination,
+                [keepTimestamp = False])
 ```
 
 **Parameters**

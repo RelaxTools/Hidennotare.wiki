@@ -11,7 +11,9 @@ Infoレベルで出力する。
 **Example**
 
 ```
-Dim PL As PairLoggerInfo: Set PL = Constructor(New PairLoggerInfo, TypeName(Me) & ".FileSearchEx")
+Dim PL As PairLoggerInfo
+Set PL = Constructor(New PairLoggerInfo,
+                     TypeName(Me) & ".FileSearchEx")
 ```
 
 **Dependent**

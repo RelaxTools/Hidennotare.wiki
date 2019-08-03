@@ -8,9 +8,9 @@ TextReaderクラス<br>
 
 **Dependent**
 
-* [IConstructor クラス](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor クラス)
-* [IReader クラス](https://github.com/RelaxTools/Hidennotare/wiki/IReader クラス)
-* [ICursor クラス](https://github.com/RelaxTools/Hidennotare/wiki/ICursor クラス)
+- IConstructor クラス
+- IReader クラス
+- ICursor クラス
 
 **History**
 
