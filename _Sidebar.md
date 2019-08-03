@@ -7,6 +7,7 @@
 [1.5 CSV Parser の使い方](https://github.com/RelaxTools/Hidennotare/wiki/1.5-CSV-Parser-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 [1.6 ArrayListとDictionaryのシリアライズ化](https://github.com/RelaxTools/Hidennotare/wiki/1.6-ArrayList%E3%81%A8Dictionary%E3%81%AE%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E5%8C%96)  
 [1.7 ArrayListとDictionaryのデシリアライズ化](https://github.com/RelaxTools/Hidennotare/wiki/1.7-ArrayList%E3%81%A8Dictionary%E3%81%AE%E3%83%87%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E5%8C%96)  
+[1.8 PowerQueryのM言語組み立て](https://github.com/RelaxTools/Hidennotare/wiki/1.8-PowerQuery%E3%81%AEM%E8%A8%80%E8%AA%9E%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)  
 #### 2 リファレンス
 ##### 2.1 標準モジュール
 [2.1.1 CallbackHelper](https://github.com/RelaxTools/Hidennotare/wiki/CallbackHelper)  
