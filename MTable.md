@@ -1,4 +1,4 @@
-### 2.3.25 MTable クラス
+<a name="#MTable クラス"/>### 2.3.25 MTable クラス
 
 **Remarks**
 
@@ -9,7 +9,7 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 **Dependent**
 
-* IConstructor
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 **History**
 

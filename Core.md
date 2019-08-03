@@ -1,11 +1,11 @@
-### 2.1.2 Core 標準モジュール
+<a name="#Core 標準モジュール"/>### 2.1.2 Core 標準モジュール
 
 **Remarks**
 
 * コンストラクタ生成を仲介するヘルパ関数等。
 
 ---
-#### 2.1.2.1 CastICompatibleProperty
+<a name="#CastICompatibleProperty"/>#### 2.1.2.1 CastICompatibleProperty
 
 **Syntax**
 
@@ -33,4 +33,4 @@ ICompatibleProperty変換<br>
 
 **See also**
 
-* ICompatibleProperty
+* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)

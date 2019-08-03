@@ -1,4 +1,4 @@
-### 2.3.14 ExplorerComparer クラス
+<a name="#ExplorerComparer クラス"/>### 2.3.14 ExplorerComparer クラス
 
 **Remarks**
 
@@ -21,7 +21,7 @@
 
 **Dependent**
 
-* IComparer
+* [IComparer](https://github.com/RelaxTools/Hidennotare/wiki/IComparer)
 
 **History**
 

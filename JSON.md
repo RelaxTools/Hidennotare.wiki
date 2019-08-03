@@ -1,4 +1,4 @@
-### 2.3.17 JSON クラス
+<a name="#JSON クラス"/>### 2.3.17 JSON クラス
 
 **Remarks**
 
@@ -8,22 +8,22 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 
 **Dependent**
 
-* Message
-* StringBuilder
-* ArrayList
-* Dictionary
-* IList
-* IDictionary
-* INewInstance
-* ICompatibleProperty
-* StringHelper
-* Convert
-* ICursor
-* CharCursor
-* IConstructor
+* [Message](https://github.com/RelaxTools/Hidennotare/wiki/Message)
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
+* [ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)
+* [Dictionary](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)
+* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
+* [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
+* [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
+* [StringHelper](https://github.com/RelaxTools/Hidennotare/wiki/StringHelper)
+* [Convert](https://github.com/RelaxTools/Hidennotare/wiki/Convert)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+* [CharCursor](https://github.com/RelaxTools/Hidennotare/wiki/CharCursor)
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 ---
-#### 2.3.17.1 ParseJSON(JSON)
+<a name="#ParseJSON"/>#### 2.3.17.1 ParseJSON(JSON)
 
 **Syntax**
 
@@ -72,7 +72,7 @@ ICompatibleProperty(I/F)とINewInstance(I/F)に対応すれば、通常のクラ
 
 **See also**
 
-* ArrayList
-* Dictionary
-* OrderdDictionary
-* SortedDictionary
+* [ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)
+* [Dictionary](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)
+* [OrderdDictionary](https://github.com/RelaxTools/Hidennotare/wiki/OrderdDictionary)
+* [SortedDictionary](https://github.com/RelaxTools/Hidennotare/wiki/SortedDictionary)

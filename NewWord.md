@@ -1,4 +1,4 @@
-### 2.3.30 Word クラス
+<a name="#Word クラス"/>### 2.3.30 Word クラス
 
 **Remarks**
 
@@ -15,7 +15,7 @@ End With
 
 **Dependent**
 
-* IUsing
+* [IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)
 
 **History**
 

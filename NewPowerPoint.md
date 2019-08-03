@@ -1,4 +1,4 @@
-### 2.3.29 PowerPoint クラス
+<a name="#PowerPoint クラス"/>### 2.3.29 PowerPoint クラス
 
 **Remarks**
 
@@ -15,7 +15,7 @@ End With
 
 **Dependent**
 
-* IUsing
+* [IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)
 
 **History**
 

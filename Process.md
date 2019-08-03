@@ -1,4 +1,4 @@
-### 2.3.35 Process クラス
+<a name="#Process クラス"/>### 2.3.35 Process クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@
 
 **Dependent**
 
-* ExcelHelper
+* [ExcelHelper](https://github.com/RelaxTools/Hidennotare/wiki/ExcelHelper)
 
 **History**
 

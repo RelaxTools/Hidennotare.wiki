@@ -1,4 +1,4 @@
-### 2.3.28 NewExcel クラス
+<a name="#NewExcel クラス"/>### 2.3.28 NewExcel クラス
 
 **Remarks**
 
@@ -15,7 +15,7 @@ End With
 
 **Dependent**
 
-* IUsing
+* [IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)
 
 **History**
 

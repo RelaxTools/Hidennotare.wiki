@@ -1,4 +1,4 @@
-### 2.3.9 Convert クラス
+<a name="#Convert クラス"/>### 2.3.9 Convert クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@
 
 **Dependent**
 
-* StringBuilder
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
 
 **History**
 
@@ -16,7 +16,7 @@
 |2019-01-01|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.9.1 FromUTF8(Convert)
+<a name="#FromUTF8"/>#### 2.3.9.1 FromUTF8(Convert)
 
 **Syntax**
 
@@ -47,10 +47,10 @@ Byte型配列(UTF8)からString型(UTF16LE)に変換<br>
 
 **See also**
 
-* Convert.ToUTF8
+* [Convert.ToUTF8](https://github.com/RelaxTools/Hidennotare/wiki/Convert#ToUTF8)
 
 ---
-#### 2.3.9.2 ToUTF8(Convert)
+<a name="#ToUTF8"/>#### 2.3.9.2 ToUTF8(Convert)
 
 **Syntax**
 
@@ -80,10 +80,10 @@ String型(UTF16LE)をByte型配列(UTF8)に変換<br>
 
 **See also**
 
-* Convert.FromUTF8
+* [Convert.FromUTF8](https://github.com/RelaxTools/Hidennotare/wiki/Convert#FromUTF8)
 
 ---
-#### 2.3.9.3 Escape(Convert)
+<a name="#Escape"/>#### 2.3.9.3 Escape(Convert)
 
 **Syntax**
 
@@ -113,10 +113,10 @@ strBuf|必須|String|制御文字をエスケープする文字列を指定|
 
 **See also**
 
-* Convert.Unescape
+* [Convert.Unescape](https://github.com/RelaxTools/Hidennotare/wiki/Convert#Unescape)
 
 ---
-#### 2.3.9.4 Unescape(Convert)
+<a name="#Unescape"/>#### 2.3.9.4 Unescape(Convert)
 
 **Syntax**
 
@@ -146,10 +146,10 @@ strBuf|必須|String|アンエスケープする文字列を指定|
 
 **See also**
 
-* Convert.Escape
+* [Convert.Escape](https://github.com/RelaxTools/Hidennotare/wiki/Convert#Escape)
 
 ---
-#### 2.3.9.5 ToHiragana(Convert)
+<a name="#ToHiragana"/>#### 2.3.9.5 ToHiragana(Convert)
 
 **Syntax**
 
@@ -179,10 +179,10 @@ UNICODE対応ひらがな→カタカナ変換<br>
 
 **See also**
 
-* Convert.ToKatakana
+* [Convert.ToKatakana](https://github.com/RelaxTools/Hidennotare/wiki/Convert#ToKatakana)
 
 ---
-#### 2.3.9.6 ToKatakana(Convert)
+<a name="#ToKatakana"/>#### 2.3.9.6 ToKatakana(Convert)
 
 **Syntax**
 
@@ -212,4 +212,4 @@ UNICODE対応ひらがな→カタカナ変換<br>
 
 **See also**
 
-* Convert.ToHiragana
+* [Convert.ToHiragana](https://github.com/RelaxTools/Hidennotare/wiki/Convert#ToHiragana)

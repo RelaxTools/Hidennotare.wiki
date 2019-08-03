@@ -1,4 +1,4 @@
-### 2.3.20 MCommand クラス
+<a name="#MCommand クラス"/>### 2.3.20 MCommand クラス
 
 **Remarks**
 
@@ -8,8 +8,8 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 **Dependent**
 
-* StringBuilder
-* MTable
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
+* [MTable](https://github.com/RelaxTools/Hidennotare/wiki/MTable)
 
 **History**
 

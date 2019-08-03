@@ -1,4 +1,4 @@
-### 2.3.42 SortedDictionary クラス
+<a name="#SortedDictionary クラス"/>### 2.3.42 SortedDictionary クラス
 
 **Remarks**
 
@@ -9,15 +9,15 @@ Dictionary クラスをコンポジット（移譲）したクラス。<br>
 ソート順を変更(BinaryCompare以外)する場合、コンストラクタで<br>
 IComparer I/F に対応したクラスのインスタンスを渡してください。
 
-* IDictionary I/F を使用する必要がある。
+* [IDictionary I/F を使用する必要がある。](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary I/F を使用する必要がある。)
 * 本家と異なる点。For Each を使う場合には XX.Keys を省略できない。
 
 **Implements**
-* ICursor
-* IConstructor
-* IDictionary
-* ICompatibleProperty
-* INewInstance
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
+* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
+* [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
 
 **Sample**
 

@@ -1,4 +1,4 @@
-### 2.3.26 MatchBean クラス
+<a name="#MatchBean クラス"/>### 2.3.26 MatchBean クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@ RegExpクラスとStdSchクラスのExecuteメソッドの戻り値を保持し�
 
 **Dependent**
 
-* IConstructor
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 **History**
 

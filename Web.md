@@ -1,4 +1,4 @@
-### 2.3.52 Web クラス
+<a name="#Web クラス"/>### 2.3.52 Web クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@ Internet系コマンド<br>
 
 **Dependent**
 
-* RegExp
+* [RegExp](https://github.com/RelaxTools/Hidennotare/wiki/RegExp)
 
 **History**
 

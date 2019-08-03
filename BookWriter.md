@@ -1,4 +1,4 @@
-### 2.3.3 BookWriter クラス
+<a name="#BookWriter クラス"/>### 2.3.3 BookWriter クラス
 
 **Remarks**
 
@@ -7,8 +7,8 @@ BookReaderと対に作成したがあまり使用されない<br>
 
 **Dependent**
 
-* IConstructor
-* IWriter
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* [IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)
 
 **History**
 

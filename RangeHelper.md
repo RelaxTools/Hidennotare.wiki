@@ -1,4 +1,4 @@
-### 2.3.37 RangeHelper クラス
+<a name="#RangeHelper クラス"/>### 2.3.37 RangeHelper クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@ Rangeヘルパー<br>
 
 **Dependent**
 
-* ExcelHelper
+* [ExcelHelper](https://github.com/RelaxTools/Hidennotare/wiki/ExcelHelper)
 
 **History**
 

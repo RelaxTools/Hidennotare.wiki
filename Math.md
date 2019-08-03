@@ -1,4 +1,4 @@
-### 2.3.27 Math クラス
+<a name="#Math クラス"/>### 2.3.27 Math クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@
 
 **Dependent**
 
-* IConstructor
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 **History**
 

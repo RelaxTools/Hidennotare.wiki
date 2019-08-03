@@ -1,4 +1,4 @@
-### 2.3.49 TextReader クラス
+<a name="#TextReader クラス"/>### 2.3.49 TextReader クラス
 
 **Remarks**
 
@@ -7,9 +7,9 @@ TextReaderクラス<br>
 
 **Dependent**
 
-* IConstructor クラス
-* IReader クラス
-* ICursor クラス
+* [IConstructor クラス](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor クラス)
+* [IReader クラス](https://github.com/RelaxTools/Hidennotare/wiki/IReader クラス)
+* [ICursor クラス](https://github.com/RelaxTools/Hidennotare/wiki/ICursor クラス)
 
 **History**
 
@@ -18,7 +18,7 @@ TextReaderクラス<br>
 |2018-12-06|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.49.1 コンストラクタ
+<a name="#コンストラクタ"/>#### 2.3.49.1 コンストラクタ
 
 **Syntax**
 
@@ -85,7 +85,7 @@ Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなか�
 * None
 
 ---
-#### 2.3.49.2 一括読み込み
+<a name="#一括読み込み"/>#### 2.3.49.2 一括読み込み
 
 **Syntax**
 
@@ -117,7 +117,7 @@ NewLineCodeで改行を指定しなかった場合、文字列を返却。
 * None
 
 ---
-#### 2.3.49.3 GetCursor(TextReader)
+<a name="#GetCursor"/>#### 2.3.49.3 GetCursor(TextReader)
 
 **Syntax**
 
@@ -148,10 +148,10 @@ ICursor インターフェースを取得
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.49.4 Eof(ICursor I/F)
+<a name="#Eof"/>#### 2.3.49.4 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -182,10 +182,10 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.49.5 Item(ICursor I/F)
+<a name="#Item"/>#### 2.3.49.5 Item(ICursor I/F)
 
 **Syntax**
 
@@ -216,10 +216,10 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.49.6 MoveFirst(ICursor I/F)
+<a name="#MoveFirst"/>#### 2.3.49.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -248,10 +248,10 @@ ICursor I/F のメソッドです。<br>
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.49.7 MoveNext(ICursor I/F)
+<a name="#MoveNext"/>#### 2.3.49.7 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -280,4 +280,4 @@ ICursor I/F のメソッドです。<br>
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)

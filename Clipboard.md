@@ -1,4 +1,4 @@
-### 2.3.7 Clipboard クラス
+<a name="#Clipboard クラス"/>### 2.3.7 Clipboard クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@ Clipboard に関するクラス<br>
 
 **Dependent**
 
-* Registry
+* [Registry](https://github.com/RelaxTools/Hidennotare/wiki/Registry)
 
 **History**
 
@@ -18,7 +18,7 @@ Clipboard に関するクラス<br>
 |2018-12-19|Ver.1.0.2|GetClipText CF_UNICODETEXT に変更<br>SetClipText CF_UNICODETEXT に変更<br>GetFileNameFromCliをUnicode対応<br>SetCopyClipTextをUnicode対応|
 
 ---
-#### 2.3.7.1 getObjectLink(Clipboard)
+<a name="#getObjectLink"/>#### 2.3.7.1 getObjectLink(Clipboard)
 
 **Syntax**
 
@@ -50,7 +50,7 @@ Excelでコピーした時のハイライトの範囲を取得できる。<br>
 * None
 
 ---
-#### 2.3.7.2 ClearClipboard(Clipboard)
+<a name="#ClearClipboard"/>#### 2.3.7.2 ClearClipboard(Clipboard)
 
 **Syntax**
 
@@ -80,7 +80,7 @@ String = Clipboard.ClearClipboard()
 * None
 
 ---
-#### 2.3.7.3 CreatePictureFromClipboard(Clipboard)
+<a name="#CreatePictureFromClipboard"/>#### 2.3.7.3 CreatePictureFromClipboard(Clipboard)
 
 **Syntax**
 
@@ -114,7 +114,7 @@ Picture オブジェクト生成<br>
 * None
 
 ---
-#### 2.3.7.4 GetCopyClipText(Clipboard)
+<a name="#GetCopyClipText"/>#### 2.3.7.4 GetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -154,7 +154,7 @@ v = Split(strBuf, vbCrLf)
 * None
 
 ---
-#### 2.3.7.5 SetClipText(Clipboard)
+<a name="#SetClipText"/>#### 2.3.7.5 SetClipText(Clipboard)
 
 **Syntax**
 
@@ -186,7 +186,7 @@ Clipboard.SetClipText strData
 * None
 
 ---
-#### 2.3.7.6 GetClipText(Clipboard)
+<a name="#GetClipText"/>#### 2.3.7.6 GetClipText(Clipboard)
 
 **Syntax**
 
@@ -219,7 +219,7 @@ ret = Clipboard.GetClipText()
 * None
 
 ---
-#### 2.3.7.7 SetCopyClipText(Clipboard)
+<a name="#SetCopyClipText"/>#### 2.3.7.7 SetCopyClipText(Clipboard)
 
 **Syntax**
 

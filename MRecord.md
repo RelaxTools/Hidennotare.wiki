@@ -1,4 +1,4 @@
-### 2.3.24 MRecord クラス
+<a name="#MRecord クラス"/>### 2.3.24 MRecord クラス
 
 **Remarks**
 
@@ -18,9 +18,9 @@ dic.Add Key, Value
 
 **Dependent**
 
-* Dictionary
-* IDictionary
-* ICursor
+* [Dictionary](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)
+* [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **History**
 

@@ -1,4 +1,4 @@
-### 2.3.34 PairLoggerInfo クラス
+<a name="#PairLoggerInfo クラス"/>### 2.3.34 PairLoggerInfo クラス
 
 **Remarks**
 
@@ -15,8 +15,8 @@ Dim PL As PairLoggerInfo: Set PL = Constructor(New PairLoggerInfo, TypeName(Me) 
 
 **Dependent**
 
-* IConstructor
-* Logger
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* [Logger](https://github.com/RelaxTools/Hidennotare/wiki/Logger)
 
 **History**
 

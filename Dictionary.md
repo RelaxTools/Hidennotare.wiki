@@ -1,10 +1,10 @@
-### 2.3.12 Dictionary クラス
+<a name="#Dictionary クラス"/>### 2.3.12 Dictionary クラス
 
 **Remarks**
 
 Scripting.Dictionary のコンポジット（移譲）クラス。
 
-* IDictionary I/F を使用する必要がある。
+* [IDictionary I/F を使用する必要がある。](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary I/F を使用する必要がある。)
 * 本家と異なる点。For Each を使う場合には XX.Keys を省略できません。
 
 **Scripting.Dictionaryとの比較**
@@ -34,17 +34,17 @@ dic.Add Key, Value
 
 **Dependent**
 
-* Message
-* StringBuilder
-* ArrayList
-* IDictionary
-* INewInstance
-* ICompatibleProperty
-* Convert
-* ICursor
+* [Message](https://github.com/RelaxTools/Hidennotare/wiki/Message)
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
+* [ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)
+* [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
+* [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
+* [Convert](https://github.com/RelaxTools/Hidennotare/wiki/Convert)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.12.1 GetCursor(IDictionary I/F)
+<a name="#GetCursor"/>#### 2.3.12.1 GetCursor(IDictionary I/F)
 
 **Syntax**
 
@@ -75,11 +75,11 @@ ICursor インターフェースを取得
 
 **See also**
 
-* IDictionary
-* ICursor
+* [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.12.2 Eof(ICursor I/F)
+<a name="#Eof"/>#### 2.3.12.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -110,10 +110,10 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.12.3 Item(ICursor I/F)
+<a name="#Item"/>#### 2.3.12.3 Item(ICursor I/F)
 
 **Syntax**
 
@@ -144,10 +144,10 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.12.4 MoveFirst(ICursor I/F)
+<a name="#MoveFirst"/>#### 2.3.12.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -176,10 +176,10 @@ ICursor I/F のメソッドです。<br>
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.12.5 MoveNext(ICursor I/F)
+<a name="#MoveNext"/>#### 2.3.12.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -208,4 +208,4 @@ ICursor I/F のメソッドです。<br>
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)

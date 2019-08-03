@@ -1,4 +1,4 @@
-### 2.3.31 OneTimeSpeedBooster クラス
+<a name="#OneTimeSpeedBooster クラス"/>### 2.3.31 OneTimeSpeedBooster クラス
 
 **Remarks**
 
@@ -22,7 +22,7 @@ End With
 
 **Dependent**
 
-* IUsing
+* [IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)
 
 **History**
 

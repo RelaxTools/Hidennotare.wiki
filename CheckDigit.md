@@ -1,4 +1,4 @@
-### 2.3.6 CheckDigit クラス
+<a name="#CheckDigit クラス"/>### 2.3.6 CheckDigit クラス
 
 **Remarks**
 
@@ -7,7 +7,7 @@
 
 **Dependent**
 
-* RegExp
+* [RegExp](https://github.com/RelaxTools/Hidennotare/wiki/RegExp)
 
 **History**
 

@@ -1,4 +1,4 @@
-### 2.3.46 StringHelper クラス
+<a name="#StringHelper クラス"/>### 2.3.46 StringHelper クラス
 
 **Remarks**
 
@@ -7,8 +7,8 @@
 
 **Dependent**
 
-* CharCursor
-* StringBuilder
+* [CharCursor](https://github.com/RelaxTools/Hidennotare/wiki/CharCursor)
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
 
 **History**
 

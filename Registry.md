@@ -1,4 +1,4 @@
-### 2.3.39 Registry クラス
+<a name="#Registry クラス"/>### 2.3.39 Registry クラス
 
 **Remarks**
 

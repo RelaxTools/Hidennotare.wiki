@@ -1,4 +1,4 @@
-### 2.3.41 SheetIterator クラス
+<a name="#SheetIterator クラス"/>### 2.3.41 SheetIterator クラス
 
 **Remarks**
 
@@ -6,8 +6,8 @@
 
 **Implements**
 
-* IConstructor
-* ICursor
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
 

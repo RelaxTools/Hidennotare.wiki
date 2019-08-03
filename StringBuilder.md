@@ -1,4 +1,4 @@
-### 2.3.45 StringBuilder クラス
+<a name="#StringBuilder クラス"/>### 2.3.45 StringBuilder クラス
 
 **Remarks**
 
@@ -6,7 +6,7 @@
 
 **Implements**
 
-* IConstructor
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 **Sample**
 
@@ -22,7 +22,7 @@ Debug.Print SB.ToString
 ```
 
 ---
-#### 2.3.45.1 コンストラクタ
+<a name="#コンストラクタ"/>#### 2.3.45.1 コンストラクタ
 
 **Syntax**
 
@@ -66,7 +66,7 @@ Next
 * None
 
 ---
-#### 2.3.45.2 Clear(StringBuilder)
+<a name="#Clear"/>#### 2.3.45.2 Clear(StringBuilder)
 
 **Syntax**
 
@@ -98,7 +98,7 @@ expression.Clear()
 * None
 
 ---
-#### 2.3.45.3 Append(StringBuilder)
+<a name="#Append"/>#### 2.3.45.3 Append(StringBuilder)
 
 **Syntax**
 
@@ -152,7 +152,7 @@ Debug.Print SB.ToString
 * None
 
 ---
-#### 2.3.45.4 ToString(StringBuilder)
+<a name="#ToString"/>#### 2.3.45.4 ToString(StringBuilder)
 
 **Syntax**
 
@@ -225,7 +225,7 @@ Debug.Print SB.ToString(",","[","]")
 * None
 
 ---
-#### 2.3.45.5 ToArray(StringBuilder)
+<a name="#ToArray"/>#### 2.3.45.5 ToArray(StringBuilder)
 
 **Syntax**
 
@@ -274,7 +274,7 @@ B
 * None
 
 ---
-#### 2.3.45.6 Length(StringBuilder)
+<a name="#Length"/>#### 2.3.45.6 Length(StringBuilder)
 
 **Syntax**
 
@@ -323,7 +323,7 @@ Debug.Print SB.Length
 * None
 
 ---
-#### 2.3.45.7 Replace(StringBuilder)
+<a name="#Replace"/>#### 2.3.45.7 Replace(StringBuilder)
 
 **Syntax**
 

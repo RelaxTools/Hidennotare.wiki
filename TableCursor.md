@@ -1,4 +1,4 @@
-### 2.3.47 TableCursor クラス
+<a name="#TableCursor クラス"/>### 2.3.47 TableCursor クラス
 
 **Remarks**
 
@@ -6,8 +6,8 @@
 
 **Implements**
 
-* IConstructor
-* ICursor
+* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
 
@@ -21,7 +21,7 @@ Loop
 ```
 
 ---
-#### 2.3.47.1 コンストラクタ
+<a name="#コンストラクタ"/>#### 2.3.47.1 コンストラクタ
 
 **Syntax**
 
@@ -54,7 +54,7 @@ Set return = Constructor(New TableCursor, listobject)
 * None
 
 ---
-#### 2.3.47.2 GetCursor(TableCursor)
+<a name="#GetCursor"/>#### 2.3.47.2 GetCursor(TableCursor)
 
 **Syntax**
 
@@ -85,10 +85,10 @@ ICursor インターフェースを取得
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.47.3 Eof(ICursor I/F)
+<a name="#Eof"/>#### 2.3.47.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -119,10 +119,10 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.47.4 Item(ICursor I/F)
+<a name="#Item"/>#### 2.3.47.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -153,10 +153,10 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.47.5 MoveFirst(ICursor I/F)
+<a name="#MoveFirst"/>#### 2.3.47.5 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -185,10 +185,10 @@ ICursor I/F のメソッドです。<br>
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-#### 2.3.47.6 MoveNext(ICursor I/F)
+<a name="#MoveNext"/>#### 2.3.47.6 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -217,4 +217,4 @@ ICursor I/F のメソッドです。<br>
 
 **See also**
 
-* ICursor
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)

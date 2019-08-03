@@ -1,4 +1,4 @@
-### 2.3.15 FileIO クラス
+<a name="#FileIO クラス"/>### 2.3.15 FileIO クラス
 
 **Remarks**
 
@@ -16,7 +16,7 @@ CreateObject しなくても使える FileSystemObject<br>
 |2019-01-01|Ver.1.0.0|新規作成|
 
 ---
-#### 2.3.15.1 FileExists(FileIO)
+<a name="#FileExists"/>#### 2.3.15.1 FileExists(FileIO)
 
 **Syntax**
 
@@ -48,10 +48,10 @@ flg = FileIO.FileExists(strFile)
 
 **See also**
 
-* FileIO.FolderExists
+* [FileIO.FolderExists](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FolderExists)
 
 ---
-#### 2.3.15.2 FolderExists(FileIO)
+<a name="#FolderExists"/>#### 2.3.15.2 FolderExists(FileIO)
 
 **Syntax**
 
@@ -82,10 +82,10 @@ boolean = FileIO.FolderExists(strFolder)
 
 **See also**
 
-* FileIO.FileExists
+* [FileIO.FileExists](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FileExists)
 
 ---
-#### 2.3.15.3 GetFile(FileIO)
+<a name="#GetFile"/>#### 2.3.15.3 GetFile(FileIO)
 
 **Syntax**
 
@@ -115,10 +115,10 @@ Scripting.FileSystemObject の FileObject 。
 
 **See also**
 
-* FileIO.GetFolder
+* [FileIO.GetFolder](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetFolder)
 
 ---
-#### 2.3.15.4 GetFolder(FileIO)
+<a name="#GetFolder"/>#### 2.3.15.4 GetFolder(FileIO)
 
 **Syntax**
 
@@ -148,10 +148,10 @@ Scripting.FileSystemObject の FolderObject
 
 **See also**
 
-* FileIO.GetFile
+* [FileIO.GetFile](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetFile)
 
 ---
-#### 2.3.15.5 TempFolder(FileIO)
+<a name="#TempFolder"/>#### 2.3.15.5 TempFolder(FileIO)
 
 **Syntax**
 
@@ -179,10 +179,10 @@ ret = FileIO.TempFolder()
 
 **See also**
 
-* FileIO.AppDataFolder
+* [FileIO.AppDataFolder](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#AppDataFolder)
 
 ---
-#### 2.3.15.6 AppDataFolder(FileIO)
+<a name="#AppDataFolder"/>#### 2.3.15.6 AppDataFolder(FileIO)
 
 **Syntax**
 
@@ -210,10 +210,10 @@ folder = FileIO.AppDataFolder()
 
 **See also**
 
-* FileIO.TempFolder
+* [FileIO.TempFolder](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#TempFolder)
 
 ---
-#### 2.3.15.7 FileSearch(FileIO)
+<a name="#FileSearch"/>#### 2.3.15.7 FileSearch(FileIO)
 
 **Syntax**
 
@@ -246,12 +246,12 @@ FileSearchExの方が高速で多機能です。<br>
 
 **See also**
 
-* FileIO.FileSearch
-* FileIO.FileSearchEx
-* FileIO.SearchTreeForFile
+* [FileIO.FileSearch](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FileSearch)
+* [FileIO.FileSearchEx](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FileSearchEx)
+* [FileIO.SearchTreeForFile](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SearchTreeForFile)
 
 ---
-#### 2.3.15.8 FileSearchEx(FileIO)
+<a name="#FileSearchEx"/>#### 2.3.15.8 FileSearchEx(FileIO)
 
 **Syntax**
 
@@ -287,11 +287,11 @@ VBA.DIRは3桁以上の拡張子非対応、UNC非対応のため、Winddows API
 
 **See also**
 
-* FileIO.FileSearch
-* FileIO.SearchTreeForFile
+* [FileIO.FileSearch](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FileSearch)
+* [FileIO.SearchTreeForFile](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SearchTreeForFile)
 
 ---
-#### 2.3.15.9 SearchTreeForFile(FileIO)
+<a name="#SearchTreeForFile"/>#### 2.3.15.9 SearchTreeForFile(FileIO)
 
 **Syntax**
 
@@ -323,12 +323,12 @@ ret = FileIO.SearchTreeForFile(strPath, strFile)
 
 **See also**
 
-* FileIO.FileSearch
-* FileIO.FileSearchEx
-* FileIO.SearchTreeForFile
+* [FileIO.FileSearch](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FileSearch)
+* [FileIO.FileSearchEx](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#FileSearchEx)
+* [FileIO.SearchTreeForFile](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SearchTreeForFile)
 
 ---
-#### 2.3.15.10 BuildPath(FileIO)
+<a name="#BuildPath"/>#### 2.3.15.10 BuildPath(FileIO)
 
 **Syntax**
 
@@ -363,7 +363,7 @@ ret = FileIO.BuildPath(strPath, strFile)
 * None
 
 ---
-#### 2.3.15.11 DeleteFile(FileIO)
+<a name="#DeleteFile"/>#### 2.3.15.11 DeleteFile(FileIO)
 
 **Syntax**
 
@@ -392,10 +392,10 @@ FileIO.DeleteFile(strFile)
 
 **See also**
 
-* FileIO.TruncateFile
+* [FileIO.TruncateFile](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#TruncateFile)
 
 ---
-#### 2.3.15.12 TruncateFile(FileIO)
+<a name="#TruncateFile"/>#### 2.3.15.12 TruncateFile(FileIO)
 
 **Syntax**
 
@@ -424,10 +424,10 @@ FileIO.TruncateFile(strFile)
 
 **See also**
 
-* FileIO.DeleteFile
+* [FileIO.DeleteFile](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#DeleteFile)
 
 ---
-#### 2.3.15.13 DeleteFolder(FileIO)
+<a name="#DeleteFolder"/>#### 2.3.15.13 DeleteFolder(FileIO)
 
 **Syntax**
 
@@ -456,10 +456,10 @@ FileIO.DeleteFolder(strPath)
 
 **See also**
 
-* FileIO.ClearFolder
+* [FileIO.ClearFolder](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#ClearFolder)
 
 ---
-#### 2.3.15.14 ClearFolder(FileIO)
+<a name="#ClearFolder"/>#### 2.3.15.14 ClearFolder(FileIO)
 
 **Syntax**
 
@@ -489,10 +489,10 @@ FileIO.ClearFolder(strPath)
 
 **See also**
 
-* FileIO.DeleteFolder
+* [FileIO.DeleteFolder](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#DeleteFolder)
 
 ---
-#### 2.3.15.15 CreateFolder(FileIO)
+<a name="#CreateFolder"/>#### 2.3.15.15 CreateFolder(FileIO)
 
 **Syntax**
 
@@ -524,7 +524,7 @@ FileIO.CreateFolder(strPath)
 * None
 
 ---
-#### 2.3.15.16 GetFileName(FileIO)
+<a name="#GetFileName"/>#### 2.3.15.16 GetFileName(FileIO)
 
 **Syntax**
 
@@ -555,12 +555,12 @@ ret = FileIO.GetFileName(strPath)
 
 **See also**
 
-* FileIO.GetExtensionName
-* FileIO.GetBaseName
-* FileIO.GetParentFolderName
+* [FileIO.GetExtensionName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetExtensionName)
+* [FileIO.GetBaseName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetBaseName)
+* [FileIO.GetParentFolderName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetParentFolderName)
 
 ---
-#### 2.3.15.17 GetExtensionName(FileIO)
+<a name="#GetExtensionName"/>#### 2.3.15.17 GetExtensionName(FileIO)
 
 **Syntax**
 
@@ -591,12 +591,12 @@ ret = FileIO.GetExtensionName(strPath)
 
 **See also**
 
-* FileIO.GetFileName
-* FileIO.GetBaseName
-* FileIO.GetParentFolderName
+* [FileIO.GetFileName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetFileName)
+* [FileIO.GetBaseName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetBaseName)
+* [FileIO.GetParentFolderName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetParentFolderName)
 
 ---
-#### 2.3.15.18 GetBaseName(FileIO)
+<a name="#GetBaseName"/>#### 2.3.15.18 GetBaseName(FileIO)
 
 **Syntax**
 
@@ -628,12 +628,12 @@ ret = FileIO.GetBaseName(strFile)
 
 **See also**
 
-* FileIO.GetFileName
-* FileIO.GetExtensionName
-* FileIO.GetParentFolderName
+* [FileIO.GetFileName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetFileName)
+* [FileIO.GetExtensionName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetExtensionName)
+* [FileIO.GetParentFolderName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetParentFolderName)
 
 ---
-#### 2.3.15.19 GetParentFolderName(FileIO)
+<a name="#GetParentFolderName"/>#### 2.3.15.19 GetParentFolderName(FileIO)
 
 **Syntax**
 
@@ -664,12 +664,12 @@ ret = FileIO.GetParentFolderName(strFile)
 
 **See also**
 
-* FileIO.GetFileName
-* FileIO.GetExtensionName
-* FileIO.GetBaseName
+* [FileIO.GetFileName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetFileName)
+* [FileIO.GetExtensionName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetExtensionName)
+* [FileIO.GetBaseName](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#GetBaseName)
 
 ---
-#### 2.3.15.20 SetMyDocument(FileIO)
+<a name="#SetMyDocument"/>#### 2.3.15.20 SetMyDocument(FileIO)
 
 **Syntax**
 
@@ -699,7 +699,7 @@ FileIO.SetMyDocument(strFile)
 * None
 
 ---
-#### 2.3.15.21 DriveToUNC(FileIO)
+<a name="#DriveToUNC"/>#### 2.3.15.21 DriveToUNC(FileIO)
 
 **Syntax**
 
@@ -733,7 +733,7 @@ ret = FileIO.DriveToUNC(strFile)
 * None
 
 ---
-#### 2.3.15.22 OpenFolder(FileIO)
+<a name="#OpenFolder"/>#### 2.3.15.22 OpenFolder(FileIO)
 
 **Syntax**
 
@@ -762,10 +762,10 @@ FileIO.OpenFolder(strFile)
 
 **See also**
 
-* FileIO.OpenFileOnExplorer
+* [FileIO.OpenFileOnExplorer](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#OpenFileOnExplorer)
 
 ---
-#### 2.3.15.23 OpenFileOnExplorer(FileIO)
+<a name="#OpenFileOnExplorer"/>#### 2.3.15.23 OpenFileOnExplorer(FileIO)
 
 **Syntax**
 
@@ -796,10 +796,10 @@ https://www.ka-net.org/blog/?p=9180<br>
 
 **See also**
 
-* FileIO.OpenFolder
+* [FileIO.OpenFolder](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#OpenFolder)
 
 ---
-#### 2.3.15.24 CopyFile(FileIO)
+<a name="#CopyFile"/>#### 2.3.15.24 CopyFile(FileIO)
 
 **Syntax**
 
@@ -833,7 +833,7 @@ FileIO.CopyFile(source, destination, [keepTimestamp = False])
 * None
 
 ---
-#### 2.3.15.25 SetCreationTime(FileIO)
+<a name="#SetCreationTime"/>#### 2.3.15.25 SetCreationTime(FileIO)
 
 **Syntax**
 
@@ -862,11 +862,11 @@ FileIO.SetCreationTime(stFilePath, dtCreateTime)
 
 **See also**
 
-* FileIO.SetLastWriteTime
-* FileIO.SetLastAccessTime
+* [FileIO.SetLastWriteTime](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SetLastWriteTime)
+* [FileIO.SetLastAccessTime](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SetLastAccessTime)
 
 ---
-#### 2.3.15.26 SetLastWriteTime(FileIO)
+<a name="#SetLastWriteTime"/>#### 2.3.15.26 SetLastWriteTime(FileIO)
 
 **Syntax**
 
@@ -895,11 +895,11 @@ FileIO.SetLastWriteTime(stFilePath, dtCreateTime)
 
 **See also**
 
-* FileIO.SetCreationTime
-* FileIO.SetLastAccessTime
+* [FileIO.SetCreationTime](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SetCreationTime)
+* [FileIO.SetLastAccessTime](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SetLastAccessTime)
 
 ---
-#### 2.3.15.27 SetLastAccessTime(FileIO)
+<a name="#SetLastAccessTime"/>#### 2.3.15.27 SetLastAccessTime(FileIO)
 
 **Syntax**
 
@@ -928,11 +928,11 @@ FileIO.SetLastAccessTime(stFilePath, dtCreateTime)
 
 **See also**
 
-* FileIO.SetCreationTime
-* FileIO.SetLastWriteTime
+* [FileIO.SetCreationTime](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SetCreationTime)
+* [FileIO.SetLastWriteTime](https://github.com/RelaxTools/Hidennotare/wiki/FileIO#SetLastWriteTime)
 
 ---
-#### 2.3.15.28 CreateFolderImage(FileIO)
+<a name="#CreateFolderImage"/>#### 2.3.15.28 CreateFolderImage(FileIO)
 
 **Syntax**
 
