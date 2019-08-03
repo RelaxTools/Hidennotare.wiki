@@ -72,8 +72,8 @@ IW.Flash
 * None
 
 ---
-<a name="テキストの追加"></a>
-#### 2.3.50.2 テキストの追加
+<a name="Append"></a>
+#### 2.3.50.2 Append(IWriter I/F)
 
 **Syntax**
 
@@ -107,8 +107,8 @@ expression.Append(Args)
 * [TextWriter.Flush](https://github.com/RelaxTools/Hidennotare/wiki/TextWriter#Flush)
 
 ---
-<a name="強制保存"></a>
-#### 2.3.50.3 強制保存
+<a name="Flush"></a>
+#### 2.3.50.3 Flush(IWriter I/F)
 
 **Syntax**
 
