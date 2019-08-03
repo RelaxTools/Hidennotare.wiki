@@ -1,4 +1,4 @@
-<a name="#IIterator インターフェイス"/>### 2.2.6 IIterator インターフェイス
+<a name="#IIterator インターフェイス"></>### 2.2.6 IIterator インターフェイス
 
 **Remarks**
 

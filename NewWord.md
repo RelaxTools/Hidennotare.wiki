@@ -1,4 +1,4 @@
-<a name="#Word クラス"/>### 2.3.30 Word クラス
+<a name="#Word クラス"></>### 2.3.30 Word クラス
 
 **Remarks**
 

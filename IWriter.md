@@ -1,4 +1,4 @@
-<a name="#IWriter インターフェイス"/>### 2.2.11 IWriter インターフェイス
+<a name="#IWriter インターフェイス"></>### 2.2.11 IWriter インターフェイス
 
 **Remarks**
 

@@ -1,4 +1,4 @@
-<a name="#Logger クラス"/>### 2.3.19 Logger クラス
+<a name="#Logger クラス"></>### 2.3.19 Logger クラス
 
 **Remarks**
 

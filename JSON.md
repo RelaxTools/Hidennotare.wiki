@@ -1,4 +1,4 @@
-<a name="#JSON クラス"/>### 2.3.17 JSON クラス
+<a name="#JSON クラス"></>### 2.3.17 JSON クラス
 
 **Remarks**
 
@@ -23,7 +23,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 * [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 ---
-<a name="#ParseJSON"/>#### 2.3.17.1 ParseJSON(JSON)
+<a name="#ParseJSON"></>#### 2.3.17.1 ParseJSON(JSON)
 
 **Syntax**
 

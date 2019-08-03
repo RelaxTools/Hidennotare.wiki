@@ -1,4 +1,4 @@
-<a name="#RegExp クラス"/>### 2.3.38 RegExp クラス
+<a name="#RegExp クラス"></>### 2.3.38 RegExp クラス
 
 **Remarks**
 
@@ -17,7 +17,7 @@ VBScript.RegExpをラップしたクラスです。<br>
 |2018-12-16|Ver.1.0.0|新規作成|
 
 ---
-<a name="#Test"/>#### 2.3.38.1 Test(RegExp)
+<a name="#Test"></>#### 2.3.38.1 Test(RegExp)
 
 **Syntax**
 
@@ -60,7 +60,7 @@ End If
 * [StdSch.Test](https://github.com/RelaxTools/Hidennotare/wiki/StdSch#Test)
 
 ---
-<a name="#Replace"/>#### 2.3.38.2 Replace(RegExp)
+<a name="#Replace"></>#### 2.3.38.2 Replace(RegExp)
 
 **Syntax**
 
@@ -95,7 +95,7 @@ ret = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
 * [StdSch.Replace](https://github.com/RelaxTools/Hidennotare/wiki/StdSch#Replace)
 
 ---
-<a name="#Execute"/>#### 2.3.38.3 Execute(RegExp)
+<a name="#Execute"></>#### 2.3.38.3 Execute(RegExp)
 
 **Syntax**
 
@@ -142,7 +142,7 @@ Next
 * [StdSch.Execute](https://github.com/RelaxTools/Hidennotare/wiki/StdSch#Execute)
 
 ---
-<a name="#Check"/>#### 2.3.38.4 Check(RegExp)
+<a name="#Check"></>#### 2.3.38.4 Check(RegExp)
 
 **Syntax**
 
@@ -175,7 +175,7 @@ flg = RegExp.Check(strExp)
 * [StdSch.Check](https://github.com/RelaxTools/Hidennotare/wiki/StdSch#Check)
 
 ---
-<a name="#ReplaceShape"/>#### 2.3.38.5 ReplaceShape(RegExp)
+<a name="#ReplaceShape"></>#### 2.3.38.5 ReplaceShape(RegExp)
 
 **Syntax**
 
@@ -209,7 +209,7 @@ ShapeのReplace(書式維持Ver)<br>
 * [StdSch.ReplaceShape](https://github.com/RelaxTools/Hidennotare/wiki/StdSch#ReplaceShape)
 
 ---
-<a name="#ReplaceRange"/>#### 2.3.38.6 ReplaceRange(RegExp)
+<a name="#ReplaceRange"></>#### 2.3.38.6 ReplaceRange(RegExp)
 
 **Syntax**
 
