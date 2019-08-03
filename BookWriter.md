@@ -1,4 +1,5 @@
-<a name="BookWriter クラス"></a>### 2.3.3 BookWriter クラス
+<a name="BookWriter クラス"></a>
+### 2.3.3 BookWriter クラス
 
 **Remarks**
 

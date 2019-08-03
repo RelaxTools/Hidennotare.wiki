@@ -1,4 +1,5 @@
-<a name="NewExcel クラス"></a>### 2.3.28 NewExcel クラス
+<a name="NewExcel クラス"></a>
+### 2.3.28 NewExcel クラス
 
 **Remarks**
 

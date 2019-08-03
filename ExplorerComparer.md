@@ -1,4 +1,5 @@
-<a name="ExplorerComparer クラス"></a>### 2.3.14 ExplorerComparer クラス
+<a name="ExplorerComparer クラス"></a>
+### 2.3.14 ExplorerComparer クラス
 
 **Remarks**
 

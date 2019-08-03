@@ -1,4 +1,5 @@
-<a name="MRecord クラス"></a>### 2.3.24 MRecord クラス
+<a name="MRecord クラス"></a>
+### 2.3.24 MRecord クラス
 
 **Remarks**
 

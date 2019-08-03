@@ -1,4 +1,5 @@
-<a name="Stack クラス"></a>### 2.3.43 Stack クラス
+<a name="Stack クラス"></a>
+### 2.3.43 Stack クラス
 
 **Remarks**
 

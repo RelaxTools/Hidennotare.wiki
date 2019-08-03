@@ -1,4 +1,5 @@
-<a name="CharCursor クラス"></a>### 2.3.5 CharCursor クラス
+<a name="CharCursor クラス"></a>
+### 2.3.5 CharCursor クラス
 
 **Remarks**
 
@@ -36,7 +37,8 @@ Loop
 ```
 
 ---
-<a name="コンストラクタ"></a>#### 2.3.5.1 コンストラクタ
+<a name="コンストラクタ"></a>
+#### 2.3.5.1 コンストラクタ
 
 **Syntax**
 
@@ -69,7 +71,8 @@ Set ret = Constructor(New CharCursor, str)
 * None
 
 ---
-<a name="GetCursor"></a>#### 2.3.5.2 GetCursor(CharCursor)
+<a name="GetCursor"></a>
+#### 2.3.5.2 GetCursor(CharCursor)
 
 **Syntax**
 
@@ -103,7 +106,8 @@ ICursor インターフェースを取得
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="Eof"></a>#### 2.3.5.3 Eof(ICursor I/F)
+<a name="Eof"></a>
+#### 2.3.5.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -137,7 +141,8 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="MoveFirst"></a>#### 2.3.5.4 MoveFirst(ICursor I/F)
+<a name="MoveFirst"></a>
+#### 2.3.5.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -169,7 +174,8 @@ ICursor I/F のメソッドです。<br>
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="MoveNext"></a>#### 2.3.5.5 MoveNext(ICursor I/F)
+<a name="MoveNext"></a>
+#### 2.3.5.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -201,7 +207,8 @@ ICursor I/F のメソッドです。<br>
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="Item"></a>#### 2.3.5.6 Item(ICursor I/F)
+<a name="Item"></a>
+#### 2.3.5.6 Item(ICursor I/F)
 
 **Syntax**
 

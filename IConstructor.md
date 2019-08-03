@@ -1,4 +1,5 @@
-<a name="IConstructor インターフェイス"></a>### 2.2.3 IConstructor インターフェイス
+<a name="IConstructor インターフェイス"></a>
+### 2.2.3 IConstructor インターフェイス
 
 **Remarks**
 

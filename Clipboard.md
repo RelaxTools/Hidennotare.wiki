@@ -1,4 +1,5 @@
-<a name="Clipboard クラス"></a>### 2.3.7 Clipboard クラス
+<a name="Clipboard クラス"></a>
+### 2.3.7 Clipboard クラス
 
 **Remarks**
 
@@ -18,7 +19,8 @@ Clipboard に関するクラス<br>
 |2018-12-19|Ver.1.0.2|GetClipText CF_UNICODETEXT に変更<br>SetClipText CF_UNICODETEXT に変更<br>GetFileNameFromCliをUnicode対応<br>SetCopyClipTextをUnicode対応|
 
 ---
-<a name="getObjectLink"></a>#### 2.3.7.1 getObjectLink(Clipboard)
+<a name="getObjectLink"></a>
+#### 2.3.7.1 getObjectLink(Clipboard)
 
 **Syntax**
 
@@ -50,7 +52,8 @@ Excelでコピーした時のハイライトの範囲を取得できる。<br>
 * None
 
 ---
-<a name="ClearClipboard"></a>#### 2.3.7.2 ClearClipboard(Clipboard)
+<a name="ClearClipboard"></a>
+#### 2.3.7.2 ClearClipboard(Clipboard)
 
 **Syntax**
 
@@ -80,7 +83,8 @@ String = Clipboard.ClearClipboard()
 * None
 
 ---
-<a name="CreatePictureFromClipboard"></a>#### 2.3.7.3 CreatePictureFromClipboard(Clipboard)
+<a name="CreatePictureFromClipboard"></a>
+#### 2.3.7.3 CreatePictureFromClipboard(Clipboard)
 
 **Syntax**
 
@@ -114,7 +118,8 @@ Picture オブジェクト生成<br>
 * None
 
 ---
-<a name="GetCopyClipText"></a>#### 2.3.7.4 GetCopyClipText(Clipboard)
+<a name="GetCopyClipText"></a>
+#### 2.3.7.4 GetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -154,7 +159,8 @@ v = Split(strBuf, vbCrLf)
 * None
 
 ---
-<a name="SetClipText"></a>#### 2.3.7.5 SetClipText(Clipboard)
+<a name="SetClipText"></a>
+#### 2.3.7.5 SetClipText(Clipboard)
 
 **Syntax**
 
@@ -186,7 +192,8 @@ Clipboard.SetClipText strData
 * None
 
 ---
-<a name="GetClipText"></a>#### 2.3.7.6 GetClipText(Clipboard)
+<a name="GetClipText"></a>
+#### 2.3.7.6 GetClipText(Clipboard)
 
 **Syntax**
 
@@ -219,7 +226,8 @@ ret = Clipboard.GetClipText()
 * None
 
 ---
-<a name="SetCopyClipText"></a>#### 2.3.7.7 SetCopyClipText(Clipboard)
+<a name="SetCopyClipText"></a>
+#### 2.3.7.7 SetCopyClipText(Clipboard)
 
 **Syntax**
 

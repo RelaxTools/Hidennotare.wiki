@@ -1,4 +1,5 @@
-<a name="OrderedDictionary クラス"></a>### 2.3.32 OrderedDictionary クラス
+<a name="OrderedDictionary クラス"></a>
+### 2.3.32 OrderedDictionary クラス
 
 **Remarks**
 
