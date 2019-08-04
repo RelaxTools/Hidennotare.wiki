@@ -98,12 +98,14 @@ Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなか�
 **Syntax**
 
 ```
-set ret = obj.ReadAll
+set ret = expression.ReadAll
 ```
 
 **Parameters**
 
-* None
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|CsvReader|CsvReaderのインスタンスを指定|
 
 **Return Value**
 
@@ -131,13 +133,14 @@ set ret = obj.ReadAll
 **Syntax**
 
 ```
-Paste(TopLeft, Fields , [Header = None])
+expression.Paste(TopLeft, Fields , [Header = None])
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
+|expression|必須|CsvReader|CsvReaderのインスタンスを指定|
 |TopLeft|必須|Range|基準となる左上のセルを指定|
 |Fields|必須|IDictionary|フィールド名を設定したIDictionary I/F に対応したクラスを指定|
 |Header|省略可|CsvReaderHeaderConstants|AddHedder:ヘッダを追加/UseFirstRow:1行目をヘッダにする/None:ヘッダ無し<br>デフォルトNone|
