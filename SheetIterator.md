@@ -1,5 +1,5 @@
 <a name="SheetIterator クラス"></a>
-### 2.3.41 SheetIterator クラス
+### 2.3.40 SheetIterator クラス
 
 **Remarks**
 

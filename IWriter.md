@@ -8,7 +8,8 @@
 **Definition**
 
 ```
-Sub Append(ByVal Args As Variant)
+Sub WriteData(ByVal Args As Variant)
+Sub WriteLine(ByVal Args As Variant)
 Sub Flush()
 ```
 

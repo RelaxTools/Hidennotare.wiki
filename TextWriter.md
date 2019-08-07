@@ -1,5 +1,5 @@
 <a name="TextWriter クラス"></a>
-### 2.3.50 TextWriter クラス
+### 2.3.49 TextWriter クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ Textファイル書込みクラス<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.50.1 コンストラクタ
+#### 2.3.49.1 コンストラクタ
 
 **Syntax**
 
@@ -72,13 +72,13 @@ IW.Flash
 * None
 
 ---
-<a name="Append"></a>
-#### 2.3.50.2 Append(IWriter I/F)
+<a name="WriteData"></a>
+#### 2.3.49.2 WriteData(IWriter I/F)
 
 **Syntax**
 
 ```
-expression.Append(Args)
+expression.WriteData(Args)
 ```
 
 **Parameters**
@@ -94,7 +94,7 @@ expression.Append(Args)
 
 **Remarks**
 
-テキストの追加<br>
+テキストの書込み（改行なし）<br>
 指定データをテキストとして出力します。<br>
 明示的に保存する際にはFlushメソッドを呼び出すかインスタンスを終了(Set xxx = Nothing)する必要があります。<br>
 
@@ -107,8 +107,43 @@ expression.Append(Args)
 * [TextWriter.Flush](https://github.com/RelaxTools/Hidennotare/wiki/TextWriter#Flush)
 
 ---
+<a name="WriteLine"></a>
+#### 2.3.49.3 WriteLine(IWriter I/F)
+
+**Syntax**
+
+```
+expression.WriteLine(Args)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|TextWriter|TextWriterオブジェクトを指定します。|
+|Args|必須|Variant|テキストを指定|
+
+**Return Value**
+
+* None
+
+**Remarks**
+
+テキストの書込み（改行あり）<br>
+指定データをテキストとして出力します（改行あり）。<br>
+明示的に保存する際にはFlushメソッドを呼び出すかインスタンスを終了(Set xxx = Nothing)する必要があります。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* [TextWriter.Flush](https://github.com/RelaxTools/Hidennotare/wiki/TextWriter#Flush)
+
+---
 <a name="Flush"></a>
-#### 2.3.50.3 Flush(IWriter I/F)
+#### 2.3.49.4 Flush(IWriter I/F)
 
 **Syntax**
 
@@ -132,6 +167,38 @@ expression.Flush(Args)
 今までAppendで出力されたデータを強制的に保存します。<br>
 インスタンスをモジュールレベルにするなど、長い間Appendしなしなかった場合に確実に保存される保証がありません。<br>
 長い間Openしたままにする場合には、定期的にFlushしてください。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+<a name="GetIWriter"></a>
+#### 2.3.49.5 GetIWriter(TextWriter)
+
+**Syntax**
+
+```
+Set i/f = obj.GetIWriter()
+```
+
+**Parameters**
+
+* None
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|i/f|IWriter|IWriter インターフェース(TextWriter)を返却|
+
+**Remarks**
+
+IWriterインターフェース返却メソッド<br>
 
 **Example**
 

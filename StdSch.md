@@ -1,5 +1,5 @@
 <a name="StdSch クラス"></a>
-### 2.3.44 StdSch クラス
+### 2.3.43 StdSch クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@
 
 ---
 <a name="Test"></a>
-#### 2.3.44.1 Test(StdSch)
+#### 2.3.43.1 Test(StdSch)
 
 **Syntax**
 
@@ -61,7 +61,7 @@ flg = StdSch.Test(strText,
 
 ---
 <a name="Replace"></a>
-#### 2.3.44.2 Replace(StdSch)
+#### 2.3.43.2 Replace(StdSch)
 
 **Syntax**
 
@@ -104,7 +104,7 @@ ret = StdSch.Replace(strText,
 
 ---
 <a name="Execute"></a>
-#### 2.3.44.3 Execute(StdSch)
+#### 2.3.43.3 Execute(StdSch)
 
 **Syntax**
 
@@ -148,7 +148,7 @@ Collectionを返します。
 
 ---
 <a name="Check"></a>
-#### 2.3.44.4 Check(StdSch)
+#### 2.3.43.4 Check(StdSch)
 
 **Syntax**
 
@@ -182,7 +182,7 @@ flg = StdSch.Check(strExp)
 
 ---
 <a name="ReplaceShape"></a>
-#### 2.3.44.5 ReplaceShape(StdSch)
+#### 2.3.43.5 ReplaceShape(StdSch)
 
 **Syntax**
 
@@ -225,7 +225,7 @@ ShapeのReplace(書式維持Ver)<br>
 
 ---
 <a name="ReplaceRange"></a>
-#### 2.3.44.6 ReplaceRange(StdSch)
+#### 2.3.43.6 ReplaceRange(StdSch)
 
 **Syntax**
 

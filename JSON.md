@@ -1,5 +1,5 @@
 <a name="JSON クラス"></a>
-### 2.3.17 JSON クラス
+### 2.3.16 JSON クラス
 
 **Remarks**
 
@@ -25,7 +25,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 
 ---
 <a name="ParseJSON"></a>
-#### 2.3.17.1 ParseJSON(JSON)
+#### 2.3.16.1 ParseJSON(JSON)
 
 **Syntax**
 

@@ -1,5 +1,5 @@
 <a name="StringHelper クラス"></a>
-### 2.3.46 StringHelper クラス
+### 2.3.45 StringHelper クラス
 
 **Remarks**
 

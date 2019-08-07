@@ -1,5 +1,5 @@
 <a name="CharCursor クラス"></a>
-### 2.3.5 CharCursor クラス
+### 2.3.4 CharCursor クラス
 
 **Remarks**
 
@@ -38,7 +38,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.5.1 コンストラクタ
+#### 2.3.4.1 コンストラクタ
 
 **Syntax**
 
@@ -72,7 +72,7 @@ Set ret = Constructor(New CharCursor, str)
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.5.2 GetCursor(CharCursor)
+#### 2.3.4.2 GetCursor(CharCursor)
 
 **Syntax**
 
@@ -107,7 +107,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.5.3 Eof(ICursor I/F)
+#### 2.3.4.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -142,7 +142,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.5.4 MoveFirst(ICursor I/F)
+#### 2.3.4.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -175,7 +175,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.5.5 MoveNext(ICursor I/F)
+#### 2.3.4.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -208,7 +208,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="Item"></a>
-#### 2.3.5.6 Item(ICursor I/F)
+#### 2.3.4.6 Item(ICursor I/F)
 
 **Syntax**
 

@@ -1,5 +1,5 @@
 <a name="Dictionary クラス"></a>
-### 2.3.12 Dictionary クラス
+### 2.3.11 Dictionary クラス
 
 **Remarks**
 
@@ -46,7 +46,7 @@ dic.Add Key, Value
 
 ---
 <a name="GetIDictionary"></a>
-#### 2.3.12.1 GetIDictionary(Dictionary)
+#### 2.3.11.1 GetIDictionary(Dictionary)
 
 **Syntax**
 
@@ -78,7 +78,7 @@ IDictionary I/F を取得する。
 
 ---
 <a name="ParseFromListbox"></a>
-#### 2.3.12.2 ParseFromListbox(Dictionary)
+#### 2.3.11.2 ParseFromListbox(Dictionary)
 
 **Syntax**
 
@@ -128,7 +128,7 @@ Tagにレコードを生成するためのフィールド名リスト（カン�
 
 ---
 <a name="CopyToListbox"></a>
-#### 2.3.12.3 CopyToListbox(Dictionary)
+#### 2.3.11.3 CopyToListbox(Dictionary)
 
 **Syntax**
 
@@ -172,7 +172,7 @@ ListBox/ComboBoxのTagにDictionaryのレコードを対応づけるフィール
 
 ---
 <a name="ParseFromListObject"></a>
-#### 2.3.12.4 ParseFromListObject(Dictionary)
+#### 2.3.11.4 ParseFromListObject(Dictionary)
 
 **Syntax**
 
@@ -241,7 +241,7 @@ End Sub
 
 ---
 <a name="CopyToListObject"></a>
-#### 2.3.12.5 CopyToListObject(Dictionary)
+#### 2.3.11.5 CopyToListObject(Dictionary)
 
 **Syntax**
 
@@ -305,7 +305,7 @@ End Sub
 
 ---
 <a name="Add"></a>
-#### 2.3.12.6 Add(IDictionary I/F)
+#### 2.3.11.6 Add(IDictionary I/F)
 
 **Syntax**
 
@@ -340,7 +340,7 @@ Dictionary に項目を追加する。
 
 ---
 <a name="ContainsKey"></a>
-#### 2.3.12.7 ContainsKey(IDictionary I/F)
+#### 2.3.11.7 ContainsKey(IDictionary I/F)
 
 **Syntax**
 
@@ -376,7 +376,7 @@ Dictionary のキーの存在チェック
 
 ---
 <a name="Keys"></a>
-#### 2.3.12.8 Keys(IDictionary I/F)
+#### 2.3.11.8 Keys(IDictionary I/F)
 
 **Syntax**
 
@@ -411,7 +411,7 @@ Dictionary のキー情報を返却
 
 ---
 <a name="Count"></a>
-#### 2.3.12.9 Count(IDictionary I/F)
+#### 2.3.11.9 Count(IDictionary I/F)
 
 **Syntax**
 
@@ -446,7 +446,7 @@ Dictionary 要素数を返却
 
 ---
 <a name="Item"></a>
-#### 2.3.12.10 Item(IDictionary I/F)
+#### 2.3.11.10 Item(IDictionary I/F)
 
 **Syntax**
 
@@ -482,7 +482,7 @@ Dictionary の指定位置の項目を取得
 
 ---
 <a name="Item"></a>
-#### 2.3.12.11 Item(IDictionary I/F)
+#### 2.3.11.11 Item(IDictionary I/F)
 
 **Syntax**
 
@@ -518,7 +518,7 @@ Dictionary の指定キーの項目を設定
 
 ---
 <a name="Item"></a>
-#### 2.3.12.12 Item(IDictionary I/F)
+#### 2.3.11.12 Item(IDictionary I/F)
 
 **Syntax**
 
@@ -554,7 +554,7 @@ Dictionary の指定キーの項目を設定
 
 ---
 <a name="Remove"></a>
-#### 2.3.12.13 Remove(IDictionary I/F)
+#### 2.3.11.13 Remove(IDictionary I/F)
 
 **Syntax**
 
@@ -588,7 +588,7 @@ Dictionary の指定位置の項目を削除
 
 ---
 <a name="Clear"></a>
-#### 2.3.12.14 Clear(IDictionary I/F)
+#### 2.3.11.14 Clear(IDictionary I/F)
 
 **Syntax**
 
@@ -621,7 +621,7 @@ Dictionary の項目を全削除
 
 ---
 <a name="ToString"></a>
-#### 2.3.12.15 ToString(IDictionary I/F)
+#### 2.3.11.15 ToString(IDictionary I/F)
 
 **Syntax**
 
@@ -656,7 +656,7 @@ Dictionary をJSONに変換
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.12.16 GetCursor(IDictionary I/F)
+#### 2.3.11.16 GetCursor(IDictionary I/F)
 
 **Syntax**
 
@@ -692,7 +692,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.12.17 Eof(ICursor I/F)
+#### 2.3.11.17 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -727,7 +727,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.12.18 Item(ICursor I/F)
+#### 2.3.11.18 Item(ICursor I/F)
 
 **Syntax**
 
@@ -762,7 +762,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.12.19 MoveFirst(ICursor I/F)
+#### 2.3.11.19 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -795,7 +795,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.12.20 MoveNext(ICursor I/F)
+#### 2.3.11.20 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -828,7 +828,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="NewInstance"></a>
-#### 2.3.12.21 NewInstance(INewInstance I/F)
+#### 2.3.11.21 NewInstance(INewInstance I/F)
 
 **Syntax**
 
@@ -864,7 +864,7 @@ INewInstance I/F のメソッドです。<br>
 
 ---
 <a name="SetProperty"></a>
-#### 2.3.12.22 SetProperty(ICompatibleProperty I/F)
+#### 2.3.11.22 SetProperty(ICompatibleProperty I/F)
 
 **Syntax**
 
@@ -902,7 +902,7 @@ SetProperty I/F のメソッドです。<br>
 
 ---
 <a name="GetProperty"></a>
-#### 2.3.12.23 GetProperty(ICompatibleProperty I/F)
+#### 2.3.11.23 GetProperty(ICompatibleProperty I/F)
 
 **Syntax**
 

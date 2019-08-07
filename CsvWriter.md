@@ -1,5 +1,5 @@
 <a name="CsvWriter クラス"></a>
-### 2.3.10 CsvWriter クラス
+### 2.3.9 CsvWriter クラス
 
 **Remarks**
 
@@ -22,7 +22,7 @@ http://www.kasai.fm/wiki/rfc4180jp
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.10.1 コンストラクタ
+#### 2.3.9.1 コンストラクタ
 
 **Syntax**
 
@@ -78,13 +78,13 @@ IW.Flash
 * None
 
 ---
-<a name="行追加"></a>
-#### 2.3.10.2 行追加
+<a name="WriteLine"></a>
+#### 2.3.9.2 WriteLine
 
 **Syntax**
 
 ```
-expression.Append(Args)
+expression.WriteLine(Args)
 ```
 
 **Parameters**
@@ -113,8 +113,8 @@ expression.Append(Args)
 * [CsvWriter.Flush](https://github.com/RelaxTools/Hidennotare/wiki/CsvWriter#Flush)
 
 ---
-<a name="強制保存"></a>
-#### 2.3.10.3 強制保存
+<a name="Flush"></a>
+#### 2.3.9.3 Flush
 
 **Syntax**
 
@@ -138,6 +138,38 @@ expression.Flush(Args)
 今までAppendで出力されたデータを強制的に保存します。<br>
 インスタンスをモジュールレベルにするなど、長い間Appendしなしなかった場合に確実に保存される保証がありません。<br>
 長い間Openしたままにする場合には、定期的にFlushしてください。<br>
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---
+<a name="GetIWriter"></a>
+#### 2.3.9.4 GetIWriter(CsvWriter)
+
+**Syntax**
+
+```
+Set i/f = obj.GetIWriter()
+```
+
+**Parameters**
+
+* None
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|i/f|IWriter|IWriter インターフェース(CsvWriter)を返却|
+
+**Remarks**
+
+IWriterインターフェース返却メソッド<br>
 
 **Example**
 

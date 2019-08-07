@@ -1,5 +1,5 @@
 <a name="MatchBean クラス"></a>
-### 2.3.26 MatchBean クラス
+### 2.3.25 MatchBean クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ RegExpクラスとStdSchクラスのExecuteメソッドの戻り値を保持し�
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.26.1 コンストラクタ
+#### 2.3.25.1 コンストラクタ
 
 **Syntax**
 

@@ -1,5 +1,5 @@
 <a name="Clipboard クラス"></a>
-### 2.3.7 Clipboard クラス
+### 2.3.6 Clipboard クラス
 
 **Remarks**
 
@@ -20,7 +20,7 @@ Clipboard に関するクラス<br>
 
 ---
 <a name="getObjectLink"></a>
-#### 2.3.7.1 getObjectLink(Clipboard)
+#### 2.3.6.1 getObjectLink(Clipboard)
 
 **Syntax**
 
@@ -53,7 +53,7 @@ Excelでコピーした時のハイライトの範囲を取得できる。<br>
 
 ---
 <a name="ClearClipboard"></a>
-#### 2.3.7.2 ClearClipboard(Clipboard)
+#### 2.3.6.2 ClearClipboard(Clipboard)
 
 **Syntax**
 
@@ -84,7 +84,7 @@ String = Clipboard.ClearClipboard()
 
 ---
 <a name="CreatePictureFromClipboard"></a>
-#### 2.3.7.3 CreatePictureFromClipboard(Clipboard)
+#### 2.3.6.3 CreatePictureFromClipboard(Clipboard)
 
 **Syntax**
 
@@ -119,7 +119,7 @@ Picture オブジェクト生成<br>
 
 ---
 <a name="GetCopyClipText"></a>
-#### 2.3.7.4 GetCopyClipText(Clipboard)
+#### 2.3.6.4 GetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -160,7 +160,7 @@ v = Split(strBuf, vbCrLf)
 
 ---
 <a name="SetClipText"></a>
-#### 2.3.7.5 SetClipText(Clipboard)
+#### 2.3.6.5 SetClipText(Clipboard)
 
 **Syntax**
 
@@ -193,7 +193,7 @@ Clipboard.SetClipText strData
 
 ---
 <a name="GetClipText"></a>
-#### 2.3.7.6 GetClipText(Clipboard)
+#### 2.3.6.6 GetClipText(Clipboard)
 
 **Syntax**
 
@@ -227,7 +227,7 @@ ret = Clipboard.GetClipText()
 
 ---
 <a name="SetCopyClipText"></a>
-#### 2.3.7.7 SetCopyClipText(Clipboard)
+#### 2.3.6.7 SetCopyClipText(Clipboard)
 
 **Syntax**
 

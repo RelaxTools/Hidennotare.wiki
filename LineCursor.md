@@ -1,5 +1,5 @@
 <a name="LineCursor クラス"></a>
-### 2.3.18 LineCursor クラス
+### 2.3.17 LineCursor クラス
 
 **Remarks**
 
@@ -37,7 +37,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.18.1 コンストラクタ
+#### 2.3.17.1 コンストラクタ
 
 **Syntax**
 
@@ -71,7 +71,7 @@ Set Return = Constructor(New LineCursor, Array)
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.18.2 GetCursor(LineCursor)
+#### 2.3.17.2 GetCursor(LineCursor)
 
 **Syntax**
 
@@ -105,7 +105,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.18.3 Eof(ICursor I/F)
+#### 2.3.17.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -140,7 +140,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.18.4 Item(ICursor I/F)
+#### 2.3.17.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -175,7 +175,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.18.5 MoveNext(ICursor I/F)
+#### 2.3.17.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -208,7 +208,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.18.6 MoveFirst(ICursor I/F)
+#### 2.3.17.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 
