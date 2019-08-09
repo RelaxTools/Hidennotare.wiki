@@ -1,5 +1,5 @@
 <a name="Math クラス"></a>
-### 2.3.26 Math クラス
+### 2.3.27 Math クラス
 
 **Remarks**
 

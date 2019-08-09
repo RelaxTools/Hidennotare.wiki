@@ -4,7 +4,8 @@
 **Remarks**
 
 - このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。
-- Collection をベースに実装しているが、添字は0からなので注意
+- Collectionと異なり、添え字は0から始まるので注意。
+- 行の途中の追加、削除のパフォーマンスが悪いです。添え字によるランダムアクセスに強いです。
 - 通常使用するメソッドはほとんど IList インターフェイス側にあるので IList の変数に代入して使うことになります。
 
 **Collection と ArrayList との比較**
@@ -492,30 +493,30 @@ ListobjectにArrayListのレコードを対応づける列名が必須。<br>
 * [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
 
 ---
-<a name="GetIList"></a>
-#### 2.3.1.11 GetIList(ArrayList)
+<a name="Add"></a>
+#### 2.3.1.11 Add(IList I/F)
 
 **Syntax**
 
 ```
- Set obj = ArrayList.GetIList()
+expression.Add(var)
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|object|必須|Object|IList I/F に対応するクラス|
+|expression|必須|IList|IList I/F のインスタンス|
+|var|必須|Variant|追加する変数を指定します。|
 
 **Return Value**
 
-|Name|Data type|Description|
----|---|---
-|obj|IList|現在のインスタンス(IList I/F)|
+* None
 
 **Remarks**
 
-IList I/F を取得する。
+IList I/F のメソッドです。<br>
+ArrayList に項目を追加する。
 
 **Example**
 
@@ -559,77 +560,8 @@ ArrayListの全項目をクリアします。
 * [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
 
 ---
-<a name="Add"></a>
-#### 2.3.1.13 Add(IList I/F)
-
-**Syntax**
-
-```
-expression.Add(var)
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|IList|IList I/F のインスタンス|
-|var|必須|Variant|追加する変数を指定します。|
-
-**Return Value**
-
-* None
-
-**Remarks**
-
-IList I/F のメソッドです。<br>
-ArrayList に項目を追加する。
-
-**Example**
-
-* None
-
-**See also**
-
-* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
-
----
-<a name="Insert"></a>
-#### 2.3.1.14 Insert(IList I/F)
-
-**Syntax**
-
-```
-expression.Insert(index, var)
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|IList|IList I/F のインスタンス|
-|index|必須|long|追加する位置を指定します。|
-|var|必須|Variant|追加する変数を指定します。|
-
-**Return Value**
-
-* None
-
-**Remarks**
-
-IList I/F のメソッドです。<br>
-ArrayList の指定位置に項目を追加する。
-
-**Example**
-
-* None
-
-**See also**
-
-* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
-
----
 <a name="Count"></a>
-#### 2.3.1.15 Count(IList I/F)
+#### 2.3.1.13 Count(IList I/F)
 
 **Syntax**
 
@@ -653,6 +585,77 @@ var = expression.Count
 
 IList I/F のプロパティです。<br>
 ArrayList 要素数を返却
+
+**Example**
+
+* None
+
+**See also**
+
+* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
+
+---
+<a name="GetCursor"></a>
+#### 2.3.1.14 GetCursor(IList I/F)
+
+**Syntax**
+
+```
+Set var = expression.GetCursor()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|IList|IList I/F を指定します。|
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|var|ICursor|ICursor I/F を返却|
+
+**Remarks**
+
+IList I/F のメソッドです。<br>
+ICursor インターフェースを取得
+
+**Example**
+
+* None
+
+**See also**
+
+* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+
+---
+<a name="Insert"></a>
+#### 2.3.1.15 Insert(IList I/F)
+
+**Syntax**
+
+```
+expression.Insert(index, var)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|IList|IList I/F のインスタンス|
+|index|必須|long|追加する位置を指定します。|
+|var|必須|Variant|追加する変数を指定します。|
+
+**Return Value**
+
+* None
+
+**Remarks**
+
+IList I/F のメソッドです。<br>
+ArrayList の指定位置に項目を追加する。
 
 **Example**
 
@@ -872,44 +875,8 @@ ArrayList をJSONに変換
 * [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
 
 ---
-<a name="GetCursor"></a>
-#### 2.3.1.22 GetCursor(IList I/F)
-
-**Syntax**
-
-```
-Set var = expression.GetCursor()
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|var|ICursor|ICursor I/F を返却|
-
-**Remarks**
-
-IList I/F のメソッドです。<br>
-ICursor インターフェースを取得
-
-**Example**
-
-* None
-
-**See also**
-
-* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-
----
 <a name="Eof"></a>
-#### 2.3.1.23 Eof(ICursor I/F)
+#### 2.3.1.22 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -944,7 +911,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.1.24 Item(ICursor I/F)
+#### 2.3.1.23 Item(ICursor I/F)
 
 **Syntax**
 
@@ -968,6 +935,39 @@ var = expression.Item()
 
 ICursor I/F のプロパティです。<br>
 ICursor の Item プロパティを取得。現在行の内容を取得します。
+
+**Example**
+
+* None
+
+**See also**
+
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+
+---
+<a name="MoveNext"></a>
+#### 2.3.1.24 MoveNext(ICursor I/F)
+
+**Syntax**
+
+```
+expression.MoveNext()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|expression|必須|ICursor|ICursor I/F を指定します。|
+
+**Return Value**
+
+* None
+
+**Remarks**
+
+ICursor I/F のメソッドです。<br>
+カーソル位置を次に移動します。
 
 **Example**
 
@@ -1011,41 +1011,8 @@ ICursor I/F のメソッドです。<br>
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
-<a name="MoveNext"></a>
-#### 2.3.1.26 MoveNext(ICursor I/F)
-
-**Syntax**
-
-```
-expression.MoveNext()
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|ICursor|ICursor I/F を指定します。|
-
-**Return Value**
-
-* None
-
-**Remarks**
-
-ICursor I/F のメソッドです。<br>
-カーソル位置を次に移動します。
-
-**Example**
-
-* None
-
-**See also**
-
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-
----
 <a name="NewInstance"></a>
-#### 2.3.1.27 NewInstance(INewInstance I/F)
+#### 2.3.1.26 NewInstance(INewInstance I/F)
 
 **Syntax**
 

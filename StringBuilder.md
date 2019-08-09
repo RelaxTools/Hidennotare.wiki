@@ -1,5 +1,5 @@
 <a name="StringBuilder クラス"></a>
-### 2.3.44 StringBuilder クラス
+### 2.3.45 StringBuilder クラス
 
 **Remarks**
 
@@ -24,7 +24,7 @@ Debug.Print SB.ToString
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.44.1 コンストラクタ
+#### 2.3.45.1 コンストラクタ
 
 **Syntax**
 
@@ -69,7 +69,7 @@ Next
 
 ---
 <a name="Clear"></a>
-#### 2.3.44.2 Clear(StringBuilder)
+#### 2.3.45.2 Clear(StringBuilder)
 
 **Syntax**
 
@@ -102,7 +102,7 @@ expression.Clear()
 
 ---
 <a name="Append"></a>
-#### 2.3.44.3 Append(StringBuilder)
+#### 2.3.45.3 Append(StringBuilder)
 
 **Syntax**
 
@@ -157,7 +157,7 @@ Debug.Print SB.ToString
 
 ---
 <a name="ToString"></a>
-#### 2.3.44.4 ToString(StringBuilder)
+#### 2.3.45.4 ToString(StringBuilder)
 
 **Syntax**
 
@@ -231,7 +231,7 @@ Debug.Print SB.ToString(",","[","]")
 
 ---
 <a name="ToArray"></a>
-#### 2.3.44.5 ToArray(StringBuilder)
+#### 2.3.45.5 ToArray(StringBuilder)
 
 **Syntax**
 
@@ -281,7 +281,7 @@ B
 
 ---
 <a name="Length"></a>
-#### 2.3.44.6 Length(StringBuilder)
+#### 2.3.45.6 Length(StringBuilder)
 
 **Syntax**
 
@@ -331,7 +331,7 @@ Debug.Print SB.Length
 
 ---
 <a name="Replace"></a>
-#### 2.3.44.7 Replace(StringBuilder)
+#### 2.3.45.7 Replace(StringBuilder)
 
 **Syntax**
 

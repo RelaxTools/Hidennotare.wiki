@@ -1,5 +1,5 @@
 <a name="Registry クラス"></a>
-### 2.3.38 Registry クラス
+### 2.3.39 Registry クラス
 
 **Remarks**
 

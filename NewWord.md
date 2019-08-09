@@ -1,5 +1,5 @@
 <a name="NewWord クラス"></a>
-### 2.3.29 NewWord クラス
+### 2.3.30 NewWord クラス
 
 **Remarks**
 

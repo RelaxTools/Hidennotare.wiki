@@ -1,5 +1,5 @@
 <a name="TextReader クラス"></a>
-### 2.3.48 TextReader クラス
+### 2.3.49 TextReader クラス
 
 **Remarks**
 
@@ -20,7 +20,7 @@ TextReaderクラス<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.48.1 コンストラクタ
+#### 2.3.49.1 コンストラクタ
 
 **Syntax**
 
@@ -88,7 +88,7 @@ Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなか�
 
 ---
 <a name="一括読み込み"></a>
-#### 2.3.48.2 一括読み込み
+#### 2.3.49.2 一括読み込み
 
 **Syntax**
 
@@ -121,7 +121,7 @@ NewLineCodeで改行を指定しなかった場合、文字列を返却。
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.48.3 GetCursor(TextReader)
+#### 2.3.49.3 GetCursor(TextReader)
 
 **Syntax**
 
@@ -156,7 +156,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.48.4 Eof(ICursor I/F)
+#### 2.3.49.4 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -191,7 +191,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.48.5 Item(ICursor I/F)
+#### 2.3.49.5 Item(ICursor I/F)
 
 **Syntax**
 
@@ -226,7 +226,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.48.6 MoveFirst(ICursor I/F)
+#### 2.3.49.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -259,7 +259,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.48.7 MoveNext(ICursor I/F)
+#### 2.3.49.7 MoveNext(ICursor I/F)
 
 **Syntax**
 

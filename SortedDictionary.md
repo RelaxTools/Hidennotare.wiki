@@ -1,5 +1,5 @@
 <a name="SortedDictionary クラス"></a>
-### 2.3.41 SortedDictionary クラス
+### 2.3.42 SortedDictionary クラス
 
 **Remarks**
 
@@ -11,7 +11,6 @@ Dictionary クラスをコンポジット（移譲）したクラス。<br>
 IComparer I/F に対応したクラスのインスタンスを渡してください。
 
 * [IDictionary I/F を使用する必要がある。](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary I/F を使用する必要がある。)
-* 本家と異なる点。For Each を使う場合には XX.Keys を省略できない。
 
 **Implements**
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)

@@ -9,6 +9,7 @@ Dictionary, OrderedDictionary, SortedDictionary等 Dictionary 系の動作を定
 
 ```
 Public Sub Add(Key As Variant, Item As Variant)
+Public Function NewEnum() As stdole.IUnknown
 Public Property Get Count() As Long
 Public Function ContainsKey(Key As Variant) As Boolean
 Public Property Let Item(Key As Variant, RHS As Variant)
