@@ -1,19 +1,19 @@
 <a name="SheetCursor クラス"></a>
-### 2.3.40 SheetCursor クラス
+### 2.3.44 SheetCursor クラス
 
 **Remarks**
 
 シート読み込みクラス
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
 
 ```
-Set IC = Constructor(New SheetCursor, ActiveSheet, 10, "B")
+Set IC = SheetCursor.CreateObject(ActiveSheet, 10, "B")
 
 Do Until IC.Eof
 
@@ -25,12 +25,12 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.40.1 コンストラクタ
+#### 2.3.44.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set return = Constructor(New SheetCursor,
+Set return = SheetCursor.CreateObject(
                          worksheet,
                          StartRow/Column,
                          EOF Row/Column,
@@ -42,7 +42,7 @@ Set return = Constructor(New SheetCursor,
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|worksheet|必須|Worksheet|処理対象のワークシートを指定)|
+|Worksheet|必須|Worksheet|処理対象のワークシートを指定)|
 |StartRow/Column|必須|Variant|処理対象データが最初の行または列を指定(列の場合にはアルファベットで指定可能)|
 |EOF Row/Column|必須|Variant|処理対象の終了を判定する列または行を指定(列の場合にはアルファベットで指定可能)|
 |Direction|省略可|SheetCursorConstants|処理を行う方向。下向き:DirectionDown/右向き:DirectionRightデフォルト:DirectionDown|
@@ -52,7 +52,7 @@ Set return = Constructor(New SheetCursor,
 
 |Name|Data type|Description|
 ---|---|---
-|return|Object|新しいインスタンス(SheetCursor)|
+|return|ICursor|新しいインスタンス(ICursor)|
 
 **Remarks**
 
@@ -68,7 +68,7 @@ Set return = Constructor(New SheetCursor,
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.40.2 GetCursor(SheetCursor)
+#### 2.3.44.2 GetCursor(SheetCursor)
 
 **Syntax**
 
@@ -103,7 +103,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.40.3 Eof(ICursor I/F)
+#### 2.3.44.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -138,7 +138,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.40.4 Item(ICursor I/F)
+#### 2.3.44.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -173,7 +173,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.40.5 MoveFirst(ICursor I/F)
+#### 2.3.44.5 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -206,7 +206,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.40.6 MoveNext(ICursor I/F)
+#### 2.3.44.6 MoveNext(ICursor I/F)
 
 **Syntax**
 

@@ -86,76 +86,8 @@ String型(UTF16LE)をByte型配列(UTF8)に変換<br>
 * [Convert.FromUTF8](https://github.com/RelaxTools/Hidennotare/wiki/Convert#FromUTF8)
 
 ---
-<a name="Escape"></a>
-#### 2.3.8.3 Escape(Convert)
-
-**Syntax**
-
-```
-ret = Convert.Escape(strBuf)
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-strBuf|必須|String|制御文字をエスケープする文字列を指定|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|ret|String|エスケープ後の文字列|
-
-**Remarks**
-
-文字列のエスケープ（正規表現）<br>
-
-**Example**
-
-* None
-
-**See also**
-
-* [Convert.Unescape](https://github.com/RelaxTools/Hidennotare/wiki/Convert#Unescape)
-
----
-<a name="Unescape"></a>
-#### 2.3.8.4 Unescape(Convert)
-
-**Syntax**
-
-```
-ret = Convert.Unescape(strBuf)
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-strBuf|必須|String|アンエスケープする文字列を指定|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|ret|String|アンエスケープ後の文字列|
-
-**Remarks**
-
-文字列のアンエスケープ（正規表現）<br>
-
-**Example**
-
-* None
-
-**See also**
-
-* [Convert.Escape](https://github.com/RelaxTools/Hidennotare/wiki/Convert#Escape)
-
----
 <a name="ToHiragana"></a>
-#### 2.3.8.5 ToHiragana(Convert)
+#### 2.3.8.3 ToHiragana(Convert)
 
 **Syntax**
 
@@ -189,7 +121,7 @@ UNICODE対応ひらがな→カタカナ変換<br>
 
 ---
 <a name="ToKatakana"></a>
-#### 2.3.8.6 ToKatakana(Convert)
+#### 2.3.8.4 ToKatakana(Convert)
 
 **Syntax**
 

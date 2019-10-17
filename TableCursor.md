@@ -1,20 +1,20 @@
 <a name="TableCursor クラス"></a>
-### 2.3.47 TableCursor クラス
+### 2.3.49 TableCursor クラス
 
 **Remarks**
 
-テーブル(ListObject)読み込みクラス
+テーブル(ListObject)読み込みクラス<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
 
 ```
 Dim IC Ad ICursor
-Set IC = Constructor(New TableCursor, WS.ListObjects(1))
+Set IC = TableCursor.CreateObject(WS.ListObjects(1))
 Do Until IC.Eof
     IC("Item").Value = "XXX" '列ヘッダ名が使える
     IC.MoveNext
@@ -23,12 +23,12 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.47.1 コンストラクタ
+#### 2.3.49.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set return = Constructor(New TableCursor, listobject)
+Set return = TableCursor.CreateObject(listobject)
 ```
 
 **Parameters**
@@ -57,7 +57,7 @@ Set return = Constructor(New TableCursor, listobject)
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.47.2 GetCursor(TableCursor)
+#### 2.3.49.2 GetCursor(TableCursor)
 
 **Syntax**
 
@@ -92,7 +92,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.47.3 Eof(ICursor I/F)
+#### 2.3.49.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -127,7 +127,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.47.4 Item(ICursor I/F)
+#### 2.3.49.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -162,7 +162,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.47.5 MoveFirst(ICursor I/F)
+#### 2.3.49.5 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -195,7 +195,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.47.6 MoveNext(ICursor I/F)
+#### 2.3.49.6 MoveNext(ICursor I/F)
 
 **Syntax**
 

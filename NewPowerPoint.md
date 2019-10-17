@@ -1,5 +1,5 @@
 <a name="NewPowerPoint クラス"></a>
-### 2.3.29 NewPowerPoint クラス
+### 2.3.32 NewPowerPoint クラス
 
 **Remarks**
 
@@ -9,7 +9,7 @@
 **Example**
 
 ```
-With Constructor(New Using, New PowerPoint)
+With Using.CreateObject(New PowerPoint)
    .Args(1).GetInstance
 End With
 ```

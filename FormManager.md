@@ -1,11 +1,12 @@
 <a name="FormManager クラス"></a>
-### 2.3.15 FormManager クラス
+### 2.3.17 FormManager クラス
 
 **Remarks**
 
 フォーム管理クラス<br>
 フォーム１枚で実行中表示、キャンセル表示、コンボの履歴表示を行う画面用フレームワーク<br>
 IUsing I/F にて 処理開始/終了を自動化可能。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 コントロールのTagプロパティに設定した文字列により実行を制御する。
 
@@ -16,7 +17,6 @@ IUsing I/F にて 処理開始/終了を自動化可能。<br>
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)
 
 **History**

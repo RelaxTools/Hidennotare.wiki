@@ -5,10 +5,10 @@
 
 カーソル風コレクション読み込みクラス<br>
 指定されたコレクションから１アイテムずつ処理を行う。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
@@ -22,7 +22,7 @@ Col.Add "2"
 Col.Add "3"
 
 Dim IC As ICursor
-Set IC = Constructor(New CollectionCursor, Col)
+Set IC = CollectionCursor.CreateObject(Col)
 
 Do Until IC.Eof
 
@@ -46,7 +46,7 @@ Loop
 **Syntax**
 
 ```
-Set ret = Constructor(New CollectionCursor, collection)
+Set ret = CollectionCursor.CreateObject(collection)
 ```
 
 **Parameters**

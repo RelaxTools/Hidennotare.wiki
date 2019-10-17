@@ -1,14 +1,15 @@
 <a name="MatchBean クラス"></a>
-### 2.3.26 MatchBean クラス
+### 2.3.29 MatchBean クラス
 
 **Remarks**
 
 Executeメソッド結果保持クラス
 RegExpクラスとStdSchクラスのExecuteメソッドの戻り値を保持します。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* なし
 
 **History**
 
@@ -18,12 +19,12 @@ RegExpクラスとStdSchクラスのExecuteメソッドの戻り値を保持し�
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.26.1 コンストラクタ
+#### 2.3.29.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = Constructor(New MatchBean,
+Set ret = MatchBean.CreateObject(
                       index,
                       length,
                       value)

@@ -1,5 +1,5 @@
 <a name="MList クラス"></a>
-### 2.3.23 MList クラス
+### 2.3.26 MList クラス
 
 **Remarks**
 
@@ -22,7 +22,6 @@ lst.Add Value
 * [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
 * [ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 
 **History**
 

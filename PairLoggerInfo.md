@@ -1,24 +1,23 @@
 <a name="PairLoggerInfo クラス"></a>
-### 2.3.34 PairLoggerInfo クラス
+### 2.3.37 PairLoggerInfo クラス
 
 **Remarks**
 
 開始終了ログ出力(Info)<br>
 関数の開始／終了のメッセージを１行で出力するためのクラス<br>
 Infoレベルで出力する。
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 
 **Example**
 
 ```
 Dim PL As PairLoggerInfo
-Set PL = Constructor(New PairLoggerInfo,
-                     TypeName(Me) & ".FileSearchEx")
+Set PL = PairLoggerInfo.CreateObject(TypeName(Me) & ".FileSearchEx")
 ```
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [Logger](https://github.com/RelaxTools/Hidennotare/wiki/Logger)
 
 **History**

@@ -1,19 +1,20 @@
 <a name="StringBuilder クラス"></a>
-### 2.3.45 StringBuilder クラス
+### 2.3.48 StringBuilder クラス
 
 **Remarks**
 
 文字列連結クラス
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* なし
 
 **Sample**
 
 ```
 Dim SB As StringBuilder
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"
@@ -24,25 +25,25 @@ Debug.Print SB.ToString
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.45.1 コンストラクタ
+#### 2.3.48.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set IC = Constructor(New StringBuilder, Number)
+Set SB = StringBuilder.CreateObject(Number)
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|Number|必須|Long|初期配列サイズを指定。デフォルト25|
+|Number|省略可|Long|初期配列サイズを指定。デフォルト25|
 
 **Return Value**
 
 |Name|Data type|Description|
 ---|---|---
-|IC|Object|新しいインスタンス(StringBuilder)|
+|SB|Object|新しいインスタンス(StringBuilder)|
 
 **Remarks**
 
@@ -54,7 +55,7 @@ Set IC = Constructor(New StringBuilder, Number)
 ```
 Dim SB As StringBuilder
 
-Set SB = Constructor(New StringBuilder, 3000)
+Set SB = StringBuilder.CreateObject(3000)
 
 For i = 1 To 3000
 
@@ -69,7 +70,7 @@ Next
 
 ---
 <a name="Clear"></a>
-#### 2.3.45.2 Clear(StringBuilder)
+#### 2.3.48.2 Clear(StringBuilder)
 
 **Syntax**
 
@@ -102,7 +103,7 @@ expression.Clear()
 
 ---
 <a name="Append"></a>
-#### 2.3.45.3 Append(StringBuilder)
+#### 2.3.48.3 Append(StringBuilder)
 
 **Syntax**
 
@@ -157,7 +158,7 @@ Debug.Print SB.ToString
 
 ---
 <a name="ToString"></a>
-#### 2.3.45.4 ToString(StringBuilder)
+#### 2.3.48.4 ToString(StringBuilder)
 
 **Syntax**
 
@@ -231,7 +232,7 @@ Debug.Print SB.ToString(",","[","]")
 
 ---
 <a name="ToArray"></a>
-#### 2.3.45.5 ToArray(StringBuilder)
+#### 2.3.48.5 ToArray(StringBuilder)
 
 **Syntax**
 
@@ -281,7 +282,7 @@ B
 
 ---
 <a name="Length"></a>
-#### 2.3.45.6 Length(StringBuilder)
+#### 2.3.48.6 Length(StringBuilder)
 
 **Syntax**
 
@@ -331,7 +332,7 @@ Debug.Print SB.Length
 
 ---
 <a name="Replace"></a>
-#### 2.3.45.7 Replace(StringBuilder)
+#### 2.3.48.7 Replace(StringBuilder)
 
 **Syntax**
 

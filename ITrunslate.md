@@ -1,5 +1,5 @@
 <a name="ITrunslate インターフェイス"></a>
-### 2.2.10 ITrunslate インターフェイス
+### 2.2.9 ITrunslate インターフェイス
 
 **Remarks**
 

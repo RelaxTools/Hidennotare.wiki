@@ -1,14 +1,15 @@
 <a name="Math クラス"></a>
-### 2.3.27 Math クラス
+### 2.3.30 Math クラス
 
 **Remarks**
 
 計算クラス
 四捨五入など算術演算のクラス<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* None
 
 **History**
 

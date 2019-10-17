@@ -1,11 +1,12 @@
 <a name="OrderedDictionary クラス"></a>
-### 2.3.32 OrderedDictionary クラス
+### 2.3.35 OrderedDictionary クラス
 
 **Remarks**
 
 DictionaryのKeyの追加順を保証します。<br>
 Dictionary クラスをコンポジット（移譲）したクラス。<br>
 使用方法についてはDictionaryを参照。
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 - IDictionary I/F を使用する必要がある。
 - Orderd なので追加順を維持するため削除のパフォーマンスは悪いので注意。

@@ -19,7 +19,7 @@ Public Property Get Item(Optional ByVal opt As Variant) As Variant
 ```
 Dim IC as ICursor
 
-Set IC = Constructor(New TableCursor, WS.ListObjects(1))
+Set IC = TableCursor.CreateObject(WS.ListObjects(1))
 
 Do Until IC.Eof
 

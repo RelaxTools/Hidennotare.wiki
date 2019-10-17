@@ -83,43 +83,8 @@ String = Clipboard.ClearClipboard()
 * None
 
 ---
-<a name="CreatePictureFromClipboard"></a>
-#### 2.3.6.3 CreatePictureFromClipboard(Clipboard)
-
-**Syntax**
-
-```
-Set ret = Clipboard.CreatePictureFromClipboard(Object)
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|Object|必須|Object|ピクチャ化したいシェイプを指定|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|ret|StdPicture|StdPicture オブジェクト|
-
-**Remarks**
-
-Picture オブジェクト生成<br>
-クリップボードのビットマップデータから Picture オブジェクトを作成する。<br>
-
-**Example**
-
-* None
-
-**See also**
-
-* None
-
----
 <a name="GetCopyClipText"></a>
-#### 2.3.6.4 GetCopyClipText(Clipboard)
+#### 2.3.6.3 GetCopyClipText(Clipboard)
 
 **Syntax**
 
@@ -160,7 +125,7 @@ v = Split(strBuf, vbCrLf)
 
 ---
 <a name="SetClipText"></a>
-#### 2.3.6.5 SetClipText(Clipboard)
+#### 2.3.6.4 SetClipText(Clipboard)
 
 **Syntax**
 
@@ -193,7 +158,7 @@ Clipboard.SetClipText strData
 
 ---
 <a name="GetClipText"></a>
-#### 2.3.6.6 GetClipText(Clipboard)
+#### 2.3.6.5 GetClipText(Clipboard)
 
 **Syntax**
 
@@ -227,7 +192,7 @@ ret = Clipboard.GetClipText()
 
 ---
 <a name="SetCopyClipText"></a>
-#### 2.3.6.7 SetCopyClipText(Clipboard)
+#### 2.3.6.6 SetCopyClipText(Clipboard)
 
 **Syntax**
 

@@ -1,14 +1,14 @@
 <a name="LineCursor クラス"></a>
-### 2.3.17 LineCursor クラス
+### 2.3.20 LineCursor クラス
 
 **Remarks**
 
 カーソル風配列読み込みクラス<br>
 指定された配列から１アイテムずつ処理を行う。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
@@ -18,7 +18,7 @@ Dim arr As Valiant
 arr = Array("1","2","3")
 
 Dim IC As ICursor
-Set IC = Constructor(New LineCursor, arr)
+Set IC = LineCursor.CreateObject(arr)
 
 Do Until IC.Eof
 
@@ -37,12 +37,12 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.17.1 コンストラクタ
+#### 2.3.20.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set Return = Constructor(New LineCursor, Array)
+Set Return = LineCursor.CreateObject(Array)
 ```
 
 **Parameters**
@@ -71,7 +71,7 @@ Set Return = Constructor(New LineCursor, Array)
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.17.2 GetCursor(LineCursor)
+#### 2.3.20.2 GetCursor(LineCursor)
 
 **Syntax**
 
@@ -105,7 +105,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.17.3 Eof(ICursor I/F)
+#### 2.3.20.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -140,7 +140,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.17.4 Item(ICursor I/F)
+#### 2.3.20.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -175,7 +175,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.17.5 MoveNext(ICursor I/F)
+#### 2.3.20.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -208,7 +208,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.17.6 MoveFirst(ICursor I/F)
+#### 2.3.20.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 

@@ -1,21 +1,21 @@
 <a name="RangeCursor クラス"></a>
-### 2.3.36 RangeCursor クラス
+### 2.3.40 RangeCursor クラス
 
 **Remarks**
 
 Range読み込みクラス<br>
 指定されたRangeから１アイテムずつ処理を行う。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
 
 ```
 Dim IC As ICursor
-Set IC = Constructor(New RangeCursor, Selection)
+Set IC = RangeCursor.CreateObject(Selection)
 
 Do Until IC.Eof
 
@@ -27,12 +27,12 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.36.1 コンストラクタ
+#### 2.3.40.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set return = Constructor(New RangeCursor, range)
+Set return = RangeCursor.CreateObject(range)
 ```
 
 **Parameters**
@@ -61,7 +61,7 @@ Set return = Constructor(New RangeCursor, range)
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.36.2 GetCursor(RangeCursor)
+#### 2.3.40.2 GetCursor(RangeCursor)
 
 **Syntax**
 
@@ -95,7 +95,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.36.3 Eof(ICursor I/F)
+#### 2.3.40.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -130,7 +130,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.36.4 Item(ICursor I/F)
+#### 2.3.40.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -165,7 +165,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.36.5 MoveNext(ICursor I/F)
+#### 2.3.40.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -198,7 +198,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.36.6 MoveFirst(ICursor I/F)
+#### 2.3.40.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 

@@ -1,11 +1,12 @@
 <a name="SortedDictionary クラス"></a>
-### 2.3.42 SortedDictionary クラス
+### 2.3.45 SortedDictionary クラス
 
 **Remarks**
 
 DictionaryのKeyのソート順を保証します。<br>
 Dictionary クラスをコンポジット（移譲）したクラス。<br>
 使用方法についてはDictionaryを参照。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 ソート順を変更(BinaryCompare以外)する場合、コンストラクタで<br>
 IComparer I/F に対応したクラスのインスタンスを渡してください。
@@ -14,7 +15,6 @@ IComparer I/F に対応したクラスのインスタンスを渡してくださ
 
 **Implements**
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
 * [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
 * [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)

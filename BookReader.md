@@ -6,11 +6,12 @@
 ブック参照／編集クラス<br>
 With で使用しブックのオープン。End With でクローズ。<br>
 別プロセスのExcelで使用する場合はApplicationオブジェクトを渡す。<br>
-With Constructor(New BookReader, ファイル名, 読み取り専用, Applicationオブジェクト)<br>
+With BookReader.CreateObject(ファイル名, 読み取り専用, Applicationオブジェクト)<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
+* None
 
 **History**
 
@@ -25,10 +26,9 @@ With Constructor(New BookReader, ファイル名, 読み取り専用, Applicatio
 **Syntax**
 
 ```
-Set ret Constructor(New BookReader,
-                    FileName,
-                    [Readonly = True],
-                    [Application = Excel.Application])
+Set ret = BookReader.CreateObject(FileName,
+                                 [Readonly = True],
+                                 [Application = Excel.Application])
 ```
 
 **Parameters**
@@ -58,7 +58,7 @@ Dim WS As Worksheet
 
 strFile = "C:\Test.xlsx"
 
-With Constructor(New BookReader, strFile)
+With BookReader.CreateObject(strFile)
 
     For Each WS In .VisibleSheets
 
@@ -113,14 +113,14 @@ Set col = object.VisibleSheets()
 **Syntax**
 
 ```
-object.Save([opt = BookReaderConstants.None])
+object.Save([opt = False])
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|opt|必須|String|保存時にカーソルをA1にする。:BookReaderConstants.SetA1に設定<br>なし:BookReaderConstants.None<br>デフォルト:なし|
+|opt|必須|String|保存時にカーソルをA1にする。:True<br>なし:False<br>デフォルト:なし|
 
 **Return Value**
 

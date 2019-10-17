@@ -6,10 +6,10 @@
 CSV読込クラス<br>
 RFC4180準拠<br>
 http://www.kasai.fm/wiki/rfc4180jp
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 * [IReader](https://github.com/RelaxTools/Hidennotare/wiki/IReader)
 * [TextReader](https://github.com/RelaxTools/Hidennotare/wiki/TextReader)
@@ -27,12 +27,12 @@ http://www.kasai.fm/wiki/rfc4180jp
 **Syntax**
 
 ```
-Set ret = Constructor(New CsvReader,
-                      FileName,
-                      [NewLineCode = NewLineCodeConstants.CRLF],
-                      [Encode = EncodeConstants.CP932],
-                      [Delimiter = ","],
-                      [Quotation = False])
+Set ret = CsvReader.CreateObject(
+                    FileName,
+                    [NewLineCode = NewLineCodeConstants.CRLF],
+                    [Encode = EncodeConstants.CP932],
+                    [Delimiter = ","],
+                    [Quotation = False])
 ```
 
 **Parameters**
@@ -65,7 +65,7 @@ Dim IC As ICursor
 
 strFile = "C:\Test.csv"
 
-Set IC = Constructor(New CsvReader, strFile)
+Set IC = CsvReader.CreateObject(strFile)
 
 Do Until IC.Eof
 
@@ -82,7 +82,7 @@ Dim IR As IReader
 
 strFile = "C:\Test.csv"
 
-Set IR = Constructor(New CsvReader, strFile)
+Set IR = CsvReader.CreateObject(strFile)
 
 Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなかった場合は文字列
 ```

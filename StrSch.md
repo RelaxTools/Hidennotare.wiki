@@ -1,5 +1,5 @@
-<a name="StdSch クラス"></a>
-### 2.3.44 StdSch クラス
+<a name="StrSch クラス"></a>
+### 2.3.47 StrSch クラス
 
 **Remarks**
 
@@ -19,12 +19,12 @@
 
 ---
 <a name="Test"></a>
-#### 2.3.44.1 Test(StdSch)
+#### 2.3.47.1 Test(StrSch)
 
 **Syntax**
 
 ```
-flg = StdSch.Test(strText,
+flg = StrSch.Test(strText,
                   strExp,
                   [blnIgnoreCase = False],
                   [blnMatchByte = False],
@@ -61,12 +61,12 @@ flg = StdSch.Test(strText,
 
 ---
 <a name="Replace"></a>
-#### 2.3.44.2 Replace(StdSch)
+#### 2.3.47.2 Replace(StrSch)
 
 **Syntax**
 
 ```
-ret = StdSch.Replace(strText,
+ret = StrSch.Replace(strText,
                      strExp,
                      strReplace,
                      [blnIgnoreCase = False],
@@ -104,12 +104,12 @@ ret = StdSch.Replace(strText,
 
 ---
 <a name="Execute"></a>
-#### 2.3.44.3 Execute(StdSch)
+#### 2.3.47.3 Execute(StrSch)
 
 **Syntax**
 
 ```
-Set ret = StdSch.Execute(strText,
+Set ret = StrSch.Execute(strText,
                          strExp,
                          [blnIgnoreCase = False],
                          [blnMatchByte = False],
@@ -148,12 +148,12 @@ Collectionを返します。
 
 ---
 <a name="Check"></a>
-#### 2.3.44.4 Check(StdSch)
+#### 2.3.47.4 Check(StrSch)
 
 **Syntax**
 
 ```
-flg = StdSch.Check(strExp)
+flg = StrSch.Check(strExp)
 ```
 
 **Parameters**
@@ -182,12 +182,12 @@ flg = StdSch.Check(strExp)
 
 ---
 <a name="ReplaceShape"></a>
-#### 2.3.44.5 ReplaceShape(StdSch)
+#### 2.3.47.5 ReplaceShape(StrSch)
 
 **Syntax**
 
 ```
-StdSch.ReplaceShape sh,
+StrSch.ReplaceShape sh,
                     strText,
                     strExp,
                     strReplace,
@@ -225,12 +225,12 @@ ShapeのReplace(書式維持Ver)<br>
 
 ---
 <a name="ReplaceRange"></a>
-#### 2.3.44.6 ReplaceRange(StdSch)
+#### 2.3.47.6 ReplaceRange(StrSch)
 
 **Syntax**
 
 ```
-StdSch.ReplaceRange rng,
+StrSch.ReplaceRange rng,
                     strText,
                     strExp,
                     strReplace,

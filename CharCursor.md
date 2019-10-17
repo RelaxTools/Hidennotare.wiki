@@ -5,10 +5,10 @@
 
 カーソル風文字列読み込みクラス<br>
 指定された文字列から１文字ずつ処理を行う。<br>
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Implements**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
@@ -18,7 +18,7 @@ Dim strBuf As String
 strBuf ="123"
 
 Dim IC As ICursor
-Set IC = Constructor(New CharCursor, strBuf)
+Set IC = CharCursor.CreateObject(strBuf)
 
 Do Until IC.Eof
 
@@ -43,14 +43,14 @@ Loop
 **Syntax**
 
 ```
-Set ret = Constructor(New CharCursor, str)
+Set ret = CharCursor.CreateObject(Source)
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|str|必須|String|１文字ずつ処理する文字列を指定|
+|Source|必須|String|１文字ずつ処理する文字列を指定|
 
 **Return Value**
 

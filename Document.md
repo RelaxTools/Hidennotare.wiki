@@ -1,5 +1,5 @@
 <a name="Document 標準モジュール"></a>
-### 2.1.3 Document 標準モジュール
+### 2.1.2 Document 標準モジュール
 
 **Remarks**
 

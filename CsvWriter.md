@@ -1,15 +1,15 @@
 <a name="CsvWriter クラス"></a>
-### 2.3.9 CsvWriter クラス
+### 2.3.11 CsvWriter クラス
 
 **Remarks**
 
 CSV書込みクラス<br>
 RFC4180準拠<br>
 http://www.kasai.fm/wiki/rfc4180jp
+**このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
 
-* [IConstructor](https://github.com/RelaxTools/Hidennotare/wiki/IConstructor)
 * [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
 * [IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)
 * [TextWriter](https://github.com/RelaxTools/Hidennotare/wiki/TextWriter)
@@ -22,18 +22,17 @@ http://www.kasai.fm/wiki/rfc4180jp
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.9.1 コンストラクタ
+#### 2.3.11.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = Constructor(New CsvWriter,
-                      FileName,
-                      [NewLineCode = NewLineCodeConstants.CRLF],
-                      [Encode = EncodeConstants.CP932],
-                      [Mode = OpenModeConstants.デフォルトOutput],
-                      [Bom = False],
-                      [Delimiter = ","])
+Set ret = CsvWriter.CreateObject(FileName,
+                                 [NewLineCode = NewLineCodeConstants.CRLF],
+                                 [Encode = EncodeConstants.CP932],
+                                 [Mode = OpenModeConstants.デフォルトOutput],
+                                 [Bom = False],
+                                 [Delimiter = ","])
 ```
 
 **Parameters**
@@ -66,7 +65,7 @@ Dim IW As IWriter
 
 strFile = "C:\Test.csv"
 
-Set IW = Constructor(New CsvWriter, strFile)
+Set IW = CsvWriter.CreateObject(strFile)
 
 IW.Append Array("a", "b", "c")
 IW.Flash
@@ -79,7 +78,7 @@ IW.Flash
 
 ---
 <a name="WriteLine"></a>
-#### 2.3.9.2 WriteLine
+#### 2.3.11.2 WriteLine
 
 **Syntax**
 
@@ -114,7 +113,7 @@ expression.WriteLine(Args)
 
 ---
 <a name="Flush"></a>
-#### 2.3.9.3 Flush
+#### 2.3.11.3 Flush
 
 **Syntax**
 
@@ -149,7 +148,7 @@ expression.Flush(Args)
 
 ---
 <a name="GetIWriter"></a>
-#### 2.3.9.4 GetIWriter(CsvWriter)
+#### 2.3.11.4 GetIWriter(CsvWriter)
 
 **Syntax**
 
