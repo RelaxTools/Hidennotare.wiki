@@ -1,5 +1,5 @@
 <a name="MFile クラス"></a>
-### 2.3.25 MFile クラス
+### 2.3.26 MFile クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 ---
 <a name="Contents"></a>
-#### 2.3.25.1 Contents(MFile)
+#### 2.3.26.1 Contents(MFile)
 
 **Syntax**
 

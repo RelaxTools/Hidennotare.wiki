@@ -1,5 +1,5 @@
 <a name="Icon クラス"></a>
-### 2.2.1 Icon クラス
+### 2.3.20 Icon クラス
 
 **Remarks**
 
@@ -17,7 +17,7 @@ Iconの取得を行うクラスです。<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.2.1.1 コンストラクタ
+#### 2.3.20.1 コンストラクタ
 
 **Syntax**
 
@@ -72,7 +72,7 @@ Set ret = Icon.CreateObject(FileName,
 
 ---
 <a name="ToPicture"></a>
-#### 2.2.1.2 ToPicture(Icon)
+#### 2.3.20.2 ToPicture(Icon)
 
 **Syntax**
 

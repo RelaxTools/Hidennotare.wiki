@@ -1,5 +1,5 @@
 <a name="ICursor インターフェイス"></a>
-### 2.2.4 ICursor インターフェイス
+### 2.2.3 ICursor インターフェイス
 
 **Remarks**
 

@@ -1,5 +1,5 @@
 <a name="RangeCursor クラス"></a>
-### 2.3.40 RangeCursor クラス
+### 2.3.41 RangeCursor クラス
 
 **Remarks**
 
@@ -27,7 +27,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.40.1 コンストラクタ
+#### 2.3.41.1 コンストラクタ
 
 **Syntax**
 
@@ -61,7 +61,7 @@ Set return = RangeCursor.CreateObject(range)
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.40.2 GetCursor(RangeCursor)
+#### 2.3.41.2 GetCursor(RangeCursor)
 
 **Syntax**
 
@@ -95,7 +95,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.40.3 Eof(ICursor I/F)
+#### 2.3.41.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -130,7 +130,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.40.4 Item(ICursor I/F)
+#### 2.3.41.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -165,7 +165,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.40.5 MoveNext(ICursor I/F)
+#### 2.3.41.5 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -198,7 +198,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.40.6 MoveFirst(ICursor I/F)
+#### 2.3.41.6 MoveFirst(ICursor I/F)
 
 **Syntax**
 

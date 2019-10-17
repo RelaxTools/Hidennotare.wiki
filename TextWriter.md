@@ -1,5 +1,5 @@
 <a name="TextWriter クラス"></a>
-### 2.3.52 TextWriter クラス
+### 2.3.53 TextWriter クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ Textファイル書込みクラス<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.52.1 コンストラクタ
+#### 2.3.53.1 コンストラクタ
 
 **Syntax**
 
@@ -73,7 +73,7 @@ IW.Flash
 
 ---
 <a name="WriteData"></a>
-#### 2.3.52.2 WriteData(IWriter I/F)
+#### 2.3.53.2 WriteData(IWriter I/F)
 
 **Syntax**
 
@@ -108,7 +108,7 @@ expression.WriteData(Args)
 
 ---
 <a name="WriteLine"></a>
-#### 2.3.52.3 WriteLine(IWriter I/F)
+#### 2.3.53.3 WriteLine(IWriter I/F)
 
 **Syntax**
 
@@ -143,7 +143,7 @@ expression.WriteLine(Args)
 
 ---
 <a name="Flush"></a>
-#### 2.3.52.4 Flush(IWriter I/F)
+#### 2.3.53.4 Flush(IWriter I/F)
 
 **Syntax**
 
@@ -178,7 +178,7 @@ expression.Flush(Args)
 
 ---
 <a name="GetIWriter"></a>
-#### 2.3.52.5 GetIWriter(TextWriter)
+#### 2.3.53.5 GetIWriter(TextWriter)
 
 **Syntax**
 

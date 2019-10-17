@@ -1,5 +1,5 @@
 <a name="Zip クラス"></a>
-### 2.3.55 Zip クラス
+### 2.3.56 Zip クラス
 
 **Remarks**
 
@@ -15,24 +15,23 @@ Zip ファイルの操作が可能(PowerShellを利用。.NetFramework 4.5以上
 
 |Date|Version|Note|
 |---|---|---|
-|2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-17|Ver.1.0.0|新規作成|
 
 ---
 <a name="CompressArchive"></a>
-#### 2.3.55.1 CompressArchive(Zip)
+#### 2.3.56.1 CompressArchive(Zip)
 
 **Syntax**
 
 ```
-Zip.CompressArchive(col, zipfile)
+Zip.CompressArchive(ary, zipfile)
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|Zip|必須|Zip|Zipオブジェクトを指定します。|
-|col|必須|Collection|圧縮するファイルをCollectionで指定|
+|ary|必須|Array|圧縮するファイルを配列で指定|
 |zipfile|必須|String|作成するZipファイルを指定|
 
 **Return Value**
@@ -54,7 +53,7 @@ Zip圧縮<br>
 
 ---
 <a name="ExpandArchive"></a>
-#### 2.3.55.2 ExpandArchive(Zip)
+#### 2.3.56.2 ExpandArchive(Zip)
 
 **Syntax**
 
@@ -65,9 +64,7 @@ Zip.ExpandArchive(zipfile, path)
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
----|---|---|---
-|Zip|必須|Zip|Zipオブジェクトを指定します。|
-|zipfile|必須|Collection|Zipファイル指定|
+|zipfile|必須|String|Zipファイル指定|
 |path|必須|String|展開するフォルダを指定|
 
 **Return Value**

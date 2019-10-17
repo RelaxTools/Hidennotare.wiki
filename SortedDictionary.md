@@ -1,5 +1,5 @@
 <a name="SortedDictionary クラス"></a>
-### 2.3.45 SortedDictionary クラス
+### 2.3.46 SortedDictionary クラス
 
 **Remarks**
 

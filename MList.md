@@ -1,5 +1,5 @@
 <a name="MList クラス"></a>
-### 2.3.26 MList クラス
+### 2.3.27 MList クラス
 
 **Remarks**
 

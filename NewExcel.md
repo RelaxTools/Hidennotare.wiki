@@ -1,5 +1,5 @@
 <a name="NewExcel クラス"></a>
-### 2.3.31 NewExcel クラス
+### 2.3.32 NewExcel クラス
 
 **Remarks**
 

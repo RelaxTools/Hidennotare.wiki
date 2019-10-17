@@ -1,5 +1,5 @@
 <a name="Using クラス"></a>
-### 2.3.53 Using クラス
+### 2.3.54 Using クラス
 
 **Remarks**
 

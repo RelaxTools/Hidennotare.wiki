@@ -1,5 +1,5 @@
 <a name="RangeHelper クラス"></a>
-### 2.3.41 RangeHelper クラス
+### 2.3.42 RangeHelper クラス
 
 **Remarks**
 
