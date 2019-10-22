@@ -42,7 +42,7 @@ Set IC = TextReader.CreateObject(FileName,
 
 |Name|Data type|Description|
 ---|---|---
-|IC|Object|新しいインスタンス(TextReader)|
+|IC|Object|新しいインスタンス(ICursor)|
 
 **Remarks**
 
