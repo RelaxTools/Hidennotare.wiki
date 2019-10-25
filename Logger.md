@@ -9,7 +9,6 @@
 **Dependent**
 
 * [Registry](https://github.com/RelaxTools/Hidennotare/wiki/Registry)
-* [ITrunslate](https://github.com/RelaxTools/Hidennotare/wiki/ITrunslate)
 
 **History**
 

@@ -20,9 +20,8 @@
 [2.2.5 IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)  
 [2.2.6 INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)  
 [2.2.7 IReader](https://github.com/RelaxTools/Hidennotare/wiki/IReader)  
-[2.2.8 ITrunslate](https://github.com/RelaxTools/Hidennotare/wiki/ITrunslate)  
-[2.2.9 IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)  
-[2.2.10 IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)  
+[2.2.8 IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)  
+[2.2.9 IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)  
 ##### 2.3 クラス
 [2.3.1 ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)  
 [2.3.2 BookReader](https://github.com/RelaxTools/Hidennotare/wiki/BookReader)  
