@@ -1,5 +1,5 @@
 <a name="StrSch クラス"></a>
-### 2.3.48 StrSch クラス
+### 2.3.47 StrSch クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@
 
 ---
 <a name="Test"></a>
-#### 2.3.48.1 Test(StrSch)
+#### 2.3.47.1 Test(StrSch)
 
 **Syntax**
 
@@ -61,7 +61,7 @@ flg = StrSch.Test(strText,
 
 ---
 <a name="Replace"></a>
-#### 2.3.48.2 Replace(StrSch)
+#### 2.3.47.2 Replace(StrSch)
 
 **Syntax**
 
@@ -104,7 +104,7 @@ ret = StrSch.Replace(strText,
 
 ---
 <a name="Execute"></a>
-#### 2.3.48.3 Execute(StrSch)
+#### 2.3.47.3 Execute(StrSch)
 
 **Syntax**
 
@@ -148,7 +148,7 @@ Collectionを返します。
 
 ---
 <a name="Check"></a>
-#### 2.3.48.4 Check(StrSch)
+#### 2.3.47.4 Check(StrSch)
 
 **Syntax**
 
@@ -182,7 +182,7 @@ flg = StrSch.Check(strExp)
 
 ---
 <a name="ReplaceShape"></a>
-#### 2.3.48.5 ReplaceShape(StrSch)
+#### 2.3.47.5 ReplaceShape(StrSch)
 
 **Syntax**
 
@@ -225,7 +225,7 @@ ShapeのReplace(書式維持Ver)<br>
 
 ---
 <a name="ReplaceRange"></a>
-#### 2.3.48.6 ReplaceRange(StrSch)
+#### 2.3.47.6 ReplaceRange(StrSch)
 
 **Syntax**
 

@@ -1,5 +1,5 @@
 <a name="TextWriter クラス"></a>
-### 2.3.53 TextWriter クラス
+### 2.3.52 TextWriter クラス
 
 **Remarks**
 
@@ -9,16 +9,18 @@ Textファイル書込みクラス<br>
 **Dependent**
 
 * [IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)
+* [IFileParameter](https://github.com/RelaxTools/Hidennotare/wiki/IFileParameter)
 
 **History**
 
 |Date|Version|Note|
 |---|---|---|
 |2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.53.1 コンストラクタ
+#### 2.3.52.1 コンストラクタ
 
 **Syntax**
 
@@ -73,7 +75,7 @@ IW.Flash
 
 ---
 <a name="WriteData"></a>
-#### 2.3.53.2 WriteData(IWriter I/F)
+#### 2.3.52.2 WriteData(IWriter I/F)
 
 **Syntax**
 
@@ -108,7 +110,7 @@ expression.WriteData(Args)
 
 ---
 <a name="WriteLine"></a>
-#### 2.3.53.3 WriteLine(IWriter I/F)
+#### 2.3.52.3 WriteLine(IWriter I/F)
 
 **Syntax**
 
@@ -143,7 +145,7 @@ expression.WriteLine(Args)
 
 ---
 <a name="Flush"></a>
-#### 2.3.53.4 Flush(IWriter I/F)
+#### 2.3.52.4 Flush(IWriter I/F)
 
 **Syntax**
 
@@ -167,38 +169,6 @@ expression.Flush(Args)
 今までAppendで出力されたデータを強制的に保存します。<br>
 インスタンスをモジュールレベルにするなど、長い間Appendしなしなかった場合に確実に保存される保証がありません。<br>
 長い間Openしたままにする場合には、定期的にFlushしてください。<br>
-
-**Example**
-
-* None
-
-**See also**
-
-* None
-
----
-<a name="GetIWriter"></a>
-#### 2.3.53.5 GetIWriter(TextWriter)
-
-**Syntax**
-
-```
-Set i/f = obj.GetIWriter()
-```
-
-**Parameters**
-
-* None
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|i/f|IWriter|IWriter インターフェース(TextWriter)を返却|
-
-**Remarks**
-
-IWriterインターフェース返却メソッド<br>
 
 **Example**
 

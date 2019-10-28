@@ -1,5 +1,5 @@
 <a name="MTable クラス"></a>
-### 2.3.29 MTable クラス
+### 2.3.28 MTable クラス
 
 **Remarks**
 
@@ -20,7 +20,7 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 ---
 <a name="PromoteHeaders"></a>
-#### 2.3.29.1 PromoteHeaders(MFile)
+#### 2.3.28.1 PromoteHeaders(MFile)
 
 **Syntax**
 
@@ -52,7 +52,7 @@ Contentsメソッド<br>
 
 ---
 <a name="InsertRows"></a>
-#### 2.3.29.2 InsertRows(MTable)
+#### 2.3.28.2 InsertRows(MTable)
 
 **Syntax**
 
@@ -85,7 +85,7 @@ InsertRowsメソッド<br>
 
 ---
 <a name="TransformColumnTypes"></a>
-#### 2.3.29.3 TransformColumnTypes(MTable)
+#### 2.3.28.3 TransformColumnTypes(MTable)
 
 **Syntax**
 
@@ -117,7 +117,7 @@ TransformColumnTypesメソッド<br>
 
 ---
 <a name="Skip"></a>
-#### 2.3.29.4 Skip(MTable)
+#### 2.3.28.4 Skip(MTable)
 
 **Syntax**
 
@@ -148,7 +148,7 @@ Skipメソッド<br>
 
 ---
 <a name="ToString"></a>
-#### 2.3.29.5 ToString(MTable)
+#### 2.3.28.5 ToString(MTable)
 
 **Syntax**
 

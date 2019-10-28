@@ -1,5 +1,5 @@
 <a name="MCsv クラス"></a>
-### 2.3.25 MCsv クラス
+### 2.3.24 MCsv クラス
 
 **Remarks**
 
@@ -20,7 +20,7 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 ---
 <a name="Document"></a>
-#### 2.3.25.1 Document(MCsv)
+#### 2.3.24.1 Document(MCsv)
 
 **Syntax**
 

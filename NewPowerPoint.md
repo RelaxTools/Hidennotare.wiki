@@ -1,5 +1,5 @@
 <a name="NewPowerPoint クラス"></a>
-### 2.3.33 NewPowerPoint クラス
+### 2.3.32 NewPowerPoint クラス
 
 **Remarks**
 

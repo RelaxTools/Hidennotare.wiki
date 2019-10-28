@@ -7,9 +7,17 @@
 指定された文字列から１文字ずつ処理を行う。<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
-**Implements**
+**Dependent**
 
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+- ICharCursorParam クラス
+- ICursor クラス
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 **Sample**
 
@@ -56,7 +64,7 @@ Set ret = CharCursor.CreateObject(Source)
 
 |Name|Data type|Description|
 ---|---|---
-|ret|Object|新しいインスタンス(CharCursor)|
+|ret|Object|新しいインスタンス(ICursor)|
 
 **Remarks**
 
@@ -71,43 +79,8 @@ Set ret = CharCursor.CreateObject(Source)
 * None
 
 ---
-<a name="GetCursor"></a>
-#### 2.3.4.2 GetCursor(CharCursor)
-
-**Syntax**
-
-```
-Set var = expression.GetCursor()
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|CharCursor|CharCursorインスタンスを指定します。|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|var|ICursor|ICursor I/F を返却|
-
-**Remarks**
-
-CharCursorのメソッドです。<br>
-ICursor インターフェースを取得
-
-**Example**
-
-* None
-
-**See also**
-
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-
----
 <a name="Eof"></a>
-#### 2.3.4.3 Eof(ICursor I/F)
+#### 2.3.4.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -142,7 +115,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.4.4 MoveFirst(ICursor I/F)
+#### 2.3.4.3 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -175,7 +148,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.4.5 MoveNext(ICursor I/F)
+#### 2.3.4.4 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -208,7 +181,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="Item"></a>
-#### 2.3.4.6 Item(ICursor I/F)
+#### 2.3.4.5 Item(ICursor I/F)
 
 **Syntax**
 

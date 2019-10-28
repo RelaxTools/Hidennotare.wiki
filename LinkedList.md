@@ -1,5 +1,5 @@
 <a name="LinkedList クラス"></a>
-### 2.3.22 LinkedList クラス
+### 2.3.21 LinkedList クラス
 
 **Remarks**
 
@@ -54,7 +54,7 @@
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.22.1 コンストラクタ(1) Collection
+#### 2.3.21.1 コンストラクタ(1) Collection
 
 **Syntax**
 
@@ -88,7 +88,7 @@ Set ret = LinkedList.CreateObject(collection)
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.22.2 コンストラクタ(2) Array
+#### 2.3.21.2 コンストラクタ(2) Array
 
 **Syntax**
 
@@ -122,7 +122,7 @@ Set ret = LinkedList.CreateObject(Array)
 
 ---
 <a name="Clear"></a>
-#### 2.3.22.3 Clear(IList I/F)
+#### 2.3.21.3 Clear(IList I/F)
 
 **Syntax**
 
@@ -155,7 +155,7 @@ LinkedListの全項目をクリアします。
 
 ---
 <a name="Add"></a>
-#### 2.3.22.4 Add(IList I/F)
+#### 2.3.21.4 Add(IList I/F)
 
 **Syntax**
 
@@ -189,7 +189,7 @@ LinkedList に項目を追加する。
 
 ---
 <a name="Insert"></a>
-#### 2.3.22.5 Insert(IList I/F)
+#### 2.3.21.5 Insert(IList I/F)
 
 **Syntax**
 
@@ -224,7 +224,7 @@ LinkedList の指定位置に項目を追加する。
 
 ---
 <a name="Count"></a>
-#### 2.3.22.6 Count(IList I/F)
+#### 2.3.21.6 Count(IList I/F)
 
 **Syntax**
 
@@ -259,7 +259,7 @@ LinkedList 要素数を返却
 
 ---
 <a name="Item"></a>
-#### 2.3.22.7 Item(IList I/F)
+#### 2.3.21.7 Item(IList I/F)
 
 **Syntax**
 
@@ -295,7 +295,7 @@ LinkedList の指定位置の項目を取得
 
 ---
 <a name="RemoveAt"></a>
-#### 2.3.22.8 RemoveAt(IList I/F)
+#### 2.3.21.8 RemoveAt(IList I/F)
 
 **Syntax**
 
@@ -329,7 +329,7 @@ LinkedList の指定位置の項目を削除
 
 ---
 <a name="Sort"></a>
-#### 2.3.22.9 Sort(IList I/F)
+#### 2.3.21.9 Sort(IList I/F)
 
 **Syntax**
 
@@ -363,7 +363,7 @@ LinkedList の指定位置の項目を削除
 
 ---
 <a name="ToArray"></a>
-#### 2.3.22.10 ToArray(IList I/F)
+#### 2.3.21.10 ToArray(IList I/F)
 
 **Syntax**
 
@@ -398,7 +398,7 @@ LinkedList を１～２次元配列に変換
 
 ---
 <a name="ToCollection"></a>
-#### 2.3.22.11 ToCollection(IList I/F)
+#### 2.3.21.11 ToCollection(IList I/F)
 
 **Syntax**
 
@@ -433,7 +433,7 @@ LinkedList をCollectionに変換
 
 ---
 <a name="ToString"></a>
-#### 2.3.22.12 ToString(IList I/F)
+#### 2.3.21.12 ToString(IList I/F)
 
 **Syntax**
 
@@ -468,7 +468,7 @@ LinkedList をJSONに変換
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.22.13 GetCursor(IList I/F)
+#### 2.3.21.13 GetCursor(IList I/F)
 
 **Syntax**
 
@@ -504,7 +504,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.22.14 Eof(ICursor I/F)
+#### 2.3.21.14 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -539,7 +539,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.22.15 Item(ICursor I/F)
+#### 2.3.21.15 Item(ICursor I/F)
 
 **Syntax**
 
@@ -574,7 +574,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.22.16 MoveFirst(ICursor I/F)
+#### 2.3.21.16 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -607,7 +607,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.22.17 MoveNext(ICursor I/F)
+#### 2.3.21.17 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -640,7 +640,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="NewInstance"></a>
-#### 2.3.22.18 NewInstance(INewInstance I/F)
+#### 2.3.21.18 NewInstance(INewInstance I/F)
 
 **Syntax**
 
@@ -676,7 +676,7 @@ INewInstance I/F のメソッドです。<br>
 
 ---
 <a name="CopyToListbox"></a>
-#### 2.3.22.19 CopyToListbox(LinkedList)
+#### 2.3.21.19 CopyToListbox(LinkedList)
 
 **Syntax**
 
@@ -720,7 +720,7 @@ ListBox/ComboBoxのTagにLinkedListのレコードを対応づけるフィール
 
 ---
 <a name="CopyToListObject"></a>
-#### 2.3.22.20 CopyToListObject(LinkedList)
+#### 2.3.21.20 CopyToListObject(LinkedList)
 
 **Syntax**
 
@@ -784,7 +784,7 @@ End Sub
 
 ---
 <a name="CopyToRange"></a>
-#### 2.3.22.21 CopyToRange(LinkedList)
+#### 2.3.21.21 CopyToRange(LinkedList)
 
 **Syntax**
 
@@ -822,7 +822,7 @@ ListobjectにLinkedListのレコードを対応づける列名が必須。<br>
 
 ---
 <a name="GetIList"></a>
-#### 2.3.22.22 GetIList(LinkedList)
+#### 2.3.21.22 GetIList(LinkedList)
 
 **Syntax**
 

@@ -12,6 +12,7 @@ http://www.kasai.fm/wiki/rfc4180jp
 
 * [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
 * [IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)
+* [IFileParameter](https://github.com/RelaxTools/Hidennotare/wiki/IFileParameter)
 * [TextWriter](https://github.com/RelaxTools/Hidennotare/wiki/TextWriter)
 
 **History**
@@ -19,6 +20,7 @@ http://www.kasai.fm/wiki/rfc4180jp
 |Date|Version|Note|
 |---|---|---|
 |2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 ---
 <a name="コンストラクタ"></a>
@@ -137,38 +139,6 @@ expression.Flush(Args)
 今までAppendで出力されたデータを強制的に保存します。<br>
 インスタンスをモジュールレベルにするなど、長い間Appendしなしなかった場合に確実に保存される保証がありません。<br>
 長い間Openしたままにする場合には、定期的にFlushしてください。<br>
-
-**Example**
-
-* None
-
-**See also**
-
-* None
-
----
-<a name="GetIWriter"></a>
-#### 2.3.11.4 GetIWriter(CsvWriter)
-
-**Syntax**
-
-```
-Set i/f = obj.GetIWriter()
-```
-
-**Parameters**
-
-* None
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|i/f|IWriter|IWriter インターフェース(CsvWriter)を返却|
-
-**Remarks**
-
-IWriterインターフェース返却メソッド<br>
 
 **Example**
 

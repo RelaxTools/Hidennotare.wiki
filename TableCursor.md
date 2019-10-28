@@ -1,14 +1,22 @@
 <a name="TableCursor クラス"></a>
-### 2.3.50 TableCursor クラス
+### 2.3.49 TableCursor クラス
 
 **Remarks**
 
 テーブル(ListObject)読み込みクラス<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
-**Implements**
+**Dependent**
 
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+- ITableCursorParam クラス
+- ICursor クラス
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 **Sample**
 
@@ -23,7 +31,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.50.1 コンストラクタ
+#### 2.3.49.1 コンストラクタ
 
 **Syntax**
 
@@ -41,7 +49,7 @@ Set return = TableCursor.CreateObject(listobject)
 
 |Name|Data type|Description|
 ---|---|---
-|return|Object|新しいインスタンス(TableCursor)|
+|return|Object|新しいインスタンス(ICursor)|
 
 **Remarks**
 
@@ -56,43 +64,8 @@ Set return = TableCursor.CreateObject(listobject)
 * None
 
 ---
-<a name="GetCursor"></a>
-#### 2.3.50.2 GetCursor(TableCursor)
-
-**Syntax**
-
-```
-Set var = expression.GetCursor()
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|TableCursor|TableCursorインスタンスを指定します。|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|var|ICursor|ICursor I/F を返却|
-
-**Remarks**
-
-TableCursorのメソッドです。<br>
-ICursor インターフェースを取得
-
-**Example**
-
-* None
-
-**See also**
-
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-
----
 <a name="Eof"></a>
-#### 2.3.50.3 Eof(ICursor I/F)
+#### 2.3.49.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -127,7 +100,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.50.4 Item(ICursor I/F)
+#### 2.3.49.3 Item(ICursor I/F)
 
 **Syntax**
 
@@ -162,7 +135,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.50.5 MoveFirst(ICursor I/F)
+#### 2.3.49.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -195,7 +168,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.50.6 MoveNext(ICursor I/F)
+#### 2.3.49.5 MoveNext(ICursor I/F)
 
 **Syntax**
 

@@ -1,15 +1,23 @@
 <a name="RangeCursor クラス"></a>
-### 2.3.41 RangeCursor クラス
+### 2.3.40 RangeCursor クラス
 
 **Remarks**
 
 Range読み込みクラス<br>
-指定されたRangeから１アイテムずつ処理を行う。<br>
+指定されたRangeから１行ずつ処理を行う。<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
-**Implements**
+**Dependent**
 
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+- IRangeCursorParam クラス
+- ICursor クラス
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 **Sample**
 
@@ -27,7 +35,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.41.1 コンストラクタ
+#### 2.3.40.1 コンストラクタ
 
 **Syntax**
 
@@ -45,7 +53,7 @@ Set return = RangeCursor.CreateObject(range)
 
 |Name|Data type|Description|
 ---|---|---
-|return|Object|新しいインスタンス(RangeCursor)|
+|return|Object|新しいインスタンス(ICursor)|
 
 **Remarks**
 
@@ -60,42 +68,8 @@ Set return = RangeCursor.CreateObject(range)
 * None
 
 ---
-<a name="GetCursor"></a>
-#### 2.3.41.2 GetCursor(RangeCursor)
-
-**Syntax**
-
-```
-Set var = expression.GetCursor()
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|RangeCursor|RangeCursorインスタンスを指定します。|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|var|ICursor|ICursor I/F を返却|
-
-**Remarks**
-
-ICursor インターフェースを取得
-
-**Example**
-
-* None
-
-**See also**
-
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-
----
 <a name="Eof"></a>
-#### 2.3.41.3 Eof(ICursor I/F)
+#### 2.3.40.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -130,7 +104,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.41.4 Item(ICursor I/F)
+#### 2.3.40.3 Item(ICursor I/F)
 
 **Syntax**
 
@@ -165,7 +139,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.41.5 MoveNext(ICursor I/F)
+#### 2.3.40.4 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -198,7 +172,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.41.6 MoveFirst(ICursor I/F)
+#### 2.3.40.5 MoveFirst(ICursor I/F)
 
 **Syntax**
 

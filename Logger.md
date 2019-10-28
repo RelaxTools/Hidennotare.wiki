@@ -1,5 +1,5 @@
 <a name="Logger クラス"></a>
-### 2.3.23 Logger クラス
+### 2.3.22 Logger クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@
 
 ---
 <a name="LogTrace"></a>
-#### 2.3.23.1 LogTrace(Logger)
+#### 2.3.22.1 LogTrace(Logger)
 
 **Syntax**
 
@@ -47,7 +47,7 @@ Logger.LogTrace(message, [param])
 
 ---
 <a name="LogInfo"></a>
-#### 2.3.23.2 LogInfo(Logger)
+#### 2.3.22.2 LogInfo(Logger)
 
 **Syntax**
 
@@ -76,7 +76,7 @@ Logger.LogInfo(message, [param])
 
 ---
 <a name="LogWarn"></a>
-#### 2.3.23.3 LogWarn(Logger)
+#### 2.3.22.3 LogWarn(Logger)
 
 **Syntax**
 
@@ -105,7 +105,7 @@ Logger.LogWarn(message, [param])
 
 ---
 <a name="LogFatal"></a>
-#### 2.3.23.4 LogFatal(Logger)
+#### 2.3.22.4 LogFatal(Logger)
 
 **Syntax**
 
@@ -134,7 +134,7 @@ Logger.LogFatal(message, [param])
 
 ---
 <a name="LogBegin"></a>
-#### 2.3.23.5 LogBegin(Logger)
+#### 2.3.22.5 LogBegin(Logger)
 
 **Syntax**
 
@@ -164,7 +164,7 @@ Logger.LogBegin(level, message, [param])
 
 ---
 <a name="LogFinish"></a>
-#### 2.3.23.6 LogFinish(Logger)
+#### 2.3.22.6 LogFinish(Logger)
 
 **Syntax**
 
@@ -194,7 +194,7 @@ Logger.LogFinish(level, message, [param])
 
 ---
 <a name="LogFlash"></a>
-#### 2.3.23.7 LogFlash(Logger)
+#### 2.3.22.7 LogFlash(Logger)
 
 **Syntax**
 
@@ -220,7 +220,7 @@ Logger.LogFlash()
 
 ---
 <a name="Level"></a>
-#### 2.3.23.8 Level(Logger)
+#### 2.3.22.8 Level(Logger)
 
 **Syntax**
 

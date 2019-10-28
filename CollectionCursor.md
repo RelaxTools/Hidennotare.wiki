@@ -7,9 +7,17 @@
 指定されたコレクションから１アイテムずつ処理を行う。<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
-**Implements**
+**Dependent**
 
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
+- ICollectionCursorParam クラス
+- ICursor クラス
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2018-12-06|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 **Sample**
 
@@ -59,7 +67,7 @@ Set ret = CollectionCursor.CreateObject(collection)
 
 |Name|Data type|Description|
 ---|---|---
-|ret|Object|新しいインスタンス(CollectionCursor)|
+|ret|Object|新しいインスタンス(ICursor)|
 
 **Remarks**
 
@@ -74,44 +82,8 @@ Set ret = CollectionCursor.CreateObject(collection)
 * None
 
 ---
-<a name="GetCursor"></a>
-#### 2.3.7.2 GetCursor(IList I/F)
-
-**Syntax**
-
-```
-Set var = expression.GetCursor()
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|IList|IList I/F を指定します。|
-
-**Return Value**
-
-|Name|Data type|Description|
----|---|---
-|var|ICursor|ICursor I/F を返却|
-
-**Remarks**
-
-IList I/F のメソッドです。<br>
-ICursor インターフェースを取得
-
-**Example**
-
-* None
-
-**See also**
-
-* [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
-* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
-
----
 <a name="Eof"></a>
-#### 2.3.7.3 Eof(ICursor I/F)
+#### 2.3.7.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -146,7 +118,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.7.4 Item(ICursor I/F)
+#### 2.3.7.3 Item(ICursor I/F)
 
 **Syntax**
 
@@ -181,7 +153,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.7.5 MoveFirst(ICursor I/F)
+#### 2.3.7.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -214,7 +186,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.7.6 MoveNext(ICursor I/F)
+#### 2.3.7.5 MoveNext(ICursor I/F)
 
 **Syntax**
 

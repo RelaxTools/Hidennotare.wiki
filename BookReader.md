@@ -11,13 +11,15 @@ With BookReader.CreateObject(ファイル名, 読み取り専用, Applicationオ
 
 **Dependent**
 
-* None
+* [IBookReader](https://github.com/RelaxTools/Hidennotare/wiki/IBookReader)
+* [IBookReaderParam](https://github.com/RelaxTools/Hidennotare/wiki/IBookReaderParam)
 
 **History**
 
 |Date|Version|Note|
 |---|---|---|
 |2019-01-01|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
 
 ---
 <a name="コンストラクタ"></a>
@@ -75,7 +77,7 @@ End With
 
 ---
 <a name="VisibleSheets"></a>
-#### 2.3.2.2 VisibleSheets
+#### 2.3.2.2 VisibleSheets(IBookReader I/F)
 
 **Syntax**
 
@@ -108,7 +110,7 @@ Set col = object.VisibleSheets()
 
 ---
 <a name="Save"></a>
-#### 2.3.2.3 Save
+#### 2.3.2.3 Save(IBookReader I/F)
 
 **Syntax**
 

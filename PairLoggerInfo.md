@@ -1,5 +1,5 @@
 <a name="PairLoggerInfo クラス"></a>
-### 2.3.38 PairLoggerInfo クラス
+### 2.3.37 PairLoggerInfo クラス
 
 **Remarks**
 
@@ -19,9 +19,11 @@ Set PL = PairLoggerInfo.CreateObject(TypeName(Me) & ".FileSearchEx")
 **Dependent**
 
 * [Logger](https://github.com/RelaxTools/Hidennotare/wiki/Logger)
+* [PairLoggerInfo](https://github.com/RelaxTools/Hidennotare/wiki/PairLoggerInfo)
 
 **History**
 
 |Date|Version|Note|
 |---|---|---|
 |2019-05-22|Ver.1.0.0|新規作成|
+|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|

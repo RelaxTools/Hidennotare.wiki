@@ -1,5 +1,5 @@
 <a name="INewInstance インターフェイス"></a>
-### 2.2.6 INewInstance インターフェイス
+### 2.2.11 INewInstance インターフェイス
 
 **Remarks**
 

@@ -1,5 +1,5 @@
 <a name="OneTimeSpeedBooster クラス"></a>
-### 2.3.35 OneTimeSpeedBooster クラス
+### 2.3.34 OneTimeSpeedBooster クラス
 
 **Remarks**
 

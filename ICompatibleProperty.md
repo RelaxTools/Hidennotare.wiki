@@ -1,5 +1,5 @@
 <a name="ICompatibleProperty インターフェイス"></a>
-### 2.2.2 ICompatibleProperty インターフェイス
+### 2.2.6 ICompatibleProperty インターフェイス
 
 **Remarks**
 
