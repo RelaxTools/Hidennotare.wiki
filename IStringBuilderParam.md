@@ -1,5 +1,5 @@
 <a name="IStringBuilderParam インターフェイス"></a>
-### 2.2.17 IStringBuilderParam インターフェイス
+### 2.2.18 IStringBuilderParam インターフェイス
 
 **Remarks**
 

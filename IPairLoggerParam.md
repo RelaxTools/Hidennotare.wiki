@@ -1,5 +1,5 @@
 <a name="IPairLoggerParam インターフェイス"></a>
-### 2.2.12 IPairLoggerParam インターフェイス
+### 2.2.13 IPairLoggerParam インターフェイス
 
 **Remarks**
 

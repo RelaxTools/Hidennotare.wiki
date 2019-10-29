@@ -9,7 +9,7 @@ Textファイル書込みクラス<br>
 **Dependent**
 
 * [IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)
-* [IFileParameter](https://github.com/RelaxTools/Hidennotare/wiki/IFileParameter)
+* [ITextWriterParam](https://github.com/RelaxTools/Hidennotare/wiki/ITextWriterParam)
 
 **History**
 
@@ -47,7 +47,7 @@ Set ret = TextWriter.CreateObject(
 
 |Name|Data type|Description|
 ---|---|---
-|ret|Object|新しいインスタンス(TextWriter)|
+|ret|Object|新しいインスタンス(IWriter)|
 
 **Remarks**
 

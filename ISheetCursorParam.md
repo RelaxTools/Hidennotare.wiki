@@ -1,5 +1,5 @@
 <a name="ISheetCursorParam インターフェイス"></a>
-### 2.2.15 ISheetCursorParam インターフェイス
+### 2.2.16 ISheetCursorParam インターフェイス
 
 **Remarks**
 

@@ -1,5 +1,5 @@
 <a name="ITableCursorParam インターフェイス"></a>
-### 2.2.18 ITableCursorParam インターフェイス
+### 2.2.19 ITableCursorParam インターフェイス
 
 **Remarks**
 

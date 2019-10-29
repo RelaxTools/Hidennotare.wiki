@@ -12,7 +12,7 @@ http://www.kasai.fm/wiki/rfc4180jp<br>
 
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 * [IReader](https://github.com/RelaxTools/Hidennotare/wiki/IReader)
-* [IFileParameter](https://github.com/RelaxTools/Hidennotare/wiki/IFileParameter)
+* [ICsvReaderParam](https://github.com/RelaxTools/Hidennotare/wiki/ICsvReaderParam)
 * [TextReader](https://github.com/RelaxTools/Hidennotare/wiki/TextReader)
 
 **History**
@@ -129,44 +129,8 @@ set ret = expression.ReadAll
 * None
 
 ---
-<a name="Paste"></a>
-#### 2.3.3.3 Paste(CSvReader)
-
-**Syntax**
-
-```
-expression.Paste(TopLeft, Fields , [Header = None])
-```
-
-**Parameters**
-
-|Name|Required/Optional|Data type|Description|
----|---|---|---
-|expression|必須|CsvReader|CsvReaderのインスタンスを指定|
-|TopLeft|必須|Range|基準となる左上のセルを指定|
-|Fields|必須|IDictionary|フィールド名を設定したIDictionary I/F に対応したクラスを指定|
-|Header|省略可|CsvReaderHeaderConstants|AddHedder:ヘッダを追加/UseFirstRow:1行目をヘッダにする/None:ヘッダ無し<br>デフォルトNone|
-
-**Return Value**
-
-* None
-
-**Remarks**
-
-シート貼り付け<br>
-読み込んだCSVをシートに貼り付けます。<br>
-
-**Example**
-
-* None
-
-**See also**
-
-* None
-
----
 <a name="Eof"></a>
-#### 2.3.3.4 Eof(ICursor I/F)
+#### 2.3.3.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -201,7 +165,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.3.5 Item(ICursor I/F)
+#### 2.3.3.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -236,7 +200,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.3.6 MoveFirst(ICursor I/F)
+#### 2.3.3.5 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -269,7 +233,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.3.7 MoveNext(ICursor I/F)
+#### 2.3.3.6 MoveNext(ICursor I/F)
 
 **Syntax**
 

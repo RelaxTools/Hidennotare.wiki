@@ -9,8 +9,9 @@ TextReaderクラス<br>
 
 **Dependent**
 
-- IReader クラス
-- ICursor クラス
+- IReader
+- ITextReaderParam
+- ICursor
 
 **History**
 

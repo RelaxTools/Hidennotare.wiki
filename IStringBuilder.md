@@ -1,5 +1,5 @@
 <a name="IStringBuilder インターフェイス"></a>
-### 2.2.16 IStringBuilder インターフェイス
+### 2.2.17 IStringBuilder インターフェイス
 
 **Remarks**
 

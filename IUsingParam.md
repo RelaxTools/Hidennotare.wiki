@@ -1,5 +1,5 @@
 <a name="IUsingParam インターフェイス"></a>
-### 2.2.21 IUsingParam インターフェイス
+### 2.2.24 IUsingParam インターフェイス
 
 **Remarks**
 

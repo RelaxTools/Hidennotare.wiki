@@ -1,5 +1,5 @@
 <a name="IRangeCursorParam インターフェイス"></a>
-### 2.2.13 IRangeCursorParam インターフェイス
+### 2.2.14 IRangeCursorParam インターフェイス
 
 **Remarks**
 

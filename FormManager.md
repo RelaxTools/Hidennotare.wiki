@@ -18,6 +18,8 @@ IUsing I/F にて 処理開始/終了を自動化可能。<br>
 **Dependent**
 
 * [IUsing](https://github.com/RelaxTools/Hidennotare/wiki/IUsing)
+* [IFormManager](https://github.com/RelaxTools/Hidennotare/wiki/IFormManager)
+* [IFormManagerParam](https://github.com/RelaxTools/Hidennotare/wiki/IFormManagerParam)
 
 **History**
 

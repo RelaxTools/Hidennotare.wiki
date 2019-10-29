@@ -1,5 +1,5 @@
 <a name="IWriter インターフェイス"></a>
-### 2.2.22 IWriter インターフェイス
+### 2.2.25 IWriter インターフェイス
 
 **Remarks**
 

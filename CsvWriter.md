@@ -12,7 +12,7 @@ http://www.kasai.fm/wiki/rfc4180jp
 
 * [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
 * [IWriter](https://github.com/RelaxTools/Hidennotare/wiki/IWriter)
-* [IFileParameter](https://github.com/RelaxTools/Hidennotare/wiki/IFileParameter)
+* [ICsvWriterParam](https://github.com/RelaxTools/Hidennotare/wiki/ICsvWriterParam)
 * [TextWriter](https://github.com/RelaxTools/Hidennotare/wiki/TextWriter)
 
 **History**
@@ -52,7 +52,7 @@ Set ret = CsvWriter.CreateObject(FileName,
 
 |Name|Data type|Description|
 ---|---|---
-|ret|Object|新しいインスタンス(CsvWriter)|
+|ret|Object|新しいインスタンス(IWriter)|
 
 **Remarks**
 
