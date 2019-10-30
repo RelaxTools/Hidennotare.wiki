@@ -28,9 +28,9 @@ With BookReader.CreateObject(ファイル名, 読み取り専用, Applicationオ
 **Syntax**
 
 ```
-Set ret = BookReader.CreateObject(FileName,
-                                 [Readonly = True],
-                                 [Application = Excel.Application])
+Set objct = BookReader.CreateObject(FileName,
+                                   [Readonly = True],
+                                   [Application = Excel.Application])
 ```
 
 **Parameters**
@@ -45,7 +45,7 @@ Set ret = BookReader.CreateObject(FileName,
 
 |Name|Data type|Description|
 ---|---|---
-|ret|BookReader|新しいインスタンス(BookReader)|
+|objct|IBookReader|新しいインスタンス(IBookReader)|
 
 **Remarks**
 

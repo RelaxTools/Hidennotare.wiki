@@ -1,5 +1,5 @@
 <a name="CoreEx クラス"></a>
-### 2.3.10 CoreEx クラス
+### 2.3.9 CoreEx クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@ ArrayList/Dictionary等のオブジェクトに依存する便利メソッド等
 
 ---
 <a name="CastICompatibleProperty"></a>
-#### 2.3.10.1 CastICompatibleProperty
+#### 2.3.9.1 CastICompatibleProperty
 
 **Syntax**
 
@@ -51,7 +51,7 @@ ICompatibleProperty変換<br>
 
 ---
 <a name="IlistToListbox"></a>
-#### 2.3.10.2 IlistToListbox(CoreEx)
+#### 2.3.9.2 IlistToListbox(CoreEx)
 
 **Syntax**
 
@@ -97,7 +97,7 @@ ListBox/ComboBoxのTagにArrayListのレコードを対応づけるフィール�
 
 ---
 <a name="IListToListObject"></a>
-#### 2.3.10.3 IListToListObject(CoreEx)
+#### 2.3.9.3 IListToListObject(CoreEx)
 
 **Syntax**
 
@@ -133,7 +133,7 @@ ListobjectにArrayListのレコードを対応づける列名が必須。<br>
 
 ---
 <a name="IListToRange"></a>
-#### 2.3.10.4 IListToRange(CoreEx)
+#### 2.3.9.4 IListToRange(CoreEx)
 
 **Syntax**
 
@@ -171,7 +171,7 @@ ArrayListをシートへ貼り付ける<br>
 
 ---
 <a name="IDictionaryToListbox"></a>
-#### 2.3.10.5 IDictionaryToListbox(CoreEx)
+#### 2.3.9.5 IDictionaryToListbox(CoreEx)
 
 **Syntax**
 
@@ -216,7 +216,7 @@ ListBox/ComboBoxのTagにDictionaryのレコードを対応づけるフィール
 
 ---
 <a name="IDictionaryToListObject"></a>
-#### 2.3.10.6 IDictionaryToListObject(CoreEx)
+#### 2.3.9.6 IDictionaryToListObject(CoreEx)
 
 **Syntax**
 

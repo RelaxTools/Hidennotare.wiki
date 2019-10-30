@@ -1,5 +1,5 @@
 <a name="Graphics クラス"></a>
-### 2.3.19 Graphics クラス
+### 2.3.18 Graphics クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ PNG形式の読み込み書き込みが行えるクラス<br>
 
 ---
 <a name="LoadPicture"></a>
-#### 2.3.19.1 LoadPicture(Graphics)
+#### 2.3.18.1 LoadPicture(Graphics)
 
 **Syntax**
 
@@ -50,7 +50,7 @@ Set var = Graphics.LoadPicture(filename)
 
 ---
 <a name="SavePicture"></a>
-#### 2.3.19.2 SavePicture(Graphics)
+#### 2.3.18.2 SavePicture(Graphics)
 
 **Syntax**
 

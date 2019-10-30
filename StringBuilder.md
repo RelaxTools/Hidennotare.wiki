@@ -1,5 +1,5 @@
 <a name="StringBuilder クラス"></a>
-### 2.3.48 StringBuilder クラス
+### 2.3.46 StringBuilder クラス
 
 **Remarks**
 
@@ -25,7 +25,7 @@ Debug.Print SB.ToString
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.48.1 コンストラクタ
+#### 2.3.46.1 コンストラクタ
 
 **Syntax**
 
@@ -70,7 +70,7 @@ Next
 
 ---
 <a name="Clear"></a>
-#### 2.3.48.2 Clear(IStringBuilder I/F)
+#### 2.3.46.2 Clear(IStringBuilder I/F)
 
 **Syntax**
 
@@ -103,7 +103,7 @@ expression.Clear()
 
 ---
 <a name="Append"></a>
-#### 2.3.48.3 Append(IStringBuilder I/F)
+#### 2.3.46.3 Append(IStringBuilder I/F)
 
 **Syntax**
 
@@ -158,7 +158,7 @@ Debug.Print SB.ToString
 
 ---
 <a name="ToString"></a>
-#### 2.3.48.4 ToString(IStringBuilder I/F)
+#### 2.3.46.4 ToString(IStringBuilder I/F)
 
 **Syntax**
 
@@ -232,7 +232,7 @@ Debug.Print SB.ToString(",","[","]")
 
 ---
 <a name="ToArray"></a>
-#### 2.3.48.5 ToArray(IStringBuilder I/F)
+#### 2.3.46.5 ToArray(IStringBuilder I/F)
 
 **Syntax**
 
@@ -282,7 +282,7 @@ B
 
 ---
 <a name="Length"></a>
-#### 2.3.48.6 Length(IStringBuilder I/F)
+#### 2.3.46.6 Length(IStringBuilder I/F)
 
 **Syntax**
 
@@ -332,7 +332,7 @@ Debug.Print SB.Length
 
 ---
 <a name="Replace"></a>
-#### 2.3.48.7 Replace(IStringBuilder I/F)
+#### 2.3.46.7 Replace(IStringBuilder I/F)
 
 **Syntax**
 

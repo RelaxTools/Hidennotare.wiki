@@ -1,5 +1,5 @@
 <a name="TableCursor クラス"></a>
-### 2.3.49 TableCursor クラス
+### 2.3.47 TableCursor クラス
 
 **Remarks**
 
@@ -31,7 +31,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.49.1 コンストラクタ
+#### 2.3.47.1 コンストラクタ
 
 **Syntax**
 
@@ -65,7 +65,7 @@ Set return = TableCursor.CreateObject(listobject)
 
 ---
 <a name="Eof"></a>
-#### 2.3.49.2 Eof(ICursor I/F)
+#### 2.3.47.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -100,7 +100,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.49.3 Item(ICursor I/F)
+#### 2.3.47.3 Item(ICursor I/F)
 
 **Syntax**
 
@@ -135,7 +135,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.49.4 MoveFirst(ICursor I/F)
+#### 2.3.47.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -168,7 +168,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.49.5 MoveNext(ICursor I/F)
+#### 2.3.47.5 MoveNext(ICursor I/F)
 
 **Syntax**
 

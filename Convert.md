@@ -1,5 +1,5 @@
 <a name="Convert クラス"></a>
-### 2.3.8 Convert クラス
+### 2.3.7 Convert クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@
 
 ---
 <a name="FromUTF8"></a>
-#### 2.3.8.1 FromUTF8(Convert)
+#### 2.3.7.1 FromUTF8(Convert)
 
 **Syntax**
 
@@ -53,7 +53,7 @@ Byte型配列(UTF8)からString型(UTF16LE)に変換<br>
 
 ---
 <a name="ToUTF8"></a>
-#### 2.3.8.2 ToUTF8(Convert)
+#### 2.3.7.2 ToUTF8(Convert)
 
 **Syntax**
 
@@ -87,7 +87,7 @@ String型(UTF16LE)をByte型配列(UTF8)に変換<br>
 
 ---
 <a name="ToHiragana"></a>
-#### 2.3.8.3 ToHiragana(Convert)
+#### 2.3.7.3 ToHiragana(Convert)
 
 **Syntax**
 
@@ -121,7 +121,7 @@ UNICODE対応ひらがな→カタカナ変換<br>
 
 ---
 <a name="ToKatakana"></a>
-#### 2.3.8.4 ToKatakana(Convert)
+#### 2.3.7.4 ToKatakana(Convert)
 
 **Syntax**
 

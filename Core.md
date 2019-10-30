@@ -1,5 +1,5 @@
 <a name="Core クラス"></a>
-### 2.3.9 Core クラス
+### 2.3.8 Core クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@ Coreクラス<br>
 
 ---
 <a name="TryUbound"></a>
-#### 2.3.9.1 TryUbound
+#### 2.3.8.1 TryUbound
 
 **Syntax**
 
@@ -55,7 +55,7 @@ flg = Core.TryUBound(ary, idx, [dimension = 1])
 
 ---
 <a name="TryLBound"></a>
-#### 2.3.9.2 TryLBound
+#### 2.3.8.2 TryLBound
 
 **Syntax**
 
@@ -91,7 +91,7 @@ flg = Core.TryLBound(ary, idx, [dimension = 1])
 
 ---
 <a name="Escape"></a>
-#### 2.3.9.3 Escape(Core)
+#### 2.3.8.3 Escape(Core)
 
 **Syntax**
 
@@ -125,7 +125,7 @@ strBuf|必須|String|制御文字をエスケープする文字列を指定|
 
 ---
 <a name="Unescape"></a>
-#### 2.3.9.4 Unescape(Core)
+#### 2.3.8.4 Unescape(Core)
 
 **Syntax**
 

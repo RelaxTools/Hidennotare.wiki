@@ -1,5 +1,5 @@
 <a name="OrderedDictionary クラス"></a>
-### 2.3.35 OrderedDictionary クラス
+### 2.3.33 OrderedDictionary クラス
 
 **Remarks**
 
@@ -25,3 +25,39 @@ Set dic = New OrderedDictionary
 
 dic.Add Key, Value
 ```
+
+---
+<a name="コンストラクタ"></a>
+#### 2.3.33.1 コンストラクタ
+
+**Syntax**
+
+```
+Set obj = OrderdDictionary.CreateObject()
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|OrderdDictionary|必須|OrderdDictionary|OrderdDictionaryを指定|
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|obj|IDictionary|新しいインスタンス(IDictionary)|
+
+**Remarks**
+
+ OrderdDictionary を生成する場合
+
+**Example**
+
+* None
+
+**See also**
+
+* None
+
+---

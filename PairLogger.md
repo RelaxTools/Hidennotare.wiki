@@ -1,5 +1,5 @@
 <a name="PairLogger クラス"></a>
-### 2.3.36 PairLogger クラス
+### 2.3.34 PairLogger クラス
 
 **Remarks**
 
