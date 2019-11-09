@@ -53,7 +53,7 @@ Set SB = StringBuilder.CreateObject(Number)
 **Example**
 
 ```
-Dim SB As StringBuilder
+Dim SB As IStringBuilder
 
 Set SB = StringBuilder.CreateObject(3000)
 
