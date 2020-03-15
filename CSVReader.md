@@ -1,5 +1,5 @@
 <a name="CsvReader クラス"></a>
-### 2.3.3 CsvReader クラス
+### 2.3.4 CsvReader クラス
 
 **Remarks**
 
@@ -24,12 +24,12 @@ http://www.kasai.fm/wiki/rfc4180jp<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.3.1 コンストラクタ
+#### 2.3.4.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = CsvReader.CreateObject(
+Set ret = CsvReader.NewInstance(
                     FileName,
                     [NewLineCode = NewLineCodeConstants.CRLF],
                     [Encode = EncodeConstants.CP932],
@@ -67,7 +67,7 @@ Dim IC As ICursor
 
 strFile = "C:\Test.csv"
 
-Set IC = CsvReader.CreateObject(strFile)
+Set IC = CsvReader.NewInstance(strFile)
 
 Do Until IC.Eof
 
@@ -84,7 +84,7 @@ Dim IR As IReader
 
 strFile = "C:\Test.csv"
 
-Set IR = CsvReader.CreateObject(strFile)
+Set IR = CsvReader.NewInstance(strFile)
 
 Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなかった場合は文字列
 ```
@@ -95,7 +95,7 @@ Debug.Print IR.ReadAll '改行を指定した場合は配列、指定しなか�
 
 ---
 <a name="ReadAll"></a>
-#### 2.3.3.2 ReadAll(IReader I/F)
+#### 2.3.4.2 ReadAll(IReader I/F)
 
 **Syntax**
 
@@ -130,7 +130,7 @@ set ret = expression.ReadAll
 
 ---
 <a name="Eof"></a>
-#### 2.3.3.3 Eof(ICursor I/F)
+#### 2.3.4.3 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -165,7 +165,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.3.4 Item(ICursor I/F)
+#### 2.3.4.4 Item(ICursor I/F)
 
 **Syntax**
 
@@ -200,7 +200,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.3.5 MoveFirst(ICursor I/F)
+#### 2.3.4.5 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -233,7 +233,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.3.6 MoveNext(ICursor I/F)
+#### 2.3.4.6 MoveNext(ICursor I/F)
 
 **Syntax**
 

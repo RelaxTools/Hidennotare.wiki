@@ -1,5 +1,5 @@
 <a name="Dictionary クラス"></a>
-### 2.3.12 Dictionary クラス
+### 2.3.10 Dictionary クラス
 
 **Remarks**
 
@@ -27,7 +27,7 @@ Scripting.Dictionary のコンポジット（移譲）クラス。
 
 ```
 Dim dic As IDictionary
-Set dic = New Dictionary
+Set dic = Dictionary.NewInstance
 
 dic.Add Key, Value
 ```
@@ -40,17 +40,17 @@ dic.Add Key, Value
 * [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
 * [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
 * [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
-* [Convert](https://github.com/RelaxTools/Hidennotare/wiki/Convert)
+* [StringUtils](https://github.com/RelaxTools/Hidennotare/wiki/StringUtils)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.12.1 コンストラクタ
+#### 2.3.10.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set obj = Dictionary.CreateObject()
+Set obj = Dictionary.NewInstance()
 ```
 
 **Parameters**
@@ -80,7 +80,7 @@ Set obj = Dictionary.CreateObject()
 ---
 ---
 <a name="Add"></a>
-#### 2.3.12.2 Add(IDictionary I/F)
+#### 2.3.10.2 Add(IDictionary I/F)
 
 **Syntax**
 
@@ -115,7 +115,7 @@ Dictionary に項目を追加する。
 
 ---
 <a name="ContainsKey"></a>
-#### 2.3.12.3 ContainsKey(IDictionary I/F)
+#### 2.3.10.3 ContainsKey(IDictionary I/F)
 
 **Syntax**
 
@@ -151,7 +151,7 @@ Dictionary のキーの存在チェック
 
 ---
 <a name="Keys"></a>
-#### 2.3.12.4 Keys(IDictionary I/F)
+#### 2.3.10.4 Keys(IDictionary I/F)
 
 **Syntax**
 
@@ -186,7 +186,7 @@ Dictionary のキー情報を返却
 
 ---
 <a name="Count"></a>
-#### 2.3.12.5 Count(IDictionary I/F)
+#### 2.3.10.5 Count(IDictionary I/F)
 
 **Syntax**
 
@@ -221,7 +221,7 @@ Dictionary 要素数を返却
 
 ---
 <a name="Item"></a>
-#### 2.3.12.6 Item(IDictionary I/F)
+#### 2.3.10.6 Item(IDictionary I/F)
 
 **Syntax**
 
@@ -257,7 +257,7 @@ Dictionary の指定位置の項目を取得
 
 ---
 <a name="Item"></a>
-#### 2.3.12.7 Item(IDictionary I/F)
+#### 2.3.10.7 Item(IDictionary I/F)
 
 **Syntax**
 
@@ -293,7 +293,7 @@ Dictionary の指定キーの項目を設定
 
 ---
 <a name="Item"></a>
-#### 2.3.12.8 Item(IDictionary I/F)
+#### 2.3.10.8 Item(IDictionary I/F)
 
 **Syntax**
 
@@ -329,7 +329,7 @@ Dictionary の指定キーの項目を設定
 
 ---
 <a name="Remove"></a>
-#### 2.3.12.9 Remove(IDictionary I/F)
+#### 2.3.10.9 Remove(IDictionary I/F)
 
 **Syntax**
 
@@ -363,7 +363,7 @@ Dictionary の指定位置の項目を削除
 
 ---
 <a name="Clear"></a>
-#### 2.3.12.10 Clear(IDictionary I/F)
+#### 2.3.10.10 Clear(IDictionary I/F)
 
 **Syntax**
 
@@ -396,7 +396,7 @@ Dictionary の項目を全削除
 
 ---
 <a name="ToString"></a>
-#### 2.3.12.11 ToString(IDictionary I/F)
+#### 2.3.10.11 ToString(IDictionary I/F)
 
 **Syntax**
 
@@ -431,7 +431,7 @@ Dictionary をJSONに変換
 
 ---
 <a name="GetCursor"></a>
-#### 2.3.12.12 GetCursor(IDictionary I/F)
+#### 2.3.10.12 GetCursor(IDictionary I/F)
 
 **Syntax**
 
@@ -467,7 +467,7 @@ ICursor インターフェースを取得
 
 ---
 <a name="Eof"></a>
-#### 2.3.12.13 Eof(ICursor I/F)
+#### 2.3.10.13 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -502,7 +502,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.12.14 Item(ICursor I/F)
+#### 2.3.10.14 Item(ICursor I/F)
 
 **Syntax**
 
@@ -537,7 +537,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.12.15 MoveFirst(ICursor I/F)
+#### 2.3.10.15 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -570,7 +570,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.12.16 MoveNext(ICursor I/F)
+#### 2.3.10.16 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -603,7 +603,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="NewInstance"></a>
-#### 2.3.12.17 NewInstance(INewInstance I/F)
+#### 2.3.10.17 NewInstance(INewInstance I/F)
 
 **Syntax**
 
@@ -639,7 +639,7 @@ INewInstance I/F のメソッドです。<br>
 
 ---
 <a name="SetProperty"></a>
-#### 2.3.12.18 SetProperty(ICompatibleProperty I/F)
+#### 2.3.10.18 SetProperty(ICompatibleProperty I/F)
 
 **Syntax**
 
@@ -677,7 +677,7 @@ SetProperty I/F のメソッドです。<br>
 
 ---
 <a name="GetProperty"></a>
-#### 2.3.12.19 GetProperty(ICompatibleProperty I/F)
+#### 2.3.10.19 GetProperty(ICompatibleProperty I/F)
 
 **Syntax**
 

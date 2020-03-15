@@ -1,5 +1,5 @@
 <a name="FileIO クラス"></a>
-### 2.3.15 FileIO クラス
+### 2.3.13 FileIO クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ CreateObject しなくても使える FileSystemObject<br>
 
 ---
 <a name="FileExists"></a>
-#### 2.3.15.1 FileExists(FileIO)
+#### 2.3.13.1 FileExists(FileIO)
 
 **Syntax**
 
@@ -54,7 +54,7 @@ flg = FileIO.FileExists(strFile)
 
 ---
 <a name="FolderExists"></a>
-#### 2.3.15.2 FolderExists(FileIO)
+#### 2.3.13.2 FolderExists(FileIO)
 
 **Syntax**
 
@@ -89,7 +89,7 @@ boolean = FileIO.FolderExists(strFolder)
 
 ---
 <a name="GetFile"></a>
-#### 2.3.15.3 GetFile(FileIO)
+#### 2.3.13.3 GetFile(FileIO)
 
 **Syntax**
 
@@ -123,7 +123,7 @@ Set ret = FileIO.GetFile(strFile)
 
 ---
 <a name="GetFolder"></a>
-#### 2.3.15.4 GetFolder(FileIO)
+#### 2.3.13.4 GetFolder(FileIO)
 
 **Syntax**
 
@@ -157,7 +157,7 @@ Set ret = FileIO.GetFolder(strFolder)
 
 ---
 <a name="TempFolder"></a>
-#### 2.3.15.5 TempFolder(FileIO)
+#### 2.3.13.5 TempFolder(FileIO)
 
 **Syntax**
 
@@ -189,7 +189,7 @@ ret = FileIO.TempFolder()
 
 ---
 <a name="PrivateTempFolder"></a>
-#### 2.3.15.6 PrivateTempFolder(FileIO)
+#### 2.3.13.6 PrivateTempFolder(FileIO)
 
 **Syntax**
 
@@ -221,7 +221,7 @@ ret = FileIO.PrivateTempFolder()
 
 ---
 <a name="GetTempName"></a>
-#### 2.3.15.7 GetTempName(FileIO)
+#### 2.3.13.7 GetTempName(FileIO)
 
 **Syntax**
 
@@ -253,7 +253,7 @@ ret = FileIO.GetTempName()
 
 ---
 <a name="AppDataFolder"></a>
-#### 2.3.15.8 AppDataFolder(FileIO)
+#### 2.3.13.8 AppDataFolder(FileIO)
 
 **Syntax**
 
@@ -285,7 +285,7 @@ folder = FileIO.AppDataFolder()
 
 ---
 <a name="FileSearch"></a>
-#### 2.3.15.9 FileSearch(FileIO)
+#### 2.3.13.9 FileSearch(FileIO)
 
 **Syntax**
 
@@ -328,7 +328,7 @@ FileSearchExの方が高速で多機能です。<br>
 
 ---
 <a name="FileSearchEx"></a>
-#### 2.3.15.10 FileSearchEx(FileIO)
+#### 2.3.13.10 FileSearchEx(FileIO)
 
 **Syntax**
 
@@ -375,7 +375,7 @@ VBA.DIRは3桁以上の拡張子非対応、UNC非対応のため、Winddows API
 
 ---
 <a name="SearchTreeForFile"></a>
-#### 2.3.15.11 SearchTreeForFile(FileIO)
+#### 2.3.13.11 SearchTreeForFile(FileIO)
 
 **Syntax**
 
@@ -413,7 +413,7 @@ ret = FileIO.SearchTreeForFile(strPath, strFile)
 
 ---
 <a name="BuildPath"></a>
-#### 2.3.15.12 BuildPath(FileIO)
+#### 2.3.13.12 BuildPath(FileIO)
 
 **Syntax**
 
@@ -449,7 +449,7 @@ ret = FileIO.BuildPath(strPath, strFile)
 
 ---
 <a name="DeleteFile"></a>
-#### 2.3.15.13 DeleteFile(FileIO)
+#### 2.3.13.13 DeleteFile(FileIO)
 
 **Syntax**
 
@@ -482,7 +482,7 @@ FileIO.DeleteFile(strFile)
 
 ---
 <a name="TruncateFile"></a>
-#### 2.3.15.14 TruncateFile(FileIO)
+#### 2.3.13.14 TruncateFile(FileIO)
 
 **Syntax**
 
@@ -515,7 +515,7 @@ FileIO.TruncateFile(strFile)
 
 ---
 <a name="DeleteFolder"></a>
-#### 2.3.15.15 DeleteFolder(FileIO)
+#### 2.3.13.15 DeleteFolder(FileIO)
 
 **Syntax**
 
@@ -548,7 +548,7 @@ FileIO.DeleteFolder(strPath)
 
 ---
 <a name="ClearFolder"></a>
-#### 2.3.15.16 ClearFolder(FileIO)
+#### 2.3.13.16 ClearFolder(FileIO)
 
 **Syntax**
 
@@ -582,7 +582,7 @@ FileIO.ClearFolder(strPath)
 
 ---
 <a name="ClearPrivateTempFolder"></a>
-#### 2.3.15.17 ClearPrivateTempFolder(FileIO)
+#### 2.3.13.17 ClearPrivateTempFolder(FileIO)
 
 **Syntax**
 
@@ -613,7 +613,7 @@ FileIO.ClearPrivateTempFolder()
 
 ---
 <a name="CreateFolder"></a>
-#### 2.3.15.18 CreateFolder(FileIO)
+#### 2.3.13.18 CreateFolder(FileIO)
 
 **Syntax**
 
@@ -646,7 +646,7 @@ FileIO.CreateFolder(strPath)
 
 ---
 <a name="GetFileName"></a>
-#### 2.3.15.19 GetFileName(FileIO)
+#### 2.3.13.19 GetFileName(FileIO)
 
 **Syntax**
 
@@ -683,7 +683,7 @@ ret = FileIO.GetFileName(strPath)
 
 ---
 <a name="GetExtensionName"></a>
-#### 2.3.15.20 GetExtensionName(FileIO)
+#### 2.3.13.20 GetExtensionName(FileIO)
 
 **Syntax**
 
@@ -720,7 +720,7 @@ ret = FileIO.GetExtensionName(strPath)
 
 ---
 <a name="GetBaseName"></a>
-#### 2.3.15.21 GetBaseName(FileIO)
+#### 2.3.13.21 GetBaseName(FileIO)
 
 **Syntax**
 
@@ -758,7 +758,7 @@ ret = FileIO.GetBaseName(strFile)
 
 ---
 <a name="GetParentFolderName"></a>
-#### 2.3.15.22 GetParentFolderName(FileIO)
+#### 2.3.13.22 GetParentFolderName(FileIO)
 
 **Syntax**
 
@@ -795,7 +795,7 @@ ret = FileIO.GetParentFolderName(strFile)
 
 ---
 <a name="SetMyDocument"></a>
-#### 2.3.15.23 SetMyDocument(FileIO)
+#### 2.3.13.23 SetMyDocument(FileIO)
 
 **Syntax**
 
@@ -826,7 +826,7 @@ FileIO.SetMyDocument(strFile)
 
 ---
 <a name="DriveToUNC"></a>
-#### 2.3.15.24 DriveToUNC(FileIO)
+#### 2.3.13.24 DriveToUNC(FileIO)
 
 **Syntax**
 
@@ -861,7 +861,7 @@ ret = FileIO.DriveToUNC(strFile)
 
 ---
 <a name="OpenFolder"></a>
-#### 2.3.15.25 OpenFolder(FileIO)
+#### 2.3.13.25 OpenFolder(FileIO)
 
 **Syntax**
 
@@ -894,7 +894,7 @@ FileIO.OpenFolder(strFile)
 
 ---
 <a name="OpenFileOnExplorer"></a>
-#### 2.3.15.26 OpenFileOnExplorer(FileIO)
+#### 2.3.13.26 OpenFileOnExplorer(FileIO)
 
 **Syntax**
 
@@ -929,7 +929,7 @@ https://www.ka-net.org/blog/?p=9180<br>
 
 ---
 <a name="CopyFile"></a>
-#### 2.3.15.27 CopyFile(FileIO)
+#### 2.3.13.27 CopyFile(FileIO)
 
 **Syntax**
 
@@ -966,7 +966,7 @@ FileIO.CopyFile(source,
 
 ---
 <a name="SetCreationTime"></a>
-#### 2.3.15.28 SetCreationTime(FileIO)
+#### 2.3.13.28 SetCreationTime(FileIO)
 
 **Syntax**
 
@@ -1000,7 +1000,7 @@ FileIO.SetCreationTime(stFilePath, dtCreateTime)
 
 ---
 <a name="SetLastWriteTime"></a>
-#### 2.3.15.29 SetLastWriteTime(FileIO)
+#### 2.3.13.29 SetLastWriteTime(FileIO)
 
 **Syntax**
 
@@ -1034,7 +1034,7 @@ FileIO.SetLastWriteTime(stFilePath, dtCreateTime)
 
 ---
 <a name="SetLastAccessTime"></a>
-#### 2.3.15.30 SetLastAccessTime(FileIO)
+#### 2.3.13.30 SetLastAccessTime(FileIO)
 
 **Syntax**
 
@@ -1068,7 +1068,7 @@ FileIO.SetLastAccessTime(stFilePath, dtCreateTime)
 
 ---
 <a name="CreateFolderImage"></a>
-#### 2.3.15.31 CreateFolderImage(FileIO)
+#### 2.3.13.31 CreateFolderImage(FileIO)
 
 **Syntax**
 
@@ -1102,7 +1102,7 @@ FileIO.CreateFolderImage(source, destination)
 
 ---
 <a name="MoveFolder"></a>
-#### 2.3.15.32 MoveFolder(FileIO)
+#### 2.3.13.32 MoveFolder(FileIO)
 
 **Syntax**
 

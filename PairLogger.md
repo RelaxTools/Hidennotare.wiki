@@ -1,5 +1,5 @@
 <a name="PairLogger クラス"></a>
-### 2.3.34 PairLogger クラス
+### 2.3.33 PairLogger クラス
 
 **Remarks**
 
@@ -13,7 +13,7 @@ Traceレベルで出力する。
 
 ```
 Dim PL As PairLogger
-Set PL = PairLogger.CreateObject(TypeName(Me) & ".FileSearchEx")
+Set PL = PairLogger.NewInstance(TypeName(Me) & ".FileSearchEx")
 ```
 
 **Dependent**

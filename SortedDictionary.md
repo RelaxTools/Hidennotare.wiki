@@ -1,5 +1,5 @@
 <a name="SortedDictionary クラス"></a>
-### 2.3.43 SortedDictionary クラス
+### 2.3.42 SortedDictionary クラス
 
 **Remarks**
 
@@ -23,7 +23,7 @@ IComparer I/F に対応したクラスのインスタンスを渡してくださ
 
 ```
 Dim dic As IDictionary
-Set dic = New SortedDictionary
+Set dic = SortedDictionary.NewInstance
 
 dic.Add Key, Value
 ```

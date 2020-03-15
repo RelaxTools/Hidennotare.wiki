@@ -1,5 +1,5 @@
 <a name="TextWriter クラス"></a>
-### 2.3.50 TextWriter クラス
+### 2.3.52 TextWriter クラス
 
 **Remarks**
 
@@ -20,12 +20,12 @@ Textファイル書込みクラス<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.50.1 コンストラクタ
+#### 2.3.52.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = TextWriter.CreateObject(
+Set ret = TextWriter.NewInstance(
                       FileName,
                       [NewLineCode = NewLineCodeConstants.CRLF],
                       [Encode = EncodeConstants.CP932],
@@ -62,7 +62,7 @@ Dim IW As IWriter
 
 strFile = "C:\Test.txt"
 
-Set IW = TextWriter.CreateObject(strFile)
+Set IW = TextWriter.NewInstance(strFile)
 
 IW.Append "Hello World!"
 IW.Flash
@@ -75,7 +75,7 @@ IW.Flash
 
 ---
 <a name="WriteData"></a>
-#### 2.3.50.2 WriteData(IWriter I/F)
+#### 2.3.52.2 WriteData(IWriter I/F)
 
 **Syntax**
 
@@ -110,7 +110,7 @@ expression.WriteData(Args)
 
 ---
 <a name="WriteLine"></a>
-#### 2.3.50.3 WriteLine(IWriter I/F)
+#### 2.3.52.3 WriteLine(IWriter I/F)
 
 **Syntax**
 
@@ -145,7 +145,7 @@ expression.WriteLine(Args)
 
 ---
 <a name="Flush"></a>
-#### 2.3.50.4 Flush(IWriter I/F)
+#### 2.3.52.4 Flush(IWriter I/F)
 
 **Syntax**
 

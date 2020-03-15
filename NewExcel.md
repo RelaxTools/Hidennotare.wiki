@@ -1,5 +1,5 @@
 <a name="NewExcel クラス"></a>
-### 2.3.29 NewExcel クラス
+### 2.3.27 NewExcel クラス
 
 **Remarks**
 
@@ -9,7 +9,7 @@
 **Example**
 
 ```
-With Using.CreateObject(New NewExcel)
+With Using.NewInstance(New NewExcel)
    .Args(1).GetInstance
 End With
 ```

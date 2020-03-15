@@ -1,5 +1,5 @@
 <a name="NewWord クラス"></a>
-### 2.3.31 NewWord クラス
+### 2.3.29 NewWord クラス
 
 **Remarks**
 
@@ -9,7 +9,7 @@
 **Example**
 
 ```
-With Using.CreateObject(New Word)
+With Using.NewInstance(New Word)
    .Args(1).GetInstance
 End With
 ```

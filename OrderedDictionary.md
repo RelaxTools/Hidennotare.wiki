@@ -1,5 +1,5 @@
 <a name="OrderedDictionary クラス"></a>
-### 2.3.33 OrderedDictionary クラス
+### 2.3.32 OrderedDictionary クラス
 
 **Remarks**
 
@@ -12,10 +12,22 @@ Dictionary クラスをコンポジット（移譲）したクラス。<br>
 - Orderd なので追加順を維持するため削除のパフォーマンスは悪いので注意。
 
 **Implements**
+
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 * [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
 * [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
 * [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+
+**Dependent**
+
+* [Message](https://github.com/RelaxTools/Hidennotare/wiki/Message)
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
+* [ArrayList](https://github.com/RelaxTools/Hidennotare/wiki/ArrayList)
+* [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
+* [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
+* [StringUtils](https://github.com/RelaxTools/Hidennotare/wiki/StringUtils)
+* [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 
 **Sample**
 
@@ -28,12 +40,12 @@ dic.Add Key, Value
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.33.1 コンストラクタ
+#### 2.3.32.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set obj = OrderdDictionary.CreateObject()
+Set obj = OrderdDictionary.NewInstance()
 ```
 
 **Parameters**

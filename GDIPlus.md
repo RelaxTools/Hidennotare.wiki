@@ -1,5 +1,5 @@
 <a name="GDIPlus クラス"></a>
-### 2.3.17 GDIPlus クラス
+### 2.3.15 GDIPlus クラス
 
 **Remarks**
 
@@ -18,12 +18,12 @@
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.17.1 コンストラクタ
+#### 2.3.15.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = GDIPlus.CreateObject(GDIPlusConstants.GDIPlusCreateFile,
+Set ret = GDIPlus.NewInstance(GDIPlusConstants.GDIPlusCreateFile,
                                FileName)
 ```
 
@@ -53,7 +53,7 @@ Dim GP As GDIPlus
 
 strFile = "C:\image.png"
 
-Set GP = GDIPlus.CreateObject(
+Set GP = GDIPlus.NewInstance(
                      GDIPlusConstants.GDIPlusCreateFile,
                      strFile)
 

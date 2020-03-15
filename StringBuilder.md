@@ -1,5 +1,5 @@
 <a name="StringBuilder クラス"></a>
-### 2.3.46 StringBuilder クラス
+### 2.3.45 StringBuilder クラス
 
 **Remarks**
 
@@ -14,7 +14,7 @@
 
 ```
 Dim SB As IStringBuilder
-Set SB = StringBuilder.CreateObject
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"
@@ -25,12 +25,12 @@ Debug.Print SB.ToString
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.46.1 コンストラクタ
+#### 2.3.45.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set SB = StringBuilder.CreateObject(Number)
+Set SB = StringBuilder.NewInstance(Number)
 ```
 
 **Parameters**
@@ -55,7 +55,7 @@ Set SB = StringBuilder.CreateObject(Number)
 ```
 Dim SB As IStringBuilder
 
-Set SB = StringBuilder.CreateObject(3000)
+Set SB = StringBuilder.NewInstance(3000)
 
 For i = 1 To 3000
 
@@ -70,7 +70,7 @@ Next
 
 ---
 <a name="Clear"></a>
-#### 2.3.46.2 Clear(IStringBuilder I/F)
+#### 2.3.45.2 Clear(IStringBuilder I/F)
 
 **Syntax**
 
@@ -103,7 +103,7 @@ expression.Clear()
 
 ---
 <a name="Append"></a>
-#### 2.3.46.3 Append(IStringBuilder I/F)
+#### 2.3.45.3 Append(IStringBuilder I/F)
 
 **Syntax**
 
@@ -136,7 +136,7 @@ expression.Append(strBuf, [quotation = False])
 Dim SB As StringBuilder
 Dim strBuf As String
 
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 strBuf = "A"
 
@@ -158,7 +158,7 @@ Debug.Print SB.ToString
 
 ---
 <a name="ToString"></a>
-#### 2.3.46.4 ToString(IStringBuilder I/F)
+#### 2.3.45.4 ToString(IStringBuilder I/F)
 
 **Syntax**
 
@@ -190,7 +190,7 @@ var = expression.ToString([Delimiter = "", Header = "", Footer= ""])
 
 ```
 Dim SB As StringBuilder
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"
@@ -209,7 +209,7 @@ ABC
 
 ```
 Dim SB As StringBuilder
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"
@@ -232,7 +232,7 @@ Debug.Print SB.ToString(",","[","]")
 
 ---
 <a name="ToArray"></a>
-#### 2.3.46.5 ToArray(IStringBuilder I/F)
+#### 2.3.45.5 ToArray(IStringBuilder I/F)
 
 **Syntax**
 
@@ -259,7 +259,7 @@ var = expression.ToArray()
 
 ```
 Dim SB As StringBuilder
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"
@@ -282,7 +282,7 @@ B
 
 ---
 <a name="Length"></a>
-#### 2.3.46.6 Length(IStringBuilder I/F)
+#### 2.3.45.6 Length(IStringBuilder I/F)
 
 **Syntax**
 
@@ -309,7 +309,7 @@ var = expression.Length()
 
 ```
 Dim SB As StringBuilder
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"
@@ -332,7 +332,7 @@ Debug.Print SB.Length
 
 ---
 <a name="Replace"></a>
-#### 2.3.46.7 Replace(IStringBuilder I/F)
+#### 2.3.45.7 Replace(IStringBuilder I/F)
 
 **Syntax**
 
@@ -360,7 +360,7 @@ expression.Replace(strFind, strReplace)
 
 ```
 Dim SB As StringBuilder
-Set SB = New StringBuilder
+Set SB = StringBuilder.NewInstance
 
 SB.Append "A"
 SB.Append "B"

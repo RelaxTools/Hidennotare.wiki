@@ -1,5 +1,5 @@
 <a name="FormManager クラス"></a>
-### 2.3.16 FormManager クラス
+### 2.3.14 FormManager クラス
 
 **Remarks**
 
@@ -29,12 +29,12 @@ IUsing I/F にて 処理開始/終了を自動化可能。<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.16.1 コンストラクタ
+#### 2.3.14.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = FormManager.CreateObject(
+Set ret = FormManager.NewInstance(
                     frm,
                     [ButtonCaption])
 ```
@@ -58,7 +58,7 @@ Set ret = FormManager.CreateObject(
 
 ---
 <a name="IsCancel"></a>
-#### 2.3.16.2 IsCancel
+#### 2.3.14.2 IsCancel
 
 **Syntax**
 
@@ -93,7 +93,7 @@ bool = expression.IsCancel()
 
 ---
 <a name="IsRunning"></a>
-#### 2.3.16.3 IsRunning
+#### 2.3.14.3 IsRunning
 
 **Syntax**
 
@@ -128,7 +128,7 @@ StartRunning/StopRunning または Using I/F で実行中になっているか�
 
 ---
 <a name="StartRunning"></a>
-#### 2.3.16.4 StartRunning
+#### 2.3.14.4 StartRunning
 
 **Syntax**
 
@@ -162,7 +162,7 @@ Using I/F を使用すると簡略化が可能です。
 
 ---
 <a name="StopRunning"></a>
-#### 2.3.16.5 StopRunning
+#### 2.3.14.5 StopRunning
 
 **Syntax**
 
@@ -196,7 +196,7 @@ Using I/F を使用すると簡略化が可能です。
 
 ---
 <a name="DispGuidance"></a>
-#### 2.3.16.6 DispGuidance
+#### 2.3.14.6 DispGuidance
 
 **Syntax**
 
@@ -229,7 +229,7 @@ expression.DispGuidance()
 
 ---
 <a name="StartGauge"></a>
-#### 2.3.16.7 StartGauge
+#### 2.3.14.7 StartGauge
 
 **Syntax**
 
@@ -262,7 +262,7 @@ expression.StartGauge(Value)
 
 ---
 <a name="DisplayGauge"></a>
-#### 2.3.16.8 DisplayGauge
+#### 2.3.14.8 DisplayGauge
 
 **Syntax**
 
@@ -295,7 +295,7 @@ expression.DisplayGauge(Value)
 
 ---
 <a name="doCancel"></a>
-#### 2.3.16.9 doCancel
+#### 2.3.14.9 doCancel
 
 **Syntax**
 
@@ -327,7 +327,7 @@ expression.doCancel()
 
 ---
 <a name="SetHistory"></a>
-#### 2.3.16.10 SetHistory
+#### 2.3.14.10 SetHistory
 
 **Syntax**
 
@@ -361,7 +361,7 @@ ComboBoxに履歴を表示する。<br>
 
 ---
 <a name="CreateHistory"></a>
-#### 2.3.16.11 CreateHistory
+#### 2.3.14.11 CreateHistory
 
 **Syntax**
 

@@ -1,5 +1,5 @@
 <a name="Parser クラス"></a>
-### 2.3.36 Parser クラス
+### 2.3.35 Parser クラス
 
 **Remarks**
 
@@ -16,7 +16,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 * [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
 * [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
 * [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
-* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
+* [IValueObject](https://github.com/RelaxTools/Hidennotare/wiki/IValueObject)
 * [StringHelper](https://github.com/RelaxTools/Hidennotare/wiki/StringHelper)
 * [Convert](https://github.com/RelaxTools/Hidennotare/wiki/Convert)
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
@@ -24,7 +24,7 @@ ArrayListやDictionaryからJSONに変換するには各クラスのToStringメ�
 
 ---
 <a name="ParseJSON"></a>
-#### 2.3.36.1 ParseJSON(Parser)
+#### 2.3.35.1 ParseJSON(Parser)
 
 **Syntax**
 
@@ -58,8 +58,8 @@ ICompatibleProperty(I/F)とINewInstance(I/F)に対応すれば、通常のクラ
     Dim col As Collection
     Set col = new Collection
 
-    col.Add New OrderdDictionary  'ネストの1レベル目に使用されるオブジェクト
-    col.Add New ArrayList         'ネストの2レベル目に使用されるオブジェクト
+    col.Add OrderdDictionary.NewInstance  'ネストの1レベル目に使用されるオブジェクト
+    col.Add ArrayList.NewInstance         'ネストの2レベル目に使用されるオブジェクト
     col.Add New CustomPerson      'ネストの3レベル目に使用されるオブジェクト
 
     Set dic = JSON.ParseJSON(strJSON, col)
@@ -80,7 +80,7 @@ ICompatibleProperty(I/F)とINewInstance(I/F)に対応すれば、通常のクラ
 
 ---
 <a name="ParseFromListbox"></a>
-#### 2.3.36.2 ParseFromListbox(Parser)
+#### 2.3.35.2 ParseFromListbox(Parser)
 
 **Syntax**
 
@@ -129,7 +129,7 @@ Tagにレコードを生成するためのフィールド名リスト（カン�
 
 ---
 <a name="ParseFromListObject"></a>
-#### 2.3.36.3 ParseFromListObject(Parser)
+#### 2.3.35.3 ParseFromListObject(Parser)
 
 **Syntax**
 

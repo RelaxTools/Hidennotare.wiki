@@ -1,5 +1,5 @@
 <a name="MCommand クラス"></a>
-### 2.3.21 MCommand クラス
+### 2.3.19 MCommand クラス
 
 **Remarks**
 
@@ -21,12 +21,12 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.21.1 コンストラクタ
+#### 2.3.19.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set obj = MCommand.CreateObject()
+Set obj = MCommand.NewInstance()
 ```
 
 **Parameters**
@@ -56,7 +56,7 @@ Set obj = MCommand.CreateObject()
 ---
 ---
 <a name="AliasName"></a>
-#### 2.3.21.2 AliasName(IMCommand I/F)
+#### 2.3.19.2 AliasName(IMCommand I/F)
 
 **Syntax**
 
@@ -85,7 +85,7 @@ expression.AliasName() = value
 
 ---
 <a name="Append"></a>
-#### 2.3.21.3 Append(IMCommand I/F)
+#### 2.3.19.3 Append(IMCommand I/F)
 
 **Syntax**
 
@@ -120,7 +120,7 @@ expression.Append(table, [aliasName = ""])
 
 ---
 <a name="Table"></a>
-#### 2.3.21.4 Table(IMCommand I/F)
+#### 2.3.19.4 Table(IMCommand I/F)
 
 **Syntax**
 
@@ -151,7 +151,7 @@ var = expression.Table()
 
 ---
 <a name="ToString"></a>
-#### 2.3.21.5 ToString(IMCommand I/F)
+#### 2.3.19.5 ToString(IMCommand I/F)
 
 **Syntax**
 

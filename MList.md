@@ -1,5 +1,5 @@
 <a name="MList クラス"></a>
-### 2.3.24 MList クラス
+### 2.3.22 MList クラス
 
 **Remarks**
 
@@ -12,7 +12,7 @@ M言語をVBAで組み立てる際に便利なクラス<br>
 
 ```
 Dim lst As IList
-Set lst = MList.CreateObject()
+Set lst = MList.NewInstance()
 
 lst.Add Value
 ```
@@ -31,12 +31,12 @@ lst.Add Value
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.24.1 コンストラクタ(1) Collection
+#### 2.3.22.1 コンストラクタ(1) Collection
 
 **Syntax**
 
 ```
-Set ret = MList.CreateObject(collection)
+Set ret = MList.NewInstance(collection)
 ```
 
 **Parameters**
@@ -65,12 +65,12 @@ Set ret = MList.CreateObject(collection)
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.24.2 コンストラクタ(2) Array
+#### 2.3.22.2 コンストラクタ(2) Array
 
 **Syntax**
 
 ```
-Set ret = MList.CreateObject(Array)
+Set ret = MList.NewInstance(Array)
 ```
 
 **Parameters**

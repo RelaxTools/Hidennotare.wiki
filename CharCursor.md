@@ -1,5 +1,5 @@
 <a name="CharCursor クラス"></a>
-### 2.3.4 CharCursor クラス
+### 2.3.5 CharCursor クラス
 
 **Remarks**
 
@@ -26,7 +26,7 @@ Dim strBuf As String
 strBuf ="123"
 
 Dim IC As ICursor
-Set IC = CharCursor.CreateObject(strBuf)
+Set IC = CharCursor.NewInstance(strBuf)
 
 Do Until IC.Eof
 
@@ -46,12 +46,12 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.4.1 コンストラクタ
+#### 2.3.5.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = CharCursor.CreateObject(Source)
+Set ret = CharCursor.NewInstance(Source)
 ```
 
 **Parameters**
@@ -80,7 +80,7 @@ Set ret = CharCursor.CreateObject(Source)
 
 ---
 <a name="Eof"></a>
-#### 2.3.4.2 Eof(ICursor I/F)
+#### 2.3.5.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -115,7 +115,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.4.3 MoveFirst(ICursor I/F)
+#### 2.3.5.3 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -148,7 +148,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.4.4 MoveNext(ICursor I/F)
+#### 2.3.5.4 MoveNext(ICursor I/F)
 
 **Syntax**
 
@@ -181,7 +181,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="Item"></a>
-#### 2.3.4.5 Item(ICursor I/F)
+#### 2.3.5.5 Item(ICursor I/F)
 
 **Syntax**
 

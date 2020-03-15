@@ -1,5 +1,5 @@
 <a name="MRecord クラス"></a>
-### 2.3.25 MRecord クラス
+### 2.3.23 MRecord クラス
 
 **Remarks**
 
@@ -31,12 +31,12 @@ dic.Add Key, Value
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.25.1 コンストラクタ
+#### 2.3.23.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set obj = MRecord.CreateObject()
+Set obj = MRecord.NewInstance()
 ```
 
 **Parameters**

@@ -1,5 +1,5 @@
 <a name="OneTimeSpeedBooster クラス"></a>
-### 2.3.32 OneTimeSpeedBooster クラス
+### 2.3.31 OneTimeSpeedBooster クラス
 
 **Remarks**
 
@@ -13,7 +13,7 @@ https://thom.hateblo.jp/entry/2017/03/19/113657<br>
 **Example**
 
 ```
-With Using.CreateObject(New OneTimeSpeedBooster)
+With Using.NewInstance(New OneTimeSpeedBooster)
 
    'メイン処理
 

@@ -6,7 +6,7 @@
 - Collectionと異なり、添え字は0から始まるので注意。
 - 行の途中の追加、削除のパフォーマンスが悪いです。添え字によるランダムアクセスに強いです。
 - 通常使用するメソッドはほとんど IList インターフェイス側にあるので IList の変数に代入して使うことになります。
-- ICursor インターフェースに対応しており他の ICursor I/F と同様にループ可能。
+- foreachで使えるのはもとより、ICursor インターフェースに対応しており他の ICursor I/F と同様にループ可能。
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Collection と ArrayList との比較**
@@ -30,19 +30,22 @@
 **Sample**
 ```
  Dim list As IList
- Set list = ArrayList.CreateObject()
+ Set list = ArrayList.NewInstance()
 
  Dim list As IList
- Set list = ArrayList.CreateObject(コレクション)
+ Set list = ArrayList.NewInstance(コレクション)
 
  Dim list As IList
- Set list = ArrayList.CreateObject(１次元配列)
+ Set list = ArrayList.NewInstance(１次元配列)
 ```
 **Dependent**
 
 * [ICursor](https://github.com/RelaxTools/Hidennotare/wiki/ICursor)
 * [IList](https://github.com/RelaxTools/Hidennotare/wiki/IList)
 * [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+* [IStringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/IStringBuilder)
+* [StringBuilder](https://github.com/RelaxTools/Hidennotare/wiki/StringBuilder)
+* [StringUtils](https://github.com/RelaxTools/Hidennotare/wiki/StringUtils)
 
 **History**
 
@@ -57,7 +60,7 @@
 **Syntax**
 
 ```
-Set ret = ArrayList.CreateObject(collection)
+Set ret = ArrayList.NewInstance([collection])
 ```
 
 **Parameters**
@@ -91,7 +94,7 @@ Set ret = ArrayList.CreateObject(collection)
 **Syntax**
 
 ```
-Set ret = ArrayList.CreateObject(Array)
+Set ret = ArrayList.NewInstance([Array])
 ```
 
 **Parameters**

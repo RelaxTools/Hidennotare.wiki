@@ -1,5 +1,5 @@
 <a name="CsvWriter クラス"></a>
-### 2.3.10 CsvWriter クラス
+### 2.3.8 CsvWriter クラス
 
 **Remarks**
 
@@ -24,12 +24,12 @@ http://www.kasai.fm/wiki/rfc4180jp
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.10.1 コンストラクタ
+#### 2.3.8.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set ret = CsvWriter.CreateObject(FileName,
+Set ret = CsvWriter.NewInstance(FileName,
                                  [NewLineCode = NewLineCodeConstants.CRLF],
                                  [Encode = EncodeConstants.CP932],
                                  [Mode = OpenModeConstants.デフォルトOutput],
@@ -67,7 +67,7 @@ Dim IW As IWriter
 
 strFile = "C:\Test.csv"
 
-Set IW = CsvWriter.CreateObject(strFile)
+Set IW = CsvWriter.NewInstance(strFile)
 
 IW.Append Array("a", "b", "c")
 IW.Flash
@@ -80,7 +80,7 @@ IW.Flash
 
 ---
 <a name="WriteLine"></a>
-#### 2.3.10.2 WriteLine
+#### 2.3.8.2 WriteLine
 
 **Syntax**
 
@@ -115,7 +115,7 @@ expression.WriteLine(Args)
 
 ---
 <a name="Flush"></a>
-#### 2.3.10.3 Flush
+#### 2.3.8.3 Flush
 
 **Syntax**
 

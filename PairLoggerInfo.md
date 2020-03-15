@@ -1,5 +1,5 @@
 <a name="PairLoggerInfo クラス"></a>
-### 2.3.35 PairLoggerInfo クラス
+### 2.3.34 PairLoggerInfo クラス
 
 **Remarks**
 
@@ -13,7 +13,7 @@ Infoレベルで出力する。
 
 ```
 Dim PL As PairLoggerInfo
-Set PL = PairLoggerInfo.CreateObject(TypeName(Me) & ".FileSearchEx")
+Set PL = PairLoggerInfo.NewInstance(TypeName(Me) & ".FileSearchEx")
 ```
 
 **Dependent**

@@ -1,5 +1,5 @@
 <a name="IDictionary インターフェイス"></a>
-### 2.2.5 IDictionary インターフェイス
+### 2.2.4 IDictionary インターフェイス
 
 **Remarks**
 
@@ -28,7 +28,7 @@ Public Property Get GetCursor() As ICursor
 ```
 Dim dic As IDictionary
 
-Set dic = New Dictionary
+Set dic = Dictionary.NewInstance
 
 dic.Add Key, Data
 ```

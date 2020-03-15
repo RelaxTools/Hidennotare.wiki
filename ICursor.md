@@ -1,5 +1,5 @@
 <a name="ICursor インターフェイス"></a>
-### 2.2.4 ICursor インターフェイス
+### 2.2.3 ICursor インターフェイス
 
 **Remarks**
 
@@ -19,7 +19,7 @@ Public Property Get Item(Optional ByVal opt As Variant) As Variant
 ```
 Dim IC as ICursor
 
-Set IC = TableCursor.CreateObject(WS.ListObjects(1))
+Set IC = TableCursor.NewInstance(WS.ListObjects(1))
 
 Do Until IC.Eof
 

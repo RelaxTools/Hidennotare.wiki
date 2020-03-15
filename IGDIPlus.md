@@ -1,5 +1,5 @@
 <a name="IGDIPlus インターフェイス"></a>
-### 2.2.6 IGDIPlus インターフェイス
+### 2.2.5 IGDIPlus インターフェイス
 
 **Remarks**
 

@@ -1,5 +1,5 @@
 <a name="CheckDigit クラス"></a>
-### 2.3.5 CheckDigit クラス
+### 2.3.6 CheckDigit クラス
 
 **Remarks**
 

@@ -1,12 +1,12 @@
 <a name="BookReader クラス"></a>
-### 2.3.2 BookReader クラス
+### 2.3.3 BookReader クラス
 
 **Remarks**
 
 ブック参照／編集クラス<br>
 With で使用しブックのオープン。End With でクローズ。<br>
 別プロセスのExcelで使用する場合はApplicationオブジェクトを渡す。<br>
-With BookReader.CreateObject(ファイル名, 読み取り専用, Applicationオブジェクト)<br>
+With BookReader.NewInstance(ファイル名, 読み取り専用, Applicationオブジェクト)<br>
 **このクラスは Staticクラス(Attribute VB_PredeclaredId = True) です。**
 
 **Dependent**
@@ -23,12 +23,12 @@ With BookReader.CreateObject(ファイル名, 読み取り専用, Applicationオ
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.2.1 コンストラクタ
+#### 2.3.3.1 コンストラクタ
 
 **Syntax**
 
 ```
-Set objct = BookReader.CreateObject(FileName,
+Set objct = BookReader.NewInstance(FileName,
                                    [Readonly = True],
                                    [Application = Excel.Application])
 ```
@@ -60,7 +60,7 @@ Dim WS As Worksheet
 
 strFile = "C:\Test.xlsx"
 
-With BookReader.CreateObject(strFile)
+With BookReader.NewInstance(strFile)
 
     For Each WS In .VisibleSheets
 
@@ -77,7 +77,7 @@ End With
 
 ---
 <a name="VisibleSheets"></a>
-#### 2.3.2.2 VisibleSheets(IBookReader I/F)
+#### 2.3.3.2 VisibleSheets(IBookReader I/F)
 
 **Syntax**
 
@@ -110,7 +110,7 @@ Set col = object.VisibleSheets()
 
 ---
 <a name="Save"></a>
-#### 2.3.2.3 Save(IBookReader I/F)
+#### 2.3.3.3 Save(IBookReader I/F)
 
 **Syntax**
 

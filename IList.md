@@ -1,5 +1,5 @@
 <a name="IList インターフェイス"></a>
-### 2.2.7 IList インターフェイス
+### 2.2.6 IList インターフェイス
 
 **Remarks**
 
@@ -28,7 +28,7 @@ Public Property Get GetCursor() As ICursor
 ```
 Dim lst As IList
 
-Set lst = New ArrayList
+Set lst = ArrayList.NewInstance()
 
 lst.Add "Data"
 
