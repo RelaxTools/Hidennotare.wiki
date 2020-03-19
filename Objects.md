@@ -18,13 +18,13 @@ Objectsクラス<br>
 |2019-01-01|Ver.1.0.0|新規作成|
 
 ---
-<a name="SetVar"></a>
-#### 2.3.30.1 SetVar(Objects)
+<a name="SetWith"></a>
+#### 2.3.30.1 SetWith(Objects)
 
 **Syntax**
 
 ```
-Objects.SetVar(inObj) = obj
+Objects.SetWith(inObj) = obj
 ```
 
 **Parameters**
@@ -42,7 +42,7 @@ VBAではプリミティブ型とオブジェクト型の変数の設定方法�
 
 **Remarks**
 
-IValueObject変換<br>
+Set/Letプロパティ<br>
 VBA 個人的汎用処理 https://qiita.com/nukie_53/items/bde16afd9a6ca789949d<br>
 @nukie_53<br>
 Set/Letを隠蔽するプロパティ<br>
