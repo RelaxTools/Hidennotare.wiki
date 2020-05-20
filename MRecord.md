@@ -28,6 +28,7 @@ dic.Add Key, Value
 |Date|Version|Note|
 |---|---|---|
 |2019-01-01|Ver.1.0.0|新規作成|
+|2020-05-20|Ver.1.0.1|NewEnumの実装をコレクションを作成するのではなく、CallByNameで取得する方法に修正|
 
 ---
 <a name="コンストラクタ"></a>

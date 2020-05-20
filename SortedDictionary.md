@@ -1,5 +1,5 @@
 <a name="SortedDictionary クラス"></a>
-### 2.3.42 SortedDictionary クラス
+### 2.3.43 SortedDictionary クラス
 
 **Remarks**
 
@@ -18,6 +18,12 @@ IComparer I/F に対応したクラスのインスタンスを渡してくださ
 * [IDictionary](https://github.com/RelaxTools/Hidennotare/wiki/IDictionary)
 * [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
 * [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+
+**History**
+
+|Date|Version|Note|
+|---|---|---|
+|2019-01-01|Ver.1.0.0|新規作成|
 
 **Sample**
 

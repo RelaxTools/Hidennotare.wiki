@@ -20,7 +20,7 @@ http://www.kasai.fm/wiki/rfc4180jp<br>
 |Date|Version|Note|
 |---|---|---|
 |2018-12-06|Ver.1.0.0|新規作成|
-|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
+|2019-10-28|Ver.1.0.1|クラスのメンバにNewInstance以外表示されないように修正|
 
 ---
 <a name="コンストラクタ"></a>

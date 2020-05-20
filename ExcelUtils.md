@@ -1,5 +1,5 @@
-<a name="ExcelHelper クラス"></a>
-### 2.3.11 ExcelHelper クラス
+<a name="ExcelUtils クラス"></a>
+### 2.3.11 ExcelUtils クラス
 
 **Remarks**
 

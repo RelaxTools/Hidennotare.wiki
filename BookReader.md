@@ -19,7 +19,7 @@ With BookReader.NewInstance(ファイル名, 読み取り専用, Applicationオ�
 |Date|Version|Note|
 |---|---|---|
 |2019-01-01|Ver.1.0.0|新規作成|
-|2019-10-28|Ver.1.0.1|クラスのメンバにCreateObject以外表示されないように修正|
+|2019-10-28|Ver.1.0.1|クラスのメンバにNewInstance以外表示されないように修正|
 
 ---
 <a name="コンストラクタ"></a>

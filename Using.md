@@ -1,5 +1,5 @@
 <a name="Using クラス"></a>
-### 2.3.53 Using クラス
+### 2.3.54 Using クラス
 
 **Remarks**
 
@@ -21,7 +21,7 @@
 
 ---
 <a name="Args"></a>
-#### 2.3.53.1 Args(IUsingArgs I/F)
+#### 2.3.54.1 Args(IUsingArgs I/F)
 
 **Syntax**
 
