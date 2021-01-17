@@ -34,7 +34,9 @@ Set ret = CsvReader.NewInstance(
                     [NewLineCode = NewLineCodeConstants.CRLF],
                     [Encode = EncodeConstants.CP932],
                     [Delimiter = ","],
-                    [Quotation = False])
+                    [Quotation = False],)
+                    [Header = False],)
+                    [Skip = 0])
 ```
 
 **Parameters**
@@ -45,7 +47,9 @@ Set ret = CsvReader.NewInstance(
 |NewLineCode|省略可|String|改行コードを指定。<br>デフォルト(CRLF)|
 |Encode|省略可|String|文字コードを指定。<br>デフォルトCP932(SJIS)|
 |Delimiter|省略可|String|区切り文字を指定。<br>デフォルト","|
-|Quotation|省略可|String|コーテーションの有無を指定。<br>デフォルトFalse|
+|Quotation|省略可|Boolean|コーテーションの有無を指定。<br>デフォルトFalse|
+|Header|省略可|Boolean|ヘッダの有無を指定。指定すると列名が使える<br>デフォルトFalse|
+|Skip|省略可|long|先頭から指定行分行をスキップする<br>デフォルト0|
 
 **Return Value**
 
