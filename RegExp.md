@@ -1,5 +1,5 @@
 <a name="RegExp クラス"></a>
-### 2.3.39 RegExp クラス
+### 2.3.38 RegExp クラス
 
 **Remarks**
 
@@ -21,7 +21,7 @@ VBScript.RegExpをラップしたクラスです。<br>
 
 ---
 <a name="Test"></a>
-#### 2.3.39.1 Test(RegExp)
+#### 2.3.38.1 Test(RegExp)
 
 **Syntax**
 
@@ -65,7 +65,7 @@ End If
 
 ---
 <a name="Replace"></a>
-#### 2.3.39.2 Replace(RegExp)
+#### 2.3.38.2 Replace(RegExp)
 
 **Syntax**
 
@@ -101,7 +101,7 @@ ret = RegExp.Replace(strText, strExp, strReplace, [blnIgnoreCase = False])
 
 ---
 <a name="Execute"></a>
-#### 2.3.39.3 Execute(RegExp)
+#### 2.3.38.3 Execute(RegExp)
 
 **Syntax**
 
@@ -149,7 +149,7 @@ Next
 
 ---
 <a name="Check"></a>
-#### 2.3.39.4 Check(RegExp)
+#### 2.3.38.4 Check(RegExp)
 
 **Syntax**
 
@@ -183,7 +183,7 @@ flg = RegExp.Check(strExp)
 
 ---
 <a name="ReplaceShape"></a>
-#### 2.3.39.5 ReplaceShape(RegExp)
+#### 2.3.38.5 ReplaceShape(RegExp)
 
 **Syntax**
 
@@ -218,7 +218,7 @@ ShapeのReplace(書式維持Ver)<br>
 
 ---
 <a name="ReplaceRange"></a>
-#### 2.3.39.6 ReplaceRange(RegExp)
+#### 2.3.38.6 ReplaceRange(RegExp)
 
 **Syntax**
 

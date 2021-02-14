@@ -9,6 +9,7 @@
 
 ```
 Public Sub Begin()
+Public Function GetInstance() as Object
 Public Sub Finish()
 ```
 

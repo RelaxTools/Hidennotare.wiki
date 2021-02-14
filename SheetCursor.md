@@ -1,5 +1,5 @@
 <a name="SheetCursor クラス"></a>
-### 2.3.42 SheetCursor クラス
+### 2.3.41 SheetCursor クラス
 
 **Remarks**
 
@@ -33,7 +33,7 @@ Loop
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.42.1 コンストラクタ
+#### 2.3.41.1 コンストラクタ
 
 **Syntax**
 
@@ -76,7 +76,7 @@ Set return = SheetCursor.NewInstance(
 
 ---
 <a name="Eof"></a>
-#### 2.3.42.2 Eof(ICursor I/F)
+#### 2.3.41.2 Eof(ICursor I/F)
 
 **Syntax**
 
@@ -111,7 +111,7 @@ ICursor の Eof プロパティを取得。カーソルの終了を検出しま�
 
 ---
 <a name="Item"></a>
-#### 2.3.42.3 Item(ICursor I/F)
+#### 2.3.41.3 Item(ICursor I/F)
 
 **Syntax**
 
@@ -146,7 +146,7 @@ ICursor の Item プロパティを取得。現在行の内容を取得します
 
 ---
 <a name="MoveFirst"></a>
-#### 2.3.42.4 MoveFirst(ICursor I/F)
+#### 2.3.41.4 MoveFirst(ICursor I/F)
 
 **Syntax**
 
@@ -179,7 +179,7 @@ ICursor I/F のメソッドです。<br>
 
 ---
 <a name="MoveNext"></a>
-#### 2.3.42.5 MoveNext(ICursor I/F)
+#### 2.3.41.5 MoveNext(ICursor I/F)
 
 **Syntax**
 

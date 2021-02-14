@@ -9,7 +9,7 @@
 **Example**
 
 ```
-With Using.NewInstance(New PowerPoint)
+With Using.NewInstance(PowerPoint.NewInstance())
    .Args(1).GetInstance
 End With
 ```

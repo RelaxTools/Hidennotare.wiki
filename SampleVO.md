@@ -1,5 +1,5 @@
 <a name="SampleVO クラス"></a>
-### 2.3.41 SampleVO クラス
+### 2.3.40 SampleVO クラス
 
 **Remarks**
 

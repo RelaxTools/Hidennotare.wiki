@@ -9,7 +9,7 @@
 **Example**
 
 ```
-With Using.NewInstance(New NewExcel)
+With Using.NewInstance(NewExcel.NewInstance())
    .Args(1).GetInstance
 End With
 ```

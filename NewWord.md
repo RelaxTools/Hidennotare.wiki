@@ -9,7 +9,7 @@
 **Example**
 
 ```
-With Using.NewInstance(New Word)
+With Using.NewInstance(Word.NewInstance())
    .Args(1).GetInstance
 End With
 ```
