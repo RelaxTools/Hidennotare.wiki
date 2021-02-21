@@ -1,18 +1,18 @@
 ---
-<a name="Title"></a>
-#### 2.3.26.1 Title(Message)
+<a name="AppInfo"></a>
+#### 2.3.26.1 AppInfo(Message)
 
 **Syntax**
 
 ```
-Message.Title = title
+Message.AppInfo = ThisWorkBook
 ```
 
 **Parameters**
 
 |Name|Required/Optional|Data type|Description|
 ---|---|---|---
-|title|必須|String|メッセージタイトル|
+|title|必須|IAppInfo|アプリケーション情報I/F|
 
 **Return Value**
 
@@ -20,7 +20,7 @@ Message.Title = title
 
 **Remarks**
 
-メッセージボックスに表示する文字列を設定<br>
+メッセージボックスに表示するアプリケーション名を設定<br>
 
 **Example**
 

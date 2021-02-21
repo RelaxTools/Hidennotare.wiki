@@ -1,5 +1,5 @@
 <a name="SystemInfo クラス"></a>
-### 2.3.48 SystemInfo クラス
+### 2.3.46 SystemInfo クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@ SystemInfoクラス<br>
 
 ---
 <a name="GetOSArchitecture"></a>
-#### 2.3.48.1 GetOSArchitecture(SystemInfo)
+#### 2.3.46.1 GetOSArchitecture(SystemInfo)
 
 **Syntax**
 
@@ -51,7 +51,7 @@ OSBit数取得<br>
 
 ---
 <a name="GetOSVersion"></a>
-#### 2.3.48.2 GetOSVersion(SystemInfo)
+#### 2.3.46.2 GetOSVersion(SystemInfo)
 
 **Syntax**
 

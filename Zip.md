@@ -1,5 +1,5 @@
 <a name="Zip クラス"></a>
-### 2.3.55 Zip クラス
+### 2.3.53 Zip クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@ Zip ファイルの操作が可能(PowerShellを利用。.NetFramework 4.5以上
 
 ---
 <a name="CompressArchive"></a>
-#### 2.3.55.1 CompressArchive(Zip)
+#### 2.3.53.1 CompressArchive(Zip)
 
 **Syntax**
 
@@ -53,7 +53,7 @@ Zip圧縮<br>
 
 ---
 <a name="ExpandArchive"></a>
-#### 2.3.55.2 ExpandArchive(Zip)
+#### 2.3.53.2 ExpandArchive(Zip)
 
 **Syntax**
 
