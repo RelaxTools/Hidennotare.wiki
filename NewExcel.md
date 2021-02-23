@@ -1,10 +1,10 @@
 <a name="NewExcel クラス"></a>
-### 2.3.27 NewExcel クラス
+### 2.3.28 NewExcel クラス
 
 **Remarks**
 
 別プロセスExcel起動<br>
-起動時ではなく最初の参照時にExcelを起動するため注意。<br>
+Usingクラスと併用してください<br>
 
 **Example**
 

@@ -1,5 +1,5 @@
 <a name="MList クラス"></a>
-### 2.3.22 MList クラス
+### 2.3.23 MList クラス
 
 **Remarks**
 
@@ -31,7 +31,7 @@ lst.Add Value
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.22.1 コンストラクタ(1) Collection
+#### 2.3.23.1 コンストラクタ(1) Collection
 
 **Syntax**
 
@@ -65,7 +65,7 @@ Set ret = MList.NewInstance(collection)
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.22.2 コンストラクタ(2) Array
+#### 2.3.23.2 コンストラクタ(2) Array
 
 **Syntax**
 

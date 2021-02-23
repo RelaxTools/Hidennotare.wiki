@@ -1,5 +1,5 @@
 <a name="IComparer インターフェイス"></a>
-### 2.2.2 IComparer インターフェイス
+### 2.2.6 IComparer インターフェイス
 
 **Remarks**
 

@@ -1,5 +1,5 @@
 <a name="StringEx クラス"></a>
-### 2.3.44 StringEx クラス
+### 2.3.45 StringEx クラス
 
 **Remarks**
 

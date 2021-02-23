@@ -1,5 +1,5 @@
 <a name="Objects クラス"></a>
-### 2.3.30 Objects クラス
+### 2.3.31 Objects クラス
 
 **Remarks**
 
@@ -19,7 +19,7 @@ Objectsクラス<br>
 
 ---
 <a name="SetWith"></a>
-#### 2.3.30.1 SetWith(Objects)
+#### 2.3.31.1 SetWith(Objects)
 
 **Syntax**
 
@@ -57,7 +57,7 @@ Set/Letを隠蔽するプロパティ<br>
 
 ---
 <a name="AsIValueObject"></a>
-#### 2.3.30.2 AsIValueObject(Objects)
+#### 2.3.31.2 AsIValueObject(Objects)
 
 **Syntax**
 
@@ -89,7 +89,7 @@ IValueObject変換<br>
 
 ---
 <a name="AsINewInstance"></a>
-#### 2.3.30.3 AsINewInstance(Objects)
+#### 2.3.31.3 AsINewInstance(Objects)
 
 **Syntax**
 
@@ -121,7 +121,7 @@ INewInstance変換<br>
 
 ---
 <a name="AsIList"></a>
-#### 2.3.30.4 AsIList(Objects)
+#### 2.3.31.4 AsIList(Objects)
 
 **Syntax**
 
@@ -153,7 +153,7 @@ IList変換<br>
 
 ---
 <a name="AsIDictionary"></a>
-#### 2.3.30.5 AsIDictionary(Objects)
+#### 2.3.31.5 AsIDictionary(Objects)
 
 **Syntax**
 
@@ -185,7 +185,7 @@ IDictionaryキャスト<br>
 
 ---
 <a name="InstanceOfIDictionary"></a>
-#### 2.3.30.6 InstanceOfIDictionary(Objects)
+#### 2.3.31.6 InstanceOfIDictionary(Objects)
 
 **Syntax**
 
@@ -217,7 +217,7 @@ IDictionary I/F に対応するクラスか判定する<br>
 
 ---
 <a name="InstanceOfIList"></a>
-#### 2.3.30.7 InstanceOfIList(Objects)
+#### 2.3.31.7 InstanceOfIList(Objects)
 
 **Syntax**
 
@@ -249,7 +249,7 @@ IList I/F に対応するクラスか判定する<br>
 
 ---
 <a name="InstanceOfIValueObject"></a>
-#### 2.3.30.8 InstanceOfIValueObject(Objects)
+#### 2.3.31.8 InstanceOfIValueObject(Objects)
 
 **Syntax**
 

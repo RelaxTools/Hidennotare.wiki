@@ -1,5 +1,5 @@
 <a name="IValueObject インターフェイス"></a>
-### 2.2.12 IValueObject インターフェイス
+### 2.2.33 IValueObject インターフェイス
 
 **Remarks**
 

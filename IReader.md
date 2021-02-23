@@ -1,9 +1,9 @@
 <a name="IReader インターフェイス"></a>
-### 2.2.8 IReader インターフェイス
+### 2.2.22 IReader インターフェイス
 
 **Remarks**
 
-データ読み込みを行う際のインターフェイス
+IReader のインターフェイス
 
 **Definition**
 

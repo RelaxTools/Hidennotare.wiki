@@ -1,10 +1,10 @@
 <a name="NewPowerPoint クラス"></a>
-### 2.3.28 NewPowerPoint クラス
+### 2.3.29 NewPowerPoint クラス
 
 **Remarks**
 
 別プロセスPowerPoint起動<br>
-起動時ではなく最初の参照時にPowerPointを起動するため注意。<br>
+Usingクラスと併用してください<br>
 
 **Example**
 

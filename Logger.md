@@ -1,5 +1,5 @@
 <a name="Logger クラス"></a>
-### 2.3.18 Logger クラス
+### 2.3.19 Logger クラス
 
 **Remarks**
 
@@ -15,10 +15,45 @@
 |Date|Version|Note|
 |---|---|---|
 |2019-01-01|Ver.1.0.0|新規作成|
+|2021-02-23|Ver.1.0.1|アプリケーション設定値を指定できるようにした|
+
+---
+<a name="コンストラクタ"></a>
+#### 2.3.19.1 コンストラクタ
+
+**Syntax**
+
+```
+Set ret = Logger.NewInstance(appInfo)
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|appInfo|必須|IAppInfo|アプリケーション設定値 I/F|
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|ret|ILogger|新しいインスタンス(ILogger I/F)|
+
+**Remarks**
+
+ アプリケーション固有の設定を元にLoggerを生成する
+
+**Example**
+
+* None
+
+**See also**
+
+* None
 
 ---
 <a name="LogTrace"></a>
-#### 2.3.18.1 LogTrace(Logger)
+#### 2.3.19.2 LogTrace(ILogger I/F)
 
 **Syntax**
 
@@ -47,7 +82,7 @@ Logger.LogTrace(message, [param])
 
 ---
 <a name="LogInfo"></a>
-#### 2.3.18.2 LogInfo(Logger)
+#### 2.3.19.3 LogInfo(ILogger I/F)
 
 **Syntax**
 
@@ -76,7 +111,7 @@ Logger.LogInfo(message, [param])
 
 ---
 <a name="LogWarn"></a>
-#### 2.3.18.3 LogWarn(Logger)
+#### 2.3.19.4 LogWarn(ILogger I/F)
 
 **Syntax**
 
@@ -105,7 +140,7 @@ Logger.LogWarn(message, [param])
 
 ---
 <a name="LogFatal"></a>
-#### 2.3.18.4 LogFatal(Logger)
+#### 2.3.19.5 LogFatal(ILogger I/F)
 
 **Syntax**
 
@@ -134,7 +169,7 @@ Logger.LogFatal(message, [param])
 
 ---
 <a name="LogBegin"></a>
-#### 2.3.18.5 LogBegin(Logger)
+#### 2.3.19.6 LogBegin(ILogger I/F)
 
 **Syntax**
 
@@ -164,7 +199,7 @@ Logger.LogBegin(level, message, [param])
 
 ---
 <a name="LogFinish"></a>
-#### 2.3.18.6 LogFinish(Logger)
+#### 2.3.19.7 LogFinish(ILogger I/F)
 
 **Syntax**
 
@@ -194,7 +229,7 @@ Logger.LogFinish(level, message, [param])
 
 ---
 <a name="LogFlash"></a>
-#### 2.3.18.7 LogFlash(Logger)
+#### 2.3.19.8 LogFlash(ILogger I/F)
 
 **Syntax**
 
@@ -220,7 +255,7 @@ Logger.LogFlash()
 
 ---
 <a name="Level"></a>
-#### 2.3.18.8 Level(Logger)
+#### 2.3.19.9 Level(ILogger I/F)
 
 **Syntax**
 

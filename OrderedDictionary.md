@@ -1,5 +1,5 @@
 <a name="OrderedDictionary クラス"></a>
-### 2.3.32 OrderedDictionary クラス
+### 2.3.33 OrderedDictionary クラス
 
 **Remarks**
 
@@ -40,7 +40,7 @@ dic.Add Key, Value
 
 ---
 <a name="コンストラクタ"></a>
-#### 2.3.32.1 コンストラクタ
+#### 2.3.33.1 コンストラクタ
 
 **Syntax**
 

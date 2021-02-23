@@ -1,5 +1,5 @@
 <a name="StringUtils クラス"></a>
-### 2.3.45 StringUtils クラス
+### 2.3.46 StringUtils クラス
 
 **Remarks**
 
@@ -18,7 +18,7 @@
 
 ---
 <a name="FromUTF8"></a>
-#### 2.3.45.1 FromUTF8(StringUtils)
+#### 2.3.46.1 FromUTF8(StringUtils)
 
 **Syntax**
 
@@ -53,7 +53,7 @@ Byte型配列(UTF8)からString型(UTF16LE)に変換<br>
 
 ---
 <a name="ToUTF8"></a>
-#### 2.3.45.2 ToUTF8(StringUtils)
+#### 2.3.46.2 ToUTF8(StringUtils)
 
 **Syntax**
 
@@ -87,7 +87,7 @@ String型(UTF16LE)をByte型配列(UTF8)に変換<br>
 
 ---
 <a name="ToHiragana"></a>
-#### 2.3.45.3 ToHiragana(StringUtils)
+#### 2.3.46.3 ToHiragana(StringUtils)
 
 **Syntax**
 
@@ -121,7 +121,7 @@ UNICODE対応ひらがな→カタカナ変換<br>
 
 ---
 <a name="ToKatakana"></a>
-#### 2.3.45.4 ToKatakana(StringUtils)
+#### 2.3.46.4 ToKatakana(StringUtils)
 
 **Syntax**
 
@@ -155,7 +155,7 @@ UNICODE対応ひらがな→カタカナ変換<br>
 
 ---
 <a name="LenEx"></a>
-#### 2.3.45.5 LenEx(StringUtils)
+#### 2.3.46.5 LenEx(StringUtils)
 
 **Syntax**
 
@@ -185,7 +185,7 @@ strBuf|必須|文字数を検査する文字列を指定|
 
 ---
 <a name="TrimEx"></a>
-#### 2.3.45.6 TrimEx(StringUtils)
+#### 2.3.46.6 TrimEx(StringUtils)
 
 **Syntax**
 
@@ -219,7 +219,7 @@ strBuf|必須|文字列|
 
 ---
 <a name="StartsWith"></a>
-#### 2.3.45.7 StartsWith(StringUtils)
+#### 2.3.46.7 StartsWith(StringUtils)
 
 **Syntax**
 
@@ -250,7 +250,7 @@ start|必須|開始文字列を指定|
 
 ---
 <a name="EndsWith"></a>
-#### 2.3.45.8 EndsWith(StringUtils)
+#### 2.3.46.8 EndsWith(StringUtils)
 
 **Syntax**
 
@@ -281,7 +281,7 @@ start|必須|終了文字列を指定|
 
 ---
 <a name="Escape"></a>
-#### 2.3.45.9 Escape(StringUtils)
+#### 2.3.46.9 Escape(StringUtils)
 
 **Syntax**
 
@@ -315,7 +315,7 @@ strBuf|必須|String|制御文字をエスケープする文字列を指定|
 
 ---
 <a name="Unescape"></a>
-#### 2.3.45.10 Unescape(StringUtils)
+#### 2.3.46.10 Unescape(StringUtils)
 
 **Syntax**
 
@@ -349,7 +349,7 @@ strBuf|必須|String|アンエスケープする文字列を指定|
 
 ---
 <a name="UByte"></a>
-#### 2.3.45.11 UByte(StringUtils)
+#### 2.3.46.11 UByte(StringUtils)
 
 **Syntax**
 
@@ -383,7 +383,7 @@ value|必須|Long|16bitの文字コード|
 
 ---
 <a name="LByte"></a>
-#### 2.3.45.12 LByte(StringUtils)
+#### 2.3.46.12 LByte(StringUtils)
 
 **Syntax**
 
@@ -417,7 +417,7 @@ value|必須|Long|16bitの文字コード|
 
 ---
 <a name="LShift"></a>
-#### 2.3.45.13 LShift(StringUtils)
+#### 2.3.46.13 LShift(StringUtils)
 
 **Syntax**
 
@@ -452,7 +452,7 @@ digit|必須|Long|左シフトする桁数|
 
 ---
 <a name="RShift"></a>
-#### 2.3.45.14 RShift(StringUtils)
+#### 2.3.46.14 RShift(StringUtils)
 
 **Syntax**
 

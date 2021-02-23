@@ -1,5 +1,5 @@
 <a name="IBookReader インターフェイス"></a>
-### 2.2.1 IBookReader インターフェイス
+### 2.2.3 IBookReader インターフェイス
 
 **Remarks**
 

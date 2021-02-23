@@ -1,6 +1,6 @@
 ---
 <a name="AppInfo"></a>
-#### 2.3.26.1 AppInfo(Message)
+#### 2.3.27.1 AppInfo(Message)
 
 **Syntax**
 
@@ -37,7 +37,7 @@ Debug.Print Message.Information("あなたは{0}座です。", "いて")
 
 ---
 <a name="Information"></a>
-#### 2.3.26.2 Information(Message)
+#### 2.3.27.2 Information(Message)
 
 **Syntax**
 
@@ -75,7 +75,7 @@ Debug.Print Message.Information("あなたは{0}座です。", "いて")
 
 ---
 <a name="Error"></a>
-#### 2.3.26.3 Error(Message)
+#### 2.3.27.3 Error(Message)
 
 **Syntax**
 
@@ -113,7 +113,7 @@ Debug.Print Message.Error("あなたは{0}座です。", "いて")
 
 ---
 <a name="Critical"></a>
-#### 2.3.26.4 Critical(Message)
+#### 2.3.27.4 Critical(Message)
 
 **Syntax**
 
@@ -151,7 +151,7 @@ Debug.Print Message.Critical("あなたは{0}座です。", "いて")
 
 ---
 <a name="Question"></a>
-#### 2.3.26.5 Question(Message)
+#### 2.3.27.5 Question(Message)
 
 **Syntax**
 
@@ -189,7 +189,7 @@ Message.Question("あなたは{0}座です。", "いて")
 
 ---
 <a name="StatusBar"></a>
-#### 2.3.26.6 StatusBar(Message)
+#### 2.3.27.6 StatusBar(Message)
 
 **Syntax**
 
@@ -225,7 +225,7 @@ Message.StatusBar("あなたは{0}座です。", "いて")
 
 ---
 <a name="StatusBarClear"></a>
-#### 2.3.26.7 StatusBarClear(Message)
+#### 2.3.27.7 StatusBarClear(Message)
 
 **Syntax**
 

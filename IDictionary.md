@@ -1,5 +1,5 @@
 <a name="IDictionary インターフェイス"></a>
-### 2.2.4 IDictionary インターフェイス
+### 2.2.10 IDictionary インターフェイス
 
 **Remarks**
 
