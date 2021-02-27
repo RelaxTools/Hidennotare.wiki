@@ -1,5 +1,5 @@
 <a name="IMCommand インターフェイス"></a>
-### 2.2.18 IMCommand インターフェイス
+### 2.2.10 IMCommand インターフェイス
 
 **Remarks**
 

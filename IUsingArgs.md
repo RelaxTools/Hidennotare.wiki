@@ -1,5 +1,5 @@
 <a name="IUsingArgs インターフェイス"></a>
-### 2.2.31 IUsingArgs インターフェイス
+### 2.2.17 IUsingArgs インターフェイス
 
 **Remarks**
 

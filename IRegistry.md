@@ -1,5 +1,5 @@
 <a name="IRegistry インターフェイス"></a>
-### 2.2.23 IRegistry インターフェイス
+### 2.2.14 IRegistry インターフェイス
 
 **Remarks**
 

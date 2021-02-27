@@ -1,5 +1,5 @@
 <a name="ILogger インターフェイス"></a>
-### 2.2.16 ILogger インターフェイス
+### 2.2.9 ILogger インターフェイス
 
 **Remarks**
 

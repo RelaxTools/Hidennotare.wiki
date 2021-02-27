@@ -1,5 +1,5 @@
 <a name="IFormManager インターフェイス"></a>
-### 2.2.11 IFormManager インターフェイス
+### 2.2.6 IFormManager インターフェイス
 
 **Remarks**
 
