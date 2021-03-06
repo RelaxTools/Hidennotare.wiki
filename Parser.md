@@ -128,8 +128,57 @@ Tagにレコードを生成するためのフィールド名リスト（カン�
 * [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
 
 ---
+<a name="ParseFromListbox"></a>
+#### 2.3.34.3 ParseFromListbox(Parser)
+
+**Syntax**
+
+```
+Set ret = Parser.ParseFromListview(objList,[obj = Nothing])
+```
+
+**Parameters**
+
+|Name|Required/Optional|Data type|Description|
+---|---|---|---
+|objList|必須|Object|Parseする ListBox or ComboBox を指定|
+|obj|省略可|Object|レコードに使用するオブジェクトを指定。省略時は Dictionary |
+
+**Return Value**
+
+|Name|Data type|Description|
+---|---|---
+|ret|Boolean|新しいインスタンス(ArrayList)|
+
+
+**Remarks**
+
+ListView/ComboBox パース<br>
+ListView/ComboBoxからArrayList(レコードはDictionary)を生成する。<br>
+Tagにレコードを生成するためのフィールド名リスト（カンマ区切り）が必須。<br>
+レコードに使用するオブジェクトは INewInstance と ICompatibleProperty を Implements したクラスであること。
+
+**Example**
+
+```
+    'これはコードではなくプロパティウィンドウで設定しても良い
+    lstFavorite.Tag = "No,Name,Address"
+
+    Dim lst As IList
+    Set lst = Parser.ParseFromListview(lstFavorite, New FavoriteBean)
+
+```
+
+**See also**
+
+* [Parser.CopyToListbox](https://github.com/RelaxTools/Hidennotare/wiki/Parser#CopyToListbox)
+* [Dictionary](https://github.com/RelaxTools/Hidennotare/wiki/Dictionary)
+* [INewInstance](https://github.com/RelaxTools/Hidennotare/wiki/INewInstance)
+* [ICompatibleProperty](https://github.com/RelaxTools/Hidennotare/wiki/ICompatibleProperty)
+
+---
 <a name="ParseFromListObject"></a>
-#### 2.3.34.3 ParseFromListObject(Parser)
+#### 2.3.34.4 ParseFromListObject(Parser)
 
 **Syntax**
 
